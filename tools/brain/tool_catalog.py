@@ -20,6 +20,10 @@ class ToolCatalogEntry:
 
 
 TOOL_CATALOG: dict[str, ToolCatalogEntry] = {
+    "search_research_evidence": ToolCatalogEntry(
+        "primary", "research evidence",
+        "Search a configured local research corpus for cited passages, claim relationships, "
+        "source review status and coverage. AI notes require explicit inclusion."),
     'assemble_fire_context_bundle': ToolCatalogEntry('primary', 'FIRE bounded context', 'Recover one scoped checkpoint/original snapshot as historical candidates in a budgeted context bundle.'),
     'assemble_context_bundle': ToolCatalogEntry('primary', 'bounded context', 'Pack supplied instructions/messages/tools and cited evidence against a complete declared request budget.'),
     'save_fire_checkpoint': ToolCatalogEntry('admin', 'FIRE continuity', 'Persist explicit scoped task state and supporting originals before compaction.'),
