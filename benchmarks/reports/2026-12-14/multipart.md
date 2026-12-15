@@ -1,6 +1,8 @@
 # Multi-part code retrieval with five results
 
-[The latest hybrid results](hybrid-recovery/README.md) track the 21 missed lines, gains and losses on two fresh sets, and every changed citation pair.
+[The supporting context review](hybrid-context/README.md) compares all 41 substitutions that left line coverage unchanged and tests the revised rule on an independent Python project.
+
+[The recovery results](hybrid-recovery/README.md) track the 21 missed lines, gains and losses on two fresh sets, and every changed citation pair.
 
 [The earlier retention study](hybrid-preservation/README.md) covers Rust path handling, channel protections and latency.
 

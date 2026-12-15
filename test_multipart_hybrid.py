@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import unittest
 
+from scripts import audit_multipart_context as context
 from scripts.benchmark_multipart_hybrid import (
     ARTIFACT_SHA,
     DIM,
@@ -29,6 +30,7 @@ from scripts.compare_multipart_hybrid import compare
 REPORTS = Path(__file__).resolve().parent / "benchmarks/reports/2026-12-14/hybrid"
 CURRENT = REPORTS.with_name("hybrid-preservation")
 RECOVERY = REPORTS.with_name("hybrid-recovery")
+CONTEXT = REPORTS.with_name("hybrid-context")
 
 
 class BenchmarkGuards(unittest.TestCase):
@@ -84,7 +86,14 @@ class BenchmarkGuards(unittest.TestCase):
 
 class LiveReports(unittest.TestCase):
     def test_frozen_inputs_budget_and_paired_totals(self):
-        for directory, projects in ((REPORTS, ORIGINAL), (CURRENT, PRESERVATION), (RECOVERY, RECOVERY_PROJECTS)):
+        for directory, projects in (
+            (REPORTS, ORIGINAL),
+            (CURRENT, PRESERVATION),
+            (RECOVERY, RECOVERY_PROJECTS),
+            (CONTEXT, LANGUAGES),
+            (CONTEXT / "before", ("persistence", "uv_filename")),
+            (CONTEXT / "first-pass", ("persistence",)),
+        ):
             for name in projects:
                 with self.subTest(name=name, directory=directory.name):
                     self.check_report(directory, name)
@@ -151,6 +160,55 @@ class LiveReports(unittest.TestCase):
                 self.assertFalse(delta["questions_lost"])
                 self.assertFalse(delta["leader_changed"])
                 self.assertFalse(result[group]["controls"][comparison]["order_changed"])
+
+    def test_context_preserves_gains_and_matches_the_review_ledger(self):
+        from hashlib import sha256
+
+        report = context.audit(RECOVERY, CONTEXT)
+        self.assertEqual(report, json.loads((CONTEXT / "audit.json").read_text()))
+        self.assertEqual(report["original_recovery"], audit(CURRENT, RECOVERY)["recovery"])
+        self.assertEqual(len(report["gains_retained"]), 11)
+        self.assertEqual(report["gains_lost"], [])
+        reviews = report["reviews"]
+        self.assertEqual(len(reviews["pairs"]), 41)
+        self.assertEqual(reviews["agreement"], {"keep": 13, "replace": 19, "tie": 6})
+        self.assertEqual(reviews["disagreements_with_decision"], [])
+        self.assertEqual(reviews["counts"]["keep_keep"], 15)
+        self.assertEqual(reviews["counts"]["replace_replace"], 19)
+        self.assertEqual(
+            sha256((CONTEXT / "reviews.json").read_bytes()).hexdigest(),
+            "8d250b37c5cc41ccf1279e7017c614eb7d578dd1820396866be1f9b80c8a0c8c",
+        )
+        revised = report["reviewed_sets"]["multipart"]
+        self.assertEqual(revised["scores"]["multipart"], revised["before"])
+        self.assertFalse(revised["vs_before"]["targets_lost"])
+        self.assertFalse(revised["vs_before"]["targets_gained"])
+        self.assertEqual(report["holdout"]["multipart"]["questions"], 12)
+        self.assertEqual(report["holdout_first_pass"]["changes"]["persistence/persistence-03"], "keep")
+        self.assertEqual(report["holdout"]["changes"]["persistence/persistence-03"], "replace")
+        self.assertEqual(report["transfer"]["multipart"]["questions"], 12)
+        self.assertEqual(report["transfer"]["multipart"]["vs_before"]["order_changed"], [])
+        self.assertEqual(report["transfer"]["controls"]["scores"]["baseline"]["hits"], 0)
+        for group in ("reviewed_sets", "holdout_first_pass", "holdout", "transfer"):
+            self.assertFalse(report[group]["controls"]["vs_before"]["order_changed"])
+            self.assertFalse(report[group]["multipart"]["vs_before"]["leader_changed"])
+
+    def test_context_comparison_rejects_rerouting_and_inconsistent_ranks(self):
+        from copy import deepcopy
+
+        original = json.loads((RECOVERY / "axum.json").read_text())["cases"][0]
+        revised = json.loads((CONTEXT / "axum.json").read_text())["cases"][0]
+        self.assertEqual(context._outcome("axum-01", original, revised), "keep")
+        for field in ("order", "position", "pool"):
+            bad = deepcopy(revised)
+            if field == "order":
+                bad["results"]["multipart"][-2:] = bad["results"]["multipart"][-2:][::-1]
+            elif field == "position":
+                bad["targets"][0]["positions"]["multipart"] = None
+            else:
+                bad["pool_sha256"] = "0" * 64
+            with self.assertRaises(ValueError):
+                context._outcome("test", original, bad)
 
     def test_comparison_rejects_drift_or_a_changed_previous_answer(self):
         from copy import deepcopy
