@@ -1,0 +1,230 @@
+{
+  "revision": "309d1bd9530eec2217134cb262760af1df42ee3b",
+  "cases": [
+    {
+      "id": "siblings-01",
+      "query": "How does AsyncReadBody::new adapt an asynchronous reader for streaming, and where does StreamBody turn a successful chunk into a data frame?",
+      "targets": [
+        {
+          "path": "axum-extra/src/body/async_read_body.rs",
+          "symbol": "new",
+          "line": 64
+        },
+        {
+          "path": "axum-core/src/body.rs",
+          "symbol": "poll_frame",
+          "line": 215
+        }
+      ]
+    },
+    {
+      "id": "siblings-02",
+      "query": "Where does the DefaultBodyLimit service store its policy in the request, and how does RequestExt::with_limited_body wrap the body when a custom limit is set?",
+      "targets": [
+        {
+          "path": "axum-core/src/extract/default_body_limit.rs",
+          "symbol": "call",
+          "line": 225
+        },
+        {
+          "path": "axum-core/src/ext_traits/request.rs",
+          "symbol": "with_limited_body",
+          "line": 324
+        }
+      ]
+    },
+    {
+      "id": "siblings-03",
+      "query": "Where does Cached::from_request_parts save a newly extracted value for reuse, and how does RequestExt::extract_parts_with_state restore changed extensions to the original request?",
+      "targets": [
+        {
+          "path": "axum-extra/src/extract/cached.rs",
+          "symbol": "from_request_parts",
+          "line": 95
+        },
+        {
+          "path": "axum-core/src/ext_traits/request.rs",
+          "symbol": "extract_parts_with_state",
+          "line": 311
+        }
+      ]
+    },
+    {
+      "id": "siblings-04",
+      "query": "What does axum_extra::extract::Query::try_from_uri use when the query string is missing, and what does OptionalQuery::from_request_parts return in that case?",
+      "targets": [
+        {
+          "path": "axum-extra/src/extract/query.rs",
+          "symbol": "try_from_uri",
+          "line": 68
+        },
+        {
+          "path": "axum-extra/src/extract/query.rs",
+          "symbol": "from_request_parts",
+          "line": 148
+        }
+      ]
+    },
+    {
+      "id": "siblings-05",
+      "query": "How does JsonDeserializer::from_request obtain raw bytes after checking the media type, and where does Bytes::from_request apply the request limit before collecting them?",
+      "targets": [
+        {
+          "path": "axum-extra/src/extract/json_deserializer.rs",
+          "symbol": "from_request",
+          "line": 95
+        },
+        {
+          "path": "axum-core/src/extract/request_parts.rs",
+          "symbol": "from_request",
+          "line": 108
+        }
+      ]
+    },
+    {
+      "id": "siblings-06",
+      "query": "What message does MultipartError::body_text use for a body limit error, and which HTTP status does the multipart extractor select for a wrapped http_body_util::LengthLimitError?",
+      "targets": [
+        {
+          "path": "axum-extra/src/extract/multipart.rs",
+          "symbol": "body_text",
+          "line": 251
+        },
+        {
+          "path": "axum-extra/src/extract/multipart.rs",
+          "symbol": "status_code_from_multer_error",
+          "line": 296
+        }
+      ]
+    },
+    {
+      "id": "siblings-07",
+      "query": "Where does Attachment::into_response format the filename in Content-Disposition, and how does EscapedFilename escape embedded double quotes?",
+      "targets": [
+        {
+          "path": "axum-extra/src/response/attachment.rs",
+          "symbol": "into_response",
+          "line": 94
+        },
+        {
+          "path": "axum-extra/src/response/content_disposition.rs",
+          "symbol": "fmt",
+          "line": 14
+        }
+      ]
+    },
+    {
+      "id": "siblings-08",
+      "query": "How does FileStream::try_range_response limit the file read to an inclusive byte range, and where does FileStream::into_range_response format the Content-Range value?",
+      "targets": [
+        {
+          "path": "axum-extra/src/response/file_stream.rs",
+          "symbol": "try_range_response",
+          "line": 214
+        },
+        {
+          "path": "axum-extra/src/response/file_stream.rs",
+          "symbol": "into_range_response",
+          "line": 132
+        }
+      ]
+    },
+    {
+      "id": "siblings-09",
+      "query": "How does Protobuf::from_request convert a failed message decode into a rejection, and where does Protobuf::into_response size its output buffer before encoding?",
+      "targets": [
+        {
+          "path": "axum-extra/src/protobuf.rs",
+          "symbol": "from_request",
+          "line": 113
+        },
+        {
+          "path": "axum-extra/src/protobuf.rs",
+          "symbol": "into_response",
+          "line": 131
+        }
+      ]
+    },
+    {
+      "id": "siblings-10",
+      "query": "Where does JsonLines::from_request deserialize each input line, and how does JsonLines::into_response separate successive JSON records on output?",
+      "targets": [
+        {
+          "path": "axum-extra/src/json_lines.rs",
+          "symbol": "from_request",
+          "line": 122
+        },
+        {
+          "path": "axum-extra/src/json_lines.rs",
+          "symbol": "into_response",
+          "line": 164
+        }
+      ]
+    },
+    {
+      "id": "siblings-11",
+      "query": "How does CookieJar::from_headers mark incoming cookies as originals, and where are changed cookies appended to the response as Set-Cookie headers?",
+      "targets": [
+        {
+          "path": "axum-extra/src/extract/cookie/mod.rs",
+          "symbol": "from_headers",
+          "line": 125
+        },
+        {
+          "path": "axum-extra/src/extract/cookie/mod.rs",
+          "symbol": "set_cookies",
+          "line": 223
+        }
+      ]
+    },
+    {
+      "id": "siblings-12",
+      "query": "How does ErasedJson::new retain a serialization failure, and which HTTP status does ErasedJson::into_response send for that failure?",
+      "targets": [
+        {
+          "path": "axum-extra/src/response/erased_json.rs",
+          "symbol": "new",
+          "line": 51
+        },
+        {
+          "path": "axum-extra/src/response/erased_json.rs",
+          "symbol": "into_response",
+          "line": 82
+        }
+      ]
+    },
+    {
+      "id": "siblings-control-01",
+      "query": "How does HeaderMap::from_request_parts obtain the request headers?",
+      "targets": [
+        {
+          "path": "axum-core/src/extract/request_parts.rs",
+          "symbol": "from_request_parts",
+          "line": 64
+        }
+      ]
+    },
+    {
+      "id": "siblings-control-02",
+      "query": "Where does Body::new try to reuse an existing body before boxing the input?",
+      "targets": [
+        {
+          "path": "axum-core/src/body.rs",
+          "symbol": "new",
+          "line": 48
+        }
+      ]
+    },
+    {
+      "id": "siblings-control-03",
+      "query": "How does TypedHeaderRejection::is_missing determine whether a required header was absent?",
+      "targets": [
+        {
+          "path": "axum-extra/src/typed_header.rs",
+          "symbol": "is_missing",
+          "line": 156
+        }
+      ]
+    }
+  ]
+}

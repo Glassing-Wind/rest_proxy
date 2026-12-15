@@ -1,0 +1,230 @@
+{
+  "revision": "ec355a26da0053ac171a20ce407502171739fd7c",
+  "cases": [
+    {
+      "id": "models-01",
+      "query": "How does FallbackModel save rejected responses while trying other models, and how are those rejections represented in the final exception group?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/fallback.py",
+          "symbol": "request",
+          "line": 231
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/fallback.py",
+          "symbol": "_raise_fallback_exception_group",
+          "line": 313
+        }
+      ]
+    },
+    {
+      "id": "models-02",
+      "query": "Where does the concurrency wrapper acquire a slot for counting tokens, and where does it yield a stream while still holding a slot?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/concurrency.py",
+          "symbol": "count_tokens",
+          "line": 95
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/concurrency.py",
+          "symbol": "request_stream",
+          "line": 111
+        }
+      ]
+    },
+    {
+      "id": "models-03",
+      "query": "How does Anthropic strip excess cache markers from message blocks, and how does Bedrock decide which message cache points to keep after accounting for tools and system prompts?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/anthropic.py",
+          "symbol": "_limit_cache_points",
+          "line": 1194
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/bedrock.py",
+          "symbol": "_limit_cache_points",
+          "line": 1196
+        }
+      ]
+    },
+    {
+      "id": "models-04",
+      "query": "Where does Bedrock preserve the bucket owner from an S3 document URL, and where does it insert a cache point before trailing documents?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/bedrock.py",
+          "symbol": "_parse_s3_source",
+          "line": 226
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/bedrock.py",
+          "symbol": "_insert_cache_point_before_trailing_documents",
+          "line": 268
+        }
+      ]
+    },
+    {
+      "id": "models-05",
+      "query": "How does OpenAI remove unsupported sampling parameters for reasoning models, and when does OpenRouter pass through an explicit openai_reasoning_effort?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/openai.py",
+          "symbol": "_drop_sampling_params_for_reasoning",
+          "line": 379
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/openrouter.py",
+          "symbol": "_translate_thinking",
+          "line": 644
+        }
+      ]
+    },
+    {
+      "id": "models-06",
+      "query": "When OpenAI finds a compacted response, what happens to the previous response ID and message history, and how are new messages put back in order when the ID can be reused?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/openai.py",
+          "symbol": "_get_previous_response_id_and_new_messages",
+          "line": 2123
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/openai.py",
+          "symbol": "_get_previous_response_id_and_new_messages",
+          "line": 2130
+        }
+      ]
+    },
+    {
+      "id": "models-07",
+      "query": "What error does MCP sampling raise if the reply has the wrong role, and how does it handle a streaming request?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/mcp_sampling.py",
+          "symbol": "request",
+          "line": 73
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/mcp_sampling.py",
+          "symbol": "request_stream",
+          "line": 85
+        }
+      ]
+    },
+    {
+      "id": "models-08",
+      "query": "How does the function model estimate the token count of a plain string, and where does the test model record that estimate as output usage?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/function.py",
+          "symbol": "_estimate_string_tokens",
+          "line": 423
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/test.py",
+          "symbol": "_get_string_usage",
+          "line": 533
+        }
+      ]
+    },
+    {
+      "id": "models-09",
+      "query": "What value does OpenRouter substitute for a null provider, and where is the downstream provider recorded in response details?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/openrouter.py",
+          "symbol": "_coerce_null_provider",
+          "line": 505
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/openrouter.py",
+          "symbol": "_map_openrouter_provider_details",
+          "line": 519
+        }
+      ]
+    },
+    {
+      "id": "models-10",
+      "query": "Where does disabling ALLOW_MODEL_REQUESTS trigger a runtime error, and how is the original setting restored if a temporary override exits with an exception?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/__init__.py",
+          "symbol": "check_allow_model_requests",
+          "line": 1145
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/__init__.py",
+          "symbol": "override_allow_model_requests",
+          "line": 1161
+        }
+      ]
+    },
+    {
+      "id": "models-11",
+      "query": "Which tool choice does Mistral send when tools are available but text output is disallowed, and how does it convert a floating point timeout to milliseconds?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/mistral.py",
+          "symbol": "_get_tool_choice",
+          "line": 342
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/mistral.py",
+          "symbol": "_get_timeout_ms",
+          "line": 511
+        }
+      ]
+    },
+    {
+      "id": "models-12",
+      "query": "How does Groq handle failed_generation when the tool call cannot be decoded as JSON, and where does the streaming path turn a successfully parsed failure into a tool call part?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/groq.py",
+          "symbol": "_parse_tool_use_failed_error",
+          "line": 781
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/groq.py",
+          "symbol": "_get_event_iterator",
+          "line": 665
+        }
+      ]
+    },
+    {
+      "id": "models-control-01",
+      "query": "How does the Ollama adapter detect a cloud route from the host or model name?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/ollama.py",
+          "symbol": "_routes_to_ollama_cloud",
+          "line": 43
+        }
+      ]
+    },
+    {
+      "id": "models-control-02",
+      "query": "Where does GoogleModel enforce a GCS URI for an uploaded file on Vertex AI?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/google.py",
+          "symbol": "_validate_uploaded_file",
+          "line": 894
+        }
+      ]
+    },
+    {
+      "id": "models-control-03",
+      "query": "Where does Cohere turn a ToolDefinition into a ToolV2?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/models/cohere.py",
+          "symbol": "_map_tool_definition",
+          "line": 298
+        }
+      ]
+    }
+  ]
+}
