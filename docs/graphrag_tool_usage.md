@@ -111,7 +111,7 @@ behind `get_flow_summary(...)`, but they are not preferred standalone user-facin
 - `search_codebase([workspace_id], query, ...)`
   - Hybrid semantic + full-text search.
   - Supports Cargo crate filtering and metadata.
-  - For explicit multi-part questions on one workspace, try `multipart=true`. The embedded `search_embedded_repository` tool accepts the same opt-in. See the [five-result benchmark and limits](../benchmarks/reports/2026-12-14/multipart.md).
+  - For explicit multi-part questions on one workspace, try `multipart=true`. The embedded `search_embedded_repository` tool accepts the same opt-in. See the [text benchmark](../benchmarks/reports/2026-12-14/multipart.md) and [live hybrid benchmark](../benchmarks/reports/2026-12-14/hybrid/README.md). Hybrid search can displace useful results when it widens the candidate pool.
 - `grep_codebase(workspace_id, pattern, file_glob='')`
   - Exact text search.
 - `find_references(workspace_id, symbol_name)`

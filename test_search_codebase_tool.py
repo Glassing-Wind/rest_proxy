@@ -141,6 +141,10 @@ def fake_mcp_modules():
 
 
 def load_module(memory_store):
+    # Import the real database helpers before patch.dict restores sys.modules.
+    # Otherwise it removes Neo4j's optional NumPy extension after its first load
+    # and subsequent native index tests cannot import that extension again.
+    importlib.import_module("memory.code_retrieval_loaders")
     spec = importlib.util.spec_from_file_location("tools.brain.search.semantic", MODULE_PATH)
     module = importlib.util.module_from_spec(spec)
     assert spec.loader is not None

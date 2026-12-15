@@ -1,0 +1,4136 @@
+{
+  "cases": [
+    {
+      "active": true,
+      "id": "pydantic-01",
+      "pool_sha256": "e4e4cc636d1e57790dcf8a7dfe6c979d85d79fd98aaca0e5766ec5b647ab7233",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 378,
+            "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/usage.py:9a27a11b723d26",
+            "sha256": "083a894f0c66e7339844f09cf2ff047d3571e00676bc479331988e322e9d8d24",
+            "start": 346
+          },
+          {
+            "end": 412,
+            "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/usage.py:49f15d4f6495df",
+            "sha256": "cc0837ada792c17e9b99e54a6527ae57891286702c92f4261dfc4a70dd4a5bdb",
+            "start": 378
+          },
+          {
+            "end": 870,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:2ff46c36748455",
+            "sha256": "82a69eae02d622123cada441544557868f260476095092dee6f8356492b16ee9",
+            "start": 856
+          },
+          {
+            "end": 346,
+            "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/usage.py:043a2a7b3b91fd",
+            "sha256": "3dd6d979031f06e991b5a7e087e5496866d01e44313b6f00d92e06341b6ef57a",
+            "start": 307
+          },
+          {
+            "end": 307,
+            "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/usage.py:27887f3e3dbfe6",
+            "sha256": "1e18849a18b92045841a89f781a937ce2fc631cea2adc7bfa1ac8478a1780b0b",
+            "start": 264
+          }
+        ],
+        "baseline": [
+          {
+            "end": 378,
+            "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/usage.py:9a27a11b723d26",
+            "sha256": "083a894f0c66e7339844f09cf2ff047d3571e00676bc479331988e322e9d8d24",
+            "start": 346
+          },
+          {
+            "end": 412,
+            "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/usage.py:49f15d4f6495df",
+            "sha256": "cc0837ada792c17e9b99e54a6527ae57891286702c92f4261dfc4a70dd4a5bdb",
+            "start": 378
+          },
+          {
+            "end": 870,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:2ff46c36748455",
+            "sha256": "82a69eae02d622123cada441544557868f260476095092dee6f8356492b16ee9",
+            "start": 856
+          },
+          {
+            "end": 346,
+            "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/usage.py:043a2a7b3b91fd",
+            "sha256": "3dd6d979031f06e991b5a7e087e5496866d01e44313b6f00d92e06341b6ef57a",
+            "start": 307
+          },
+          {
+            "end": 307,
+            "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/usage.py:27887f3e3dbfe6",
+            "sha256": "1e18849a18b92045841a89f781a937ce2fc631cea2adc7bfa1ac8478a1780b0b",
+            "start": 264
+          }
+        ],
+        "multipart": [
+          {
+            "end": 378,
+            "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/usage.py:9a27a11b723d26",
+            "sha256": "083a894f0c66e7339844f09cf2ff047d3571e00676bc479331988e322e9d8d24",
+            "start": 346
+          },
+          {
+            "end": 412,
+            "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/usage.py:49f15d4f6495df",
+            "sha256": "cc0837ada792c17e9b99e54a6527ae57891286702c92f4261dfc4a70dd4a5bdb",
+            "start": 378
+          },
+          {
+            "end": 870,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:2ff46c36748455",
+            "sha256": "82a69eae02d622123cada441544557868f260476095092dee6f8356492b16ee9",
+            "start": 856
+          },
+          {
+            "end": 1032,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:09eefbdcdbb21f",
+            "sha256": "30293e1e0353620a47b0da7ca594a1498d1aa7a26faa789af7cbed235c1710c2",
+            "start": 1010
+          },
+          {
+            "end": 307,
+            "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/usage.py:27887f3e3dbfe6",
+            "sha256": "1e18849a18b92045841a89f781a937ce2fc631cea2adc7bfa1ac8478a1780b0b",
+            "start": 264
+          }
+        ],
+        "text": [
+          {
+            "end": 378,
+            "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/usage.py:9a27a11b723d26",
+            "sha256": "083a894f0c66e7339844f09cf2ff047d3571e00676bc479331988e322e9d8d24",
+            "start": 346
+          },
+          {
+            "end": 346,
+            "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/usage.py:043a2a7b3b91fd",
+            "sha256": "3dd6d979031f06e991b5a7e087e5496866d01e44313b6f00d92e06341b6ef57a",
+            "start": 307
+          },
+          {
+            "end": 307,
+            "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/usage.py:27887f3e3dbfe6",
+            "sha256": "1e18849a18b92045841a89f781a937ce2fc631cea2adc7bfa1ac8478a1780b0b",
+            "start": 264
+          },
+          {
+            "end": 412,
+            "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/usage.py:49f15d4f6495df",
+            "sha256": "cc0837ada792c17e9b99e54a6527ae57891286702c92f4261dfc4a70dd4a5bdb",
+            "start": 378
+          },
+          {
+            "end": 870,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:2ff46c36748455",
+            "sha256": "82a69eae02d622123cada441544557868f260476095092dee6f8356492b16ee9",
+            "start": 856
+          }
+        ],
+        "vector": [
+          {
+            "end": 378,
+            "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/usage.py:9a27a11b723d26",
+            "sha256": "083a894f0c66e7339844f09cf2ff047d3571e00676bc479331988e322e9d8d24",
+            "start": 346
+          },
+          {
+            "end": 412,
+            "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/usage.py:49f15d4f6495df",
+            "sha256": "cc0837ada792c17e9b99e54a6527ae57891286702c92f4261dfc4a70dd4a5bdb",
+            "start": 378
+          },
+          {
+            "end": 870,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:2ff46c36748455",
+            "sha256": "82a69eae02d622123cada441544557868f260476095092dee6f8356492b16ee9",
+            "start": 856
+          },
+          {
+            "end": 1010,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:92cb75705b530c",
+            "sha256": "c0a5475b0d04c2e0331e65544a4e9b86d9bd66ef377bedcb4be985941fa92efb",
+            "start": 1006
+          },
+          {
+            "end": 1001,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:8d7404cfaddfe6",
+            "sha256": "06e3f286b8ff9093bba34ebc911554d8e03eaf9e3a5af019a678930908568475",
+            "start": 1000
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 378,
+            "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/usage.py:9a27a11b723d26",
+            "sha256": "083a894f0c66e7339844f09cf2ff047d3571e00676bc479331988e322e9d8d24",
+            "start": 346
+          },
+          {
+            "end": 412,
+            "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/usage.py:49f15d4f6495df",
+            "sha256": "cc0837ada792c17e9b99e54a6527ae57891286702c92f4261dfc4a70dd4a5bdb",
+            "start": 378
+          },
+          {
+            "end": 870,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:2ff46c36748455",
+            "sha256": "82a69eae02d622123cada441544557868f260476095092dee6f8356492b16ee9",
+            "start": 856
+          },
+          {
+            "end": 1032,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:09eefbdcdbb21f",
+            "sha256": "30293e1e0353620a47b0da7ca594a1498d1aa7a26faa789af7cbed235c1710c2",
+            "start": 1010
+          },
+          {
+            "end": 307,
+            "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/usage.py:27887f3e3dbfe6",
+            "sha256": "1e18849a18b92045841a89f781a937ce2fc631cea2adc7bfa1ac8478a1780b0b",
+            "start": 264
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "ebfe823825f15efa0a331267eeb93fa0a0ea46faafff5f64a26b0342dd5ce7ba",
+          "line": 823,
+          "path": "pydantic_ai_slim/pydantic_ai/result.py",
+          "positions": {
+            "anchored": null,
+            "baseline": null,
+            "multipart": null,
+            "pool": 34,
+            "text": null,
+            "vector": null,
+            "wide_head": null
+          },
+          "symbol": "_usage_checking_iterator"
+        },
+        {
+          "anchor_sha256": "7c05aa1e5dc8727b5f45b3620ae9e4b6c95f320028a37bd36ea47f2da62592c4",
+          "line": 74,
+          "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+          "positions": {
+            "anchored": null,
+            "baseline": null,
+            "multipart": null,
+            "pool": 17,
+            "text": null,
+            "vector": null,
+            "wide_head": null
+          },
+          "symbol": "total_tokens"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "pydantic-02",
+      "pool_sha256": "bbfd3e2b2b72d3844ab94c8dd33ca95531382a751f7818430520504c84d90a36",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 1143,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:30253f1e6309da",
+            "sha256": "26f9d4ef9dc75bbda6b562d4a2e49949c63b131ac04a15c73549b5e19d6d7731",
+            "start": 1139
+          },
+          {
+            "end": 335,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:87db031457fa12",
+            "sha256": "2b5af4496aa5979dccd3570c1d48f7ba884a8407677c92750eeddfaf1764216b",
+            "start": 298
+          },
+          {
+            "end": 143,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:a746d1d70a280c",
+            "sha256": "71e844875abf8d7767c078e7cb1adad91b7f510d88f398b648d08e04b2753ebd",
+            "start": 108
+          },
+          {
+            "end": 184,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:ee7a4135bca2f2",
+            "sha256": "4adeb7809e8d1eb9a0458b1e004dd9e13b34b1ea3a8568698a98d7226a713da4",
+            "start": 143
+          },
+          {
+            "end": 114,
+            "path": "pydantic_ai_slim/pydantic_ai/_run_context.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_run_context.py:47464ad6bbb553",
+            "sha256": "8ba5547afa5b5fe5b7d64eab8ecb9ea5e24c163cd3e012928a8b627c70091e82",
+            "start": 77
+          }
+        ],
+        "baseline": [
+          {
+            "end": 1143,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:30253f1e6309da",
+            "sha256": "26f9d4ef9dc75bbda6b562d4a2e49949c63b131ac04a15c73549b5e19d6d7731",
+            "start": 1139
+          },
+          {
+            "end": 335,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:87db031457fa12",
+            "sha256": "2b5af4496aa5979dccd3570c1d48f7ba884a8407677c92750eeddfaf1764216b",
+            "start": 298
+          },
+          {
+            "end": 143,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:a746d1d70a280c",
+            "sha256": "71e844875abf8d7767c078e7cb1adad91b7f510d88f398b648d08e04b2753ebd",
+            "start": 108
+          },
+          {
+            "end": 116,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:5e54645c343ccf",
+            "sha256": "37d8e914337c398bf9364de1e1b7885641ce26f7b8029049cf00f9aa60c6a2b5",
+            "start": 107
+          },
+          {
+            "end": 184,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:ee7a4135bca2f2",
+            "sha256": "4adeb7809e8d1eb9a0458b1e004dd9e13b34b1ea3a8568698a98d7226a713da4",
+            "start": 143
+          }
+        ],
+        "multipart": [
+          {
+            "end": 143,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:a746d1d70a280c",
+            "sha256": "71e844875abf8d7767c078e7cb1adad91b7f510d88f398b648d08e04b2753ebd",
+            "start": 108
+          },
+          {
+            "end": 1420,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:161a1163aaabb0",
+            "sha256": "a8ce64b66a7a6adccd019950f0d4bc95afde8a1c7f0de392ece16838bb95a88b",
+            "start": 1385
+          },
+          {
+            "end": 336,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:1f5879eb7c269a",
+            "sha256": "945cc683ec6abfdd6a2dfbdea4c6238f47003701d7380bbaf3127c99bfbd8e68",
+            "start": 302
+          },
+          {
+            "end": 184,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:ee7a4135bca2f2",
+            "sha256": "4adeb7809e8d1eb9a0458b1e004dd9e13b34b1ea3a8568698a98d7226a713da4",
+            "start": 143
+          },
+          {
+            "end": 114,
+            "path": "pydantic_ai_slim/pydantic_ai/_run_context.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_run_context.py:47464ad6bbb553",
+            "sha256": "8ba5547afa5b5fe5b7d64eab8ecb9ea5e24c163cd3e012928a8b627c70091e82",
+            "start": 77
+          }
+        ],
+        "text": [
+          {
+            "end": 335,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:87db031457fa12",
+            "sha256": "2b5af4496aa5979dccd3570c1d48f7ba884a8407677c92750eeddfaf1764216b",
+            "start": 298
+          },
+          {
+            "end": 116,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:5e54645c343ccf",
+            "sha256": "37d8e914337c398bf9364de1e1b7885641ce26f7b8029049cf00f9aa60c6a2b5",
+            "start": 107
+          },
+          {
+            "end": 107,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:88c2f57cc5f942",
+            "sha256": "41498cf7fed8a6db7c03e16c7381a2dbe924eaffdcc65d6b29cc7c878ae31e1d",
+            "start": 53
+          },
+          {
+            "end": 299,
+            "path": "pydantic_ai_slim/pydantic_ai/_parts_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_parts_manager.py:ff18fabe48058a",
+            "sha256": "7ddb40c65ca24abfd2a318e5f6e4e5edfdc4198f08f7d71c41f96a979df7628b",
+            "start": 268
+          },
+          {
+            "end": 114,
+            "path": "pydantic_ai_slim/pydantic_ai/_run_context.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_run_context.py:47464ad6bbb553",
+            "sha256": "8ba5547afa5b5fe5b7d64eab8ecb9ea5e24c163cd3e012928a8b627c70091e82",
+            "start": 77
+          }
+        ],
+        "vector": [
+          {
+            "end": 1143,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:30253f1e6309da",
+            "sha256": "26f9d4ef9dc75bbda6b562d4a2e49949c63b131ac04a15c73549b5e19d6d7731",
+            "start": 1139
+          },
+          {
+            "end": 143,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:a746d1d70a280c",
+            "sha256": "71e844875abf8d7767c078e7cb1adad91b7f510d88f398b648d08e04b2753ebd",
+            "start": 108
+          },
+          {
+            "end": 184,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:ee7a4135bca2f2",
+            "sha256": "4adeb7809e8d1eb9a0458b1e004dd9e13b34b1ea3a8568698a98d7226a713da4",
+            "start": 143
+          },
+          {
+            "end": 423,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:c90c7162fae025",
+            "sha256": "a6f7e14b631b5381f324af71a20da7e1db9f901263fa9b0b7654d107c02dd1e7",
+            "start": 401
+          },
+          {
+            "end": 336,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:1f5879eb7c269a",
+            "sha256": "945cc683ec6abfdd6a2dfbdea4c6238f47003701d7380bbaf3127c99bfbd8e68",
+            "start": 302
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 143,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:a746d1d70a280c",
+            "sha256": "71e844875abf8d7767c078e7cb1adad91b7f510d88f398b648d08e04b2753ebd",
+            "start": 108
+          },
+          {
+            "end": 1420,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:161a1163aaabb0",
+            "sha256": "a8ce64b66a7a6adccd019950f0d4bc95afde8a1c7f0de392ece16838bb95a88b",
+            "start": 1385
+          },
+          {
+            "end": 336,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:1f5879eb7c269a",
+            "sha256": "945cc683ec6abfdd6a2dfbdea4c6238f47003701d7380bbaf3127c99bfbd8e68",
+            "start": 302
+          },
+          {
+            "end": 423,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:c90c7162fae025",
+            "sha256": "a6f7e14b631b5381f324af71a20da7e1db9f901263fa9b0b7654d107c02dd1e7",
+            "start": 401
+          },
+          {
+            "end": 184,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:ee7a4135bca2f2",
+            "sha256": "4adeb7809e8d1eb9a0458b1e004dd9e13b34b1ea3a8568698a98d7226a713da4",
+            "start": 143
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "c2518ca2eb93ab45cddf30b2474d933a31e005f99720cb9f71d96387786d54c2",
+          "line": 110,
+          "path": "pydantic_ai_slim/pydantic_ai/_run_context.py",
+          "positions": {
+            "anchored": 5,
+            "baseline": null,
+            "multipart": 5,
+            "pool": 6,
+            "text": 5,
+            "vector": null,
+            "wide_head": null
+          },
+          "symbol": "last_attempt"
+        },
+        {
+          "anchor_sha256": "43ec7f895feb51c160250faa670763ba6cfac8a3270dc9954702da4e040950c4",
+          "line": 172,
+          "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+          "positions": {
+            "anchored": 4,
+            "baseline": 5,
+            "multipart": 4,
+            "pool": 5,
+            "text": null,
+            "vector": 3,
+            "wide_head": 5
+          },
+          "symbol": "_check_max_retries"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "pydantic-03",
+      "pool_sha256": "f97f7de88f1c02544e631c35d27db125f0acf55b0e33cecbc5db564b3ef410f6",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 25,
+            "path": "pydantic_ai_slim/pydantic_ai/_instructions.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_instructions.py:de8017510a73e0",
+            "sha256": "ad7f0f9b1100ccae1764dc14bb4e2b17eee8758dd7b3693a82b7f050cf34ae8c",
+            "start": 1
+          },
+          {
+            "end": 15,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:f1d483a05e070a",
+            "sha256": "cf962fbd9697d3b498b59a88ea23ba9af829143536b1007dbd505918f7493f36",
+            "start": 1
+          },
+          {
+            "end": 428,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:010519bdef0395",
+            "sha256": "b383eaaba2490725bcf065e7c0816ac9c367fb7a3e0c3d201bed1cbdd14540cb",
+            "start": 397
+          },
+          {
+            "end": 289,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:0f6f5efe08c65b",
+            "sha256": "c9bc540a1086df3d68190c49c0ad041c2ae3e526518999e6d1fe2d8126e691bb",
+            "start": 283
+          },
+          {
+            "end": 118,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:cb3b232568691c",
+            "sha256": "0ec480d87c758712b9969d01b1b89803cbfa1d47a960ef8ea8a54bdec4ed4f55",
+            "start": 72
+          }
+        ],
+        "baseline": [
+          {
+            "end": 25,
+            "path": "pydantic_ai_slim/pydantic_ai/_instructions.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_instructions.py:de8017510a73e0",
+            "sha256": "ad7f0f9b1100ccae1764dc14bb4e2b17eee8758dd7b3693a82b7f050cf34ae8c",
+            "start": 1
+          },
+          {
+            "end": 15,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:f1d483a05e070a",
+            "sha256": "cf962fbd9697d3b498b59a88ea23ba9af829143536b1007dbd505918f7493f36",
+            "start": 1
+          },
+          {
+            "end": 428,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:010519bdef0395",
+            "sha256": "b383eaaba2490725bcf065e7c0816ac9c367fb7a3e0c3d201bed1cbdd14540cb",
+            "start": 397
+          },
+          {
+            "end": 289,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:0f6f5efe08c65b",
+            "sha256": "c9bc540a1086df3d68190c49c0ad041c2ae3e526518999e6d1fe2d8126e691bb",
+            "start": 283
+          },
+          {
+            "end": 1441,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:05aa9c184034b1",
+            "sha256": "5044ac6dcc37e5d361b6c9aff76a1100dcc36463cc3b4efff98cf4801c1c4ffa",
+            "start": 1397
+          }
+        ],
+        "multipart": [
+          {
+            "end": 25,
+            "path": "pydantic_ai_slim/pydantic_ai/_instructions.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_instructions.py:de8017510a73e0",
+            "sha256": "ad7f0f9b1100ccae1764dc14bb4e2b17eee8758dd7b3693a82b7f050cf34ae8c",
+            "start": 1
+          },
+          {
+            "end": 15,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:f1d483a05e070a",
+            "sha256": "cf962fbd9697d3b498b59a88ea23ba9af829143536b1007dbd505918f7493f36",
+            "start": 1
+          },
+          {
+            "end": 428,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:010519bdef0395",
+            "sha256": "b383eaaba2490725bcf065e7c0816ac9c367fb7a3e0c3d201bed1cbdd14540cb",
+            "start": 397
+          },
+          {
+            "end": 122,
+            "path": "pydantic_ai_slim/pydantic_ai/tools.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tools.py:bc108afc32f3bf",
+            "sha256": "a2cdfad4e04698bd5a1e98263421e09af64629bd01d0ffa9e125baf0ac05dfc6",
+            "start": 65
+          },
+          {
+            "end": 118,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:cb3b232568691c",
+            "sha256": "0ec480d87c758712b9969d01b1b89803cbfa1d47a960ef8ea8a54bdec4ed4f55",
+            "start": 72
+          }
+        ],
+        "text": [
+          {
+            "end": 25,
+            "path": "pydantic_ai_slim/pydantic_ai/_instructions.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_instructions.py:de8017510a73e0",
+            "sha256": "ad7f0f9b1100ccae1764dc14bb4e2b17eee8758dd7b3693a82b7f050cf34ae8c",
+            "start": 1
+          },
+          {
+            "end": 15,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:f1d483a05e070a",
+            "sha256": "cf962fbd9697d3b498b59a88ea23ba9af829143536b1007dbd505918f7493f36",
+            "start": 1
+          },
+          {
+            "end": 428,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:010519bdef0395",
+            "sha256": "b383eaaba2490725bcf065e7c0816ac9c367fb7a3e0c3d201bed1cbdd14540cb",
+            "start": 397
+          },
+          {
+            "end": 1441,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:05aa9c184034b1",
+            "sha256": "5044ac6dcc37e5d361b6c9aff76a1100dcc36463cc3b4efff98cf4801c1c4ffa",
+            "start": 1397
+          },
+          {
+            "end": 177,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:f2e54a00c7e144",
+            "sha256": "e8d189bed74614e971d8ac0b26aed79977aeb29a8a6145fe08c1a4d0532b449b",
+            "start": 125
+          }
+        ],
+        "vector": [
+          {
+            "end": 25,
+            "path": "pydantic_ai_slim/pydantic_ai/_instructions.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_instructions.py:de8017510a73e0",
+            "sha256": "ad7f0f9b1100ccae1764dc14bb4e2b17eee8758dd7b3693a82b7f050cf34ae8c",
+            "start": 1
+          },
+          {
+            "end": 15,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:f1d483a05e070a",
+            "sha256": "cf962fbd9697d3b498b59a88ea23ba9af829143536b1007dbd505918f7493f36",
+            "start": 1
+          },
+          {
+            "end": 428,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:010519bdef0395",
+            "sha256": "b383eaaba2490725bcf065e7c0816ac9c367fb7a3e0c3d201bed1cbdd14540cb",
+            "start": 397
+          },
+          {
+            "end": 289,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:0f6f5efe08c65b",
+            "sha256": "c9bc540a1086df3d68190c49c0ad041c2ae3e526518999e6d1fe2d8126e691bb",
+            "start": 283
+          },
+          {
+            "end": 524,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:ade8dc0b6fb47c",
+            "sha256": "56f810b83cf8fcd7dbd78137cff34ad950c62bb097bb8f95c18eda1e8a2f374f",
+            "start": 515
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 25,
+            "path": "pydantic_ai_slim/pydantic_ai/_instructions.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_instructions.py:de8017510a73e0",
+            "sha256": "ad7f0f9b1100ccae1764dc14bb4e2b17eee8758dd7b3693a82b7f050cf34ae8c",
+            "start": 1
+          },
+          {
+            "end": 15,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:f1d483a05e070a",
+            "sha256": "cf962fbd9697d3b498b59a88ea23ba9af829143536b1007dbd505918f7493f36",
+            "start": 1
+          },
+          {
+            "end": 428,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:010519bdef0395",
+            "sha256": "b383eaaba2490725bcf065e7c0816ac9c367fb7a3e0c3d201bed1cbdd14540cb",
+            "start": 397
+          },
+          {
+            "end": 122,
+            "path": "pydantic_ai_slim/pydantic_ai/tools.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tools.py:bc108afc32f3bf",
+            "sha256": "a2cdfad4e04698bd5a1e98263421e09af64629bd01d0ffa9e125baf0ac05dfc6",
+            "start": 65
+          },
+          {
+            "end": 308,
+            "path": "pydantic_ai_slim/pydantic_ai/run.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/run.py:bfd88c857aa957",
+            "sha256": "32a4e8d12883d1dea82d56ec5080955d2df03eb226e5175d38f52fd6072bce1c",
+            "start": 290
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "4500bc67edfc18933a7fef6f1f444a8db32dac3b63bcf8b614c16c47d0d467f7",
+          "line": 24,
+          "path": "pydantic_ai_slim/pydantic_ai/_instructions.py",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": 1,
+            "vector": 1,
+            "wide_head": 1
+          },
+          "symbol": "normalize_instructions"
+        },
+        {
+          "anchor_sha256": "a1aade9a386fc648831b46380360d4e4805735a1fd132c67eb18ec0e30f3a7e7",
+          "line": 87,
+          "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+          "positions": {
+            "anchored": 5,
+            "baseline": null,
+            "multipart": 5,
+            "pool": 10,
+            "text": null,
+            "vector": null,
+            "wide_head": null
+          },
+          "symbol": "__call__"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "pydantic-04",
+      "pool_sha256": "eff0edb1a542dab2b1593bbef92d141403c21ce1b28c510db1acedddf5e41caf",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 428,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:010519bdef0395",
+            "sha256": "b383eaaba2490725bcf065e7c0816ac9c367fb7a3e0c3d201bed1cbdd14540cb",
+            "start": 397
+          },
+          {
+            "end": 1441,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:05aa9c184034b1",
+            "sha256": "5044ac6dcc37e5d361b6c9aff76a1100dcc36463cc3b4efff98cf4801c1c4ffa",
+            "start": 1397
+          },
+          {
+            "end": 542,
+            "path": "pydantic_ai_slim/pydantic_ai/mcp.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/mcp.py:18b7329e9f12a3",
+            "sha256": "439b680fb5946d8f1399db7e980bfbc27c8bb8394a0d8270f1ead163b496d3cf",
+            "start": 499
+          },
+          {
+            "end": 15,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:f1d483a05e070a",
+            "sha256": "cf962fbd9697d3b498b59a88ea23ba9af829143536b1007dbd505918f7493f36",
+            "start": 1
+          },
+          {
+            "end": 25,
+            "path": "pydantic_ai_slim/pydantic_ai/_instructions.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_instructions.py:de8017510a73e0",
+            "sha256": "ad7f0f9b1100ccae1764dc14bb4e2b17eee8758dd7b3693a82b7f050cf34ae8c",
+            "start": 1
+          }
+        ],
+        "baseline": [
+          {
+            "end": 428,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:010519bdef0395",
+            "sha256": "b383eaaba2490725bcf065e7c0816ac9c367fb7a3e0c3d201bed1cbdd14540cb",
+            "start": 397
+          },
+          {
+            "end": 1441,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:05aa9c184034b1",
+            "sha256": "5044ac6dcc37e5d361b6c9aff76a1100dcc36463cc3b4efff98cf4801c1c4ffa",
+            "start": 1397
+          },
+          {
+            "end": 542,
+            "path": "pydantic_ai_slim/pydantic_ai/mcp.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/mcp.py:18b7329e9f12a3",
+            "sha256": "439b680fb5946d8f1399db7e980bfbc27c8bb8394a0d8270f1ead163b496d3cf",
+            "start": 499
+          },
+          {
+            "end": 15,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:f1d483a05e070a",
+            "sha256": "cf962fbd9697d3b498b59a88ea23ba9af829143536b1007dbd505918f7493f36",
+            "start": 1
+          },
+          {
+            "end": 25,
+            "path": "pydantic_ai_slim/pydantic_ai/_instructions.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_instructions.py:de8017510a73e0",
+            "sha256": "ad7f0f9b1100ccae1764dc14bb4e2b17eee8758dd7b3693a82b7f050cf34ae8c",
+            "start": 1
+          }
+        ],
+        "multipart": [
+          {
+            "end": 428,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:010519bdef0395",
+            "sha256": "b383eaaba2490725bcf065e7c0816ac9c367fb7a3e0c3d201bed1cbdd14540cb",
+            "start": 397
+          },
+          {
+            "end": 1441,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:05aa9c184034b1",
+            "sha256": "5044ac6dcc37e5d361b6c9aff76a1100dcc36463cc3b4efff98cf4801c1c4ffa",
+            "start": 1397
+          },
+          {
+            "end": 15,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:f1d483a05e070a",
+            "sha256": "cf962fbd9697d3b498b59a88ea23ba9af829143536b1007dbd505918f7493f36",
+            "start": 1
+          },
+          {
+            "end": 542,
+            "path": "pydantic_ai_slim/pydantic_ai/mcp.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/mcp.py:18b7329e9f12a3",
+            "sha256": "439b680fb5946d8f1399db7e980bfbc27c8bb8394a0d8270f1ead163b496d3cf",
+            "start": 499
+          },
+          {
+            "end": 25,
+            "path": "pydantic_ai_slim/pydantic_ai/_instructions.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_instructions.py:de8017510a73e0",
+            "sha256": "ad7f0f9b1100ccae1764dc14bb4e2b17eee8758dd7b3693a82b7f050cf34ae8c",
+            "start": 1
+          }
+        ],
+        "text": [
+          {
+            "end": 1441,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:05aa9c184034b1",
+            "sha256": "5044ac6dcc37e5d361b6c9aff76a1100dcc36463cc3b4efff98cf4801c1c4ffa",
+            "start": 1397
+          },
+          {
+            "end": 428,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:010519bdef0395",
+            "sha256": "b383eaaba2490725bcf065e7c0816ac9c367fb7a3e0c3d201bed1cbdd14540cb",
+            "start": 397
+          },
+          {
+            "end": 542,
+            "path": "pydantic_ai_slim/pydantic_ai/mcp.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/mcp.py:18b7329e9f12a3",
+            "sha256": "439b680fb5946d8f1399db7e980bfbc27c8bb8394a0d8270f1ead163b496d3cf",
+            "start": 499
+          },
+          {
+            "end": 819,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:7d7090b50a0aeb",
+            "sha256": "cad004c0c58f8e0996d16bf6614912004587e989f68e1eeb85bb3facd6153157",
+            "start": 779
+          },
+          {
+            "end": 379,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:d20f02c7967427",
+            "sha256": "b561da403db5e02be9c4f02e9a5e263afb91ee0f3e2cd7bf267262306ee30855",
+            "start": 352
+          }
+        ],
+        "vector": [
+          {
+            "end": 428,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:010519bdef0395",
+            "sha256": "b383eaaba2490725bcf065e7c0816ac9c367fb7a3e0c3d201bed1cbdd14540cb",
+            "start": 397
+          },
+          {
+            "end": 15,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:f1d483a05e070a",
+            "sha256": "cf962fbd9697d3b498b59a88ea23ba9af829143536b1007dbd505918f7493f36",
+            "start": 1
+          },
+          {
+            "end": 1441,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:05aa9c184034b1",
+            "sha256": "5044ac6dcc37e5d361b6c9aff76a1100dcc36463cc3b4efff98cf4801c1c4ffa",
+            "start": 1397
+          },
+          {
+            "end": 25,
+            "path": "pydantic_ai_slim/pydantic_ai/_instructions.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_instructions.py:de8017510a73e0",
+            "sha256": "ad7f0f9b1100ccae1764dc14bb4e2b17eee8758dd7b3693a82b7f050cf34ae8c",
+            "start": 1
+          },
+          {
+            "end": 542,
+            "path": "pydantic_ai_slim/pydantic_ai/mcp.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/mcp.py:18b7329e9f12a3",
+            "sha256": "439b680fb5946d8f1399db7e980bfbc27c8bb8394a0d8270f1ead163b496d3cf",
+            "start": 499
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 428,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:010519bdef0395",
+            "sha256": "b383eaaba2490725bcf065e7c0816ac9c367fb7a3e0c3d201bed1cbdd14540cb",
+            "start": 397
+          },
+          {
+            "end": 1441,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:05aa9c184034b1",
+            "sha256": "5044ac6dcc37e5d361b6c9aff76a1100dcc36463cc3b4efff98cf4801c1c4ffa",
+            "start": 1397
+          },
+          {
+            "end": 15,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:f1d483a05e070a",
+            "sha256": "cf962fbd9697d3b498b59a88ea23ba9af829143536b1007dbd505918f7493f36",
+            "start": 1
+          },
+          {
+            "end": 542,
+            "path": "pydantic_ai_slim/pydantic_ai/mcp.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/mcp.py:18b7329e9f12a3",
+            "sha256": "439b680fb5946d8f1399db7e980bfbc27c8bb8394a0d8270f1ead163b496d3cf",
+            "start": 499
+          },
+          {
+            "end": 25,
+            "path": "pydantic_ai_slim/pydantic_ai/_instructions.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_instructions.py:de8017510a73e0",
+            "sha256": "ad7f0f9b1100ccae1764dc14bb4e2b17eee8758dd7b3693a82b7f050cf34ae8c",
+            "start": 1
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "1b69b6e7ed353164a36dc62fa24c2b384d16791a810650264f97d53b3789c4cc",
+          "line": 424,
+          "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": 2,
+            "vector": 1,
+            "wide_head": 1
+          },
+          "symbol": "_get_instructions"
+        },
+        {
+          "anchor_sha256": "f819d33037474d38e698532b4859d0071f0ca74345e184bc52dfde89f93ba37e",
+          "line": 1437,
+          "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+          "positions": {
+            "anchored": 2,
+            "baseline": 2,
+            "multipart": 2,
+            "pool": 2,
+            "text": 1,
+            "vector": 3,
+            "wide_head": 2
+          },
+          "symbol": "sorted"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "pydantic-05",
+      "pool_sha256": "3c4915318e5de059c9273d5eb4ba9d6df2823fa94e21af1dedb118fb150f3622",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 396,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:2697f2410785f8",
+            "sha256": "584c6122f89c381cda4c136340c60925cebef57bb9feb52593021b3851d9651d",
+            "start": 379
+          },
+          {
+            "end": 194,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:41a8dda6782f0c",
+            "sha256": "5d65f0fad8424cd86e19733e824aa4ee2d699d8dda1333df258a12b0d5f62def",
+            "start": 173
+          },
+          {
+            "end": 35,
+            "path": "pydantic_ai_slim/pydantic_ai/_system_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_system_prompt.py:0df64aef9a2ab3",
+            "sha256": "4c4021cd6803e7d0950247c23237292f8db86dd3d4d84b77dccb25b6649a1e30",
+            "start": 1
+          },
+          {
+            "end": 173,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:02977838d9257f",
+            "sha256": "64757ed7e53604a2046dc6dc9515bf46a58dacd384d7472fe98bb7a1ffc80113",
+            "start": 172
+          },
+          {
+            "end": 379,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:d20f02c7967427",
+            "sha256": "b561da403db5e02be9c4f02e9a5e263afb91ee0f3e2cd7bf267262306ee30855",
+            "start": 352
+          }
+        ],
+        "baseline": [
+          {
+            "end": 396,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:2697f2410785f8",
+            "sha256": "584c6122f89c381cda4c136340c60925cebef57bb9feb52593021b3851d9651d",
+            "start": 379
+          },
+          {
+            "end": 194,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:41a8dda6782f0c",
+            "sha256": "5d65f0fad8424cd86e19733e824aa4ee2d699d8dda1333df258a12b0d5f62def",
+            "start": 173
+          },
+          {
+            "end": 35,
+            "path": "pydantic_ai_slim/pydantic_ai/_system_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_system_prompt.py:0df64aef9a2ab3",
+            "sha256": "4c4021cd6803e7d0950247c23237292f8db86dd3d4d84b77dccb25b6649a1e30",
+            "start": 1
+          },
+          {
+            "end": 173,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:02977838d9257f",
+            "sha256": "64757ed7e53604a2046dc6dc9515bf46a58dacd384d7472fe98bb7a1ffc80113",
+            "start": 172
+          },
+          {
+            "end": 379,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:d20f02c7967427",
+            "sha256": "b561da403db5e02be9c4f02e9a5e263afb91ee0f3e2cd7bf267262306ee30855",
+            "start": 352
+          }
+        ],
+        "multipart": [
+          {
+            "end": 396,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:2697f2410785f8",
+            "sha256": "584c6122f89c381cda4c136340c60925cebef57bb9feb52593021b3851d9651d",
+            "start": 379
+          },
+          {
+            "end": 194,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:41a8dda6782f0c",
+            "sha256": "5d65f0fad8424cd86e19733e824aa4ee2d699d8dda1333df258a12b0d5f62def",
+            "start": 173
+          },
+          {
+            "end": 379,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:d20f02c7967427",
+            "sha256": "b561da403db5e02be9c4f02e9a5e263afb91ee0f3e2cd7bf267262306ee30855",
+            "start": 352
+          },
+          {
+            "end": 292,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:36bce7b25f82cc",
+            "sha256": "5ee9f5c32ad29f3e3c938d3fcec255acaecf3283cc37576e55eabe324ed48f5d",
+            "start": 270
+          },
+          {
+            "end": 175,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:d86dbfd9dcb39a",
+            "sha256": "6442ec825de7fa40104a3a864fb321bc060f4981443b8b15f95a2c7da2ab48a2",
+            "start": 133
+          }
+        ],
+        "text": [
+          {
+            "end": 396,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:2697f2410785f8",
+            "sha256": "584c6122f89c381cda4c136340c60925cebef57bb9feb52593021b3851d9651d",
+            "start": 379
+          },
+          {
+            "end": 379,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:d20f02c7967427",
+            "sha256": "b561da403db5e02be9c4f02e9a5e263afb91ee0f3e2cd7bf267262306ee30855",
+            "start": 352
+          },
+          {
+            "end": 290,
+            "path": "pydantic_ai_slim/pydantic_ai/run.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/run.py:9d4cfa91160a16",
+            "sha256": "032d2b1437ba30037f7805b5e82f04ab7f06bfc14538ae4105327319e4820201",
+            "start": 245
+          },
+          {
+            "end": 194,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:41a8dda6782f0c",
+            "sha256": "5d65f0fad8424cd86e19733e824aa4ee2d699d8dda1333df258a12b0d5f62def",
+            "start": 173
+          },
+          {
+            "end": 357,
+            "path": "pydantic_ai_slim/pydantic_ai/run.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/run.py:0fe40b38213aa5",
+            "sha256": "61fa8902453f6d3eae71ef77ecb5ede58116a590872a53c180759baff1eed1e9",
+            "start": 312
+          }
+        ],
+        "vector": [
+          {
+            "end": 35,
+            "path": "pydantic_ai_slim/pydantic_ai/_system_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_system_prompt.py:0df64aef9a2ab3",
+            "sha256": "4c4021cd6803e7d0950247c23237292f8db86dd3d4d84b77dccb25b6649a1e30",
+            "start": 1
+          },
+          {
+            "end": 173,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:02977838d9257f",
+            "sha256": "64757ed7e53604a2046dc6dc9515bf46a58dacd384d7472fe98bb7a1ffc80113",
+            "start": 172
+          },
+          {
+            "end": 194,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:41a8dda6782f0c",
+            "sha256": "5d65f0fad8424cd86e19733e824aa4ee2d699d8dda1333df258a12b0d5f62def",
+            "start": 173
+          },
+          {
+            "end": 396,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:2697f2410785f8",
+            "sha256": "584c6122f89c381cda4c136340c60925cebef57bb9feb52593021b3851d9651d",
+            "start": 379
+          },
+          {
+            "end": 292,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:36bce7b25f82cc",
+            "sha256": "5ee9f5c32ad29f3e3c938d3fcec255acaecf3283cc37576e55eabe324ed48f5d",
+            "start": 270
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 396,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:2697f2410785f8",
+            "sha256": "584c6122f89c381cda4c136340c60925cebef57bb9feb52593021b3851d9651d",
+            "start": 379
+          },
+          {
+            "end": 194,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:41a8dda6782f0c",
+            "sha256": "5d65f0fad8424cd86e19733e824aa4ee2d699d8dda1333df258a12b0d5f62def",
+            "start": 173
+          },
+          {
+            "end": 379,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:d20f02c7967427",
+            "sha256": "b561da403db5e02be9c4f02e9a5e263afb91ee0f3e2cd7bf267262306ee30855",
+            "start": 352
+          },
+          {
+            "end": 292,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:36bce7b25f82cc",
+            "sha256": "5ee9f5c32ad29f3e3c938d3fcec255acaecf3283cc37576e55eabe324ed48f5d",
+            "start": 270
+          },
+          {
+            "end": 175,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:d86dbfd9dcb39a",
+            "sha256": "6442ec825de7fa40104a3a864fb321bc060f4981443b8b15f95a2c7da2ab48a2",
+            "start": 133
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "3e800252d9644a005d991845ddaf5c3aeade1ab75dc0b551ae3ce0f11cc2c50e",
+          "line": 21,
+          "path": "pydantic_ai_slim/pydantic_ai/_system_prompt.py",
+          "positions": {
+            "anchored": 3,
+            "baseline": 3,
+            "multipart": null,
+            "pool": 8,
+            "text": null,
+            "vector": 1,
+            "wide_head": null
+          },
+          "symbol": "__post_init__"
+        },
+        {
+          "anchor_sha256": "cc8a18e9231fdf39af564ee9901b49cd790e5abbfea4af9316a62dc672cf43c3",
+          "line": 383,
+          "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": 1,
+            "vector": 4,
+            "wide_head": 1
+          },
+          "symbol": "_sys_parts"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "pydantic-06",
+      "pool_sha256": "93b53af0f7c9604bb7aba2dfe26bea13d9ffc55d846a679a0edf02e9447de8af",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 128,
+            "path": "pydantic_ai_slim/pydantic_ai/_utils.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_utils.py:4b068e91adc409",
+            "sha256": "7ae8af50aa5f166e907d9f4f2f2c013fe22a899cbc96b82104f98260988c79a2",
+            "start": 69
+          },
+          {
+            "end": 1691,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:d1ad4f9744e5d1",
+            "sha256": "0bc9b2b806c94c38170d539f097842b137fb296975fcb0c36c653b12f20c8c5a",
+            "start": 1646
+          },
+          {
+            "end": 68,
+            "path": "pydantic_ai_slim/pydantic_ai/_utils.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_utils.py:41c111bdfce09f",
+            "sha256": "ce6b1318ed495f41fa8456a1319a97aa8eefc57873f7c87f9083ea2a8131c077",
+            "start": 1
+          },
+          {
+            "end": 1365,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:65ed5c6dd7f60b",
+            "sha256": "0698d3c33c02b1c2e36b8ac150d4c30e381ece7c3771535b5ee7878acc84a2b4",
+            "start": 1349
+          },
+          {
+            "end": 42,
+            "path": "pydantic_ai_slim/pydantic_ai/_function_schema.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_function_schema.py:f900b96ba1ce8d",
+            "sha256": "9b019b985aa2015db86aa78dea60f4746b980e882b7a158b11f35bc2d4030212",
+            "start": 1
+          }
+        ],
+        "baseline": [
+          {
+            "end": 128,
+            "path": "pydantic_ai_slim/pydantic_ai/_utils.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_utils.py:4b068e91adc409",
+            "sha256": "7ae8af50aa5f166e907d9f4f2f2c013fe22a899cbc96b82104f98260988c79a2",
+            "start": 69
+          },
+          {
+            "end": 1691,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:d1ad4f9744e5d1",
+            "sha256": "0bc9b2b806c94c38170d539f097842b137fb296975fcb0c36c653b12f20c8c5a",
+            "start": 1646
+          },
+          {
+            "end": 68,
+            "path": "pydantic_ai_slim/pydantic_ai/_utils.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_utils.py:41c111bdfce09f",
+            "sha256": "ce6b1318ed495f41fa8456a1319a97aa8eefc57873f7c87f9083ea2a8131c077",
+            "start": 1
+          },
+          {
+            "end": 1365,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:65ed5c6dd7f60b",
+            "sha256": "0698d3c33c02b1c2e36b8ac150d4c30e381ece7c3771535b5ee7878acc84a2b4",
+            "start": 1349
+          },
+          {
+            "end": 42,
+            "path": "pydantic_ai_slim/pydantic_ai/_function_schema.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_function_schema.py:f900b96ba1ce8d",
+            "sha256": "9b019b985aa2015db86aa78dea60f4746b980e882b7a158b11f35bc2d4030212",
+            "start": 1
+          }
+        ],
+        "multipart": [
+          {
+            "end": 128,
+            "path": "pydantic_ai_slim/pydantic_ai/_utils.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_utils.py:4b068e91adc409",
+            "sha256": "7ae8af50aa5f166e907d9f4f2f2c013fe22a899cbc96b82104f98260988c79a2",
+            "start": 69
+          },
+          {
+            "end": 68,
+            "path": "pydantic_ai_slim/pydantic_ai/_utils.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_utils.py:41c111bdfce09f",
+            "sha256": "ce6b1318ed495f41fa8456a1319a97aa8eefc57873f7c87f9083ea2a8131c077",
+            "start": 1
+          },
+          {
+            "end": 35,
+            "path": "pydantic_ai_slim/pydantic_ai/_system_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_system_prompt.py:0df64aef9a2ab3",
+            "sha256": "4c4021cd6803e7d0950247c23237292f8db86dd3d4d84b77dccb25b6649a1e30",
+            "start": 1
+          },
+          {
+            "end": 404,
+            "path": "pydantic_ai_slim/pydantic_ai/direct.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/direct.py:bd27d7b99208c0",
+            "sha256": "8b4207c9492a82b6df79ae59d95195ab27489708b06e02bcbc0a8b94a27ce786",
+            "start": 357
+          },
+          {
+            "end": 1107,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:89c6c6edb0434e",
+            "sha256": "99477a54a1344605e8619d206ce9b3d162a8a67d651c7bb92b571c71c5a457d8",
+            "start": 1102
+          }
+        ],
+        "text": [
+          {
+            "end": 128,
+            "path": "pydantic_ai_slim/pydantic_ai/_utils.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_utils.py:4b068e91adc409",
+            "sha256": "7ae8af50aa5f166e907d9f4f2f2c013fe22a899cbc96b82104f98260988c79a2",
+            "start": 69
+          },
+          {
+            "end": 68,
+            "path": "pydantic_ai_slim/pydantic_ai/_utils.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_utils.py:41c111bdfce09f",
+            "sha256": "ce6b1318ed495f41fa8456a1319a97aa8eefc57873f7c87f9083ea2a8131c077",
+            "start": 1
+          },
+          {
+            "end": 42,
+            "path": "pydantic_ai_slim/pydantic_ai/_function_schema.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_function_schema.py:f900b96ba1ce8d",
+            "sha256": "9b019b985aa2015db86aa78dea60f4746b980e882b7a158b11f35bc2d4030212",
+            "start": 1
+          },
+          {
+            "end": 151,
+            "path": "pydantic_ai_slim/pydantic_ai/_ssrf.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_ssrf.py:f95c8ef2f3c55c",
+            "sha256": "a422289078eca206842f6c6c35ab59178fd9d492fcbd0194ffda3985fbd36695",
+            "start": 101
+          },
+          {
+            "end": 357,
+            "path": "pydantic_ai_slim/pydantic_ai/direct.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/direct.py:6f172f8a765df5",
+            "sha256": "e2aba78e30d1f28a14f23622c044101f337e3c6f9cd1e3d8249a2ed1623b2775",
+            "start": 308
+          }
+        ],
+        "vector": [
+          {
+            "end": 128,
+            "path": "pydantic_ai_slim/pydantic_ai/_utils.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_utils.py:4b068e91adc409",
+            "sha256": "7ae8af50aa5f166e907d9f4f2f2c013fe22a899cbc96b82104f98260988c79a2",
+            "start": 69
+          },
+          {
+            "end": 1691,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:d1ad4f9744e5d1",
+            "sha256": "0bc9b2b806c94c38170d539f097842b137fb296975fcb0c36c653b12f20c8c5a",
+            "start": 1646
+          },
+          {
+            "end": 1365,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:65ed5c6dd7f60b",
+            "sha256": "0698d3c33c02b1c2e36b8ac150d4c30e381ece7c3771535b5ee7878acc84a2b4",
+            "start": 1349
+          },
+          {
+            "end": 1646,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:065671b923179d",
+            "sha256": "2157987474b833ea74f355f2b71cf320e7cc8946c0977b13bf9e4784c16b58ed",
+            "start": 1634
+          },
+          {
+            "end": 125,
+            "path": "pydantic_ai_slim/pydantic_ai/_a2a.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_a2a.py:a0ef0c7319d02a",
+            "sha256": "9eabbd378376149f743569f5b1a5202620c8c3ab0bd0f0e48356f646c15a7859",
+            "start": 124
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 128,
+            "path": "pydantic_ai_slim/pydantic_ai/_utils.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_utils.py:4b068e91adc409",
+            "sha256": "7ae8af50aa5f166e907d9f4f2f2c013fe22a899cbc96b82104f98260988c79a2",
+            "start": 69
+          },
+          {
+            "end": 68,
+            "path": "pydantic_ai_slim/pydantic_ai/_utils.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_utils.py:41c111bdfce09f",
+            "sha256": "ce6b1318ed495f41fa8456a1319a97aa8eefc57873f7c87f9083ea2a8131c077",
+            "start": 1
+          },
+          {
+            "end": 35,
+            "path": "pydantic_ai_slim/pydantic_ai/_system_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_system_prompt.py:0df64aef9a2ab3",
+            "sha256": "4c4021cd6803e7d0950247c23237292f8db86dd3d4d84b77dccb25b6649a1e30",
+            "start": 1
+          },
+          {
+            "end": 404,
+            "path": "pydantic_ai_slim/pydantic_ai/direct.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/direct.py:bd27d7b99208c0",
+            "sha256": "8b4207c9492a82b6df79ae59d95195ab27489708b06e02bcbc0a8b94a27ce786",
+            "start": 357
+          },
+          {
+            "end": 1107,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:89c6c6edb0434e",
+            "sha256": "99477a54a1344605e8619d206ce9b3d162a8a67d651c7bb92b571c71c5a457d8",
+            "start": 1102
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "adfe55442784ee23b506557965222ebb468788b6b657626e09a8dc13f9875ddc",
+          "line": 68,
+          "path": "pydantic_ai_slim/pydantic_ai/_function_schema.py",
+          "positions": {
+            "anchored": null,
+            "baseline": null,
+            "multipart": null,
+            "pool": 24,
+            "text": null,
+            "vector": null,
+            "wide_head": null
+          },
+          "symbol": "call"
+        },
+        {
+          "anchor_sha256": "24057725a43966915d1bc53b809a12774734d101e30239ad717ddea92a9813ed",
+          "line": 116,
+          "path": "pydantic_ai_slim/pydantic_ai/_utils.py",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": 1,
+            "vector": 1,
+            "wide_head": 1
+          },
+          "symbol": "run_in_executor"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "pydantic-07",
+      "pool_sha256": "19e00ffc130815438cc2085448b33bbfe6b9b76796f3b5f61d5698b6cb84ad48",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 202,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:9e51eb170efc44",
+            "sha256": "2bdf4c5c0de122d3aaad47e9301e8d416d896cc0c32e437c5eaf1efe3e1d4067",
+            "start": 172
+          },
+          {
+            "end": 228,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:8dc3b724cc3abc",
+            "sha256": "3ec7c5774dddf8d0b140c89516ec00d50e6a2afa03e75e60fdbb678aece1e56d",
+            "start": 224
+          },
+          {
+            "end": 112,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:9736065090117a",
+            "sha256": "f36c20681c2e654006414669ae336a78c3df0e0ca0d964e03e99c226bd48b143",
+            "start": 80
+          },
+          {
+            "end": 224,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:f606c2196e29df",
+            "sha256": "b45a2dbd2ae366e054872617889380c26c7e0aa8ca777f646d041d8edcc64e18",
+            "start": 202
+          },
+          {
+            "end": 275,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:7fd0595682880b",
+            "sha256": "eeb72119f07b1bb5a3267270259d9fccdcf0af42e0e9eceb352b76fc47062d84",
+            "start": 229
+          }
+        ],
+        "baseline": [
+          {
+            "end": 202,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:9e51eb170efc44",
+            "sha256": "2bdf4c5c0de122d3aaad47e9301e8d416d896cc0c32e437c5eaf1efe3e1d4067",
+            "start": 172
+          },
+          {
+            "end": 228,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:8dc3b724cc3abc",
+            "sha256": "3ec7c5774dddf8d0b140c89516ec00d50e6a2afa03e75e60fdbb678aece1e56d",
+            "start": 224
+          },
+          {
+            "end": 112,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:9736065090117a",
+            "sha256": "f36c20681c2e654006414669ae336a78c3df0e0ca0d964e03e99c226bd48b143",
+            "start": 80
+          },
+          {
+            "end": 224,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:f606c2196e29df",
+            "sha256": "b45a2dbd2ae366e054872617889380c26c7e0aa8ca777f646d041d8edcc64e18",
+            "start": 202
+          },
+          {
+            "end": 275,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:7fd0595682880b",
+            "sha256": "eeb72119f07b1bb5a3267270259d9fccdcf0af42e0e9eceb352b76fc47062d84",
+            "start": 229
+          }
+        ],
+        "multipart": [
+          {
+            "end": 202,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:9e51eb170efc44",
+            "sha256": "2bdf4c5c0de122d3aaad47e9301e8d416d896cc0c32e437c5eaf1efe3e1d4067",
+            "start": 172
+          },
+          {
+            "end": 228,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:8dc3b724cc3abc",
+            "sha256": "3ec7c5774dddf8d0b140c89516ec00d50e6a2afa03e75e60fdbb678aece1e56d",
+            "start": 224
+          },
+          {
+            "end": 112,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:9736065090117a",
+            "sha256": "f36c20681c2e654006414669ae336a78c3df0e0ca0d964e03e99c226bd48b143",
+            "start": 80
+          },
+          {
+            "end": 275,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:7fd0595682880b",
+            "sha256": "eeb72119f07b1bb5a3267270259d9fccdcf0af42e0e9eceb352b76fc47062d84",
+            "start": 229
+          },
+          {
+            "end": 224,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:f606c2196e29df",
+            "sha256": "b45a2dbd2ae366e054872617889380c26c7e0aa8ca777f646d041d8edcc64e18",
+            "start": 202
+          }
+        ],
+        "text": [
+          {
+            "end": 202,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:9e51eb170efc44",
+            "sha256": "2bdf4c5c0de122d3aaad47e9301e8d416d896cc0c32e437c5eaf1efe3e1d4067",
+            "start": 172
+          },
+          {
+            "end": 275,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:7fd0595682880b",
+            "sha256": "eeb72119f07b1bb5a3267270259d9fccdcf0af42e0e9eceb352b76fc47062d84",
+            "start": 229
+          },
+          {
+            "end": 64,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:1af51ede22eb58",
+            "sha256": "d1224cc5798c349336c7b196e4ba76a74c9e5bb86b7257749d4192c4e04a7cfd",
+            "start": 1
+          },
+          {
+            "end": 112,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:9736065090117a",
+            "sha256": "f36c20681c2e654006414669ae336a78c3df0e0ca0d964e03e99c226bd48b143",
+            "start": 80
+          },
+          {
+            "end": 228,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:8dc3b724cc3abc",
+            "sha256": "3ec7c5774dddf8d0b140c89516ec00d50e6a2afa03e75e60fdbb678aece1e56d",
+            "start": 224
+          }
+        ],
+        "vector": [
+          {
+            "end": 202,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:9e51eb170efc44",
+            "sha256": "2bdf4c5c0de122d3aaad47e9301e8d416d896cc0c32e437c5eaf1efe3e1d4067",
+            "start": 172
+          },
+          {
+            "end": 224,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:f606c2196e29df",
+            "sha256": "b45a2dbd2ae366e054872617889380c26c7e0aa8ca777f646d041d8edcc64e18",
+            "start": 202
+          },
+          {
+            "end": 228,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:8dc3b724cc3abc",
+            "sha256": "3ec7c5774dddf8d0b140c89516ec00d50e6a2afa03e75e60fdbb678aece1e56d",
+            "start": 224
+          },
+          {
+            "end": 112,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:9736065090117a",
+            "sha256": "f36c20681c2e654006414669ae336a78c3df0e0ca0d964e03e99c226bd48b143",
+            "start": 80
+          },
+          {
+            "end": 80,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:7f66d21e52eaac",
+            "sha256": "a8ef2723a14941fc618136da53b6341250d7364741b3f5b9d89ca23cb4f6f9fb",
+            "start": 79
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 202,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:9e51eb170efc44",
+            "sha256": "2bdf4c5c0de122d3aaad47e9301e8d416d896cc0c32e437c5eaf1efe3e1d4067",
+            "start": 172
+          },
+          {
+            "end": 228,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:8dc3b724cc3abc",
+            "sha256": "3ec7c5774dddf8d0b140c89516ec00d50e6a2afa03e75e60fdbb678aece1e56d",
+            "start": 224
+          },
+          {
+            "end": 112,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:9736065090117a",
+            "sha256": "f36c20681c2e654006414669ae336a78c3df0e0ca0d964e03e99c226bd48b143",
+            "start": 80
+          },
+          {
+            "end": 275,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:7fd0595682880b",
+            "sha256": "eeb72119f07b1bb5a3267270259d9fccdcf0af42e0e9eceb352b76fc47062d84",
+            "start": 229
+          },
+          {
+            "end": 224,
+            "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/concurrency.py:f606c2196e29df",
+            "sha256": "b45a2dbd2ae366e054872617889380c26c7e0aa8ca777f646d041d8edcc64e18",
+            "start": 202
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "aa463d482badc1cf3a41641062b5c0f2cccc975ff72550a0e5c323813f5b6788",
+          "line": 190,
+          "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": 1,
+            "vector": 1,
+            "wide_head": 1
+          },
+          "symbol": "acquire"
+        },
+        {
+          "anchor_sha256": "b8ea3ec79d0c4a263b20ad03eeeaeaa3791d3f7889a0fddf981c82f5378dca53",
+          "line": 253,
+          "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+          "positions": {
+            "anchored": 5,
+            "baseline": 5,
+            "multipart": 4,
+            "pool": 4,
+            "text": 2,
+            "vector": null,
+            "wide_head": 4
+          },
+          "symbol": "_limiter_context"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "pydantic-08",
+      "pool_sha256": "77e9d71ffc890356e3359dced5810b8ead76c3fee55bb3014069a35dcc4485b5",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 352,
+            "path": "pydantic_ai_slim/pydantic_ai/_parts_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_parts_manager.py:f55861c6d921c0",
+            "sha256": "57c60b2ddb8e483ada73a8048ed23968c72445e7181fc45aee3999c1836636ea",
+            "start": 316
+          },
+          {
+            "end": 2358,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:32c7a5d76bef7b",
+            "sha256": "0adebb50b7d012cc3e2d02dce0234f2d1a9e495e59e4a9a34285b60ab0eb2066",
+            "start": 2326
+          },
+          {
+            "end": 2197,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:4d2fb516fc658e",
+            "sha256": "ab19490a9badc2235d5e55114a864edc2d619b3fb3066497434a6354cf693f79",
+            "start": 2196
+          },
+          {
+            "end": 299,
+            "path": "pydantic_ai_slim/pydantic_ai/_parts_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_parts_manager.py:ff18fabe48058a",
+            "sha256": "7ddb40c65ca24abfd2a318e5f6e4e5edfdc4198f08f7d71c41f96a979df7628b",
+            "start": 268
+          },
+          {
+            "end": 104,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:841dacca44534e",
+            "sha256": "deb64e92b404ea92c419b79e5b45083b13225b4fe77f78ae275f0e85b1de786e",
+            "start": 75
+          }
+        ],
+        "baseline": [
+          {
+            "end": 352,
+            "path": "pydantic_ai_slim/pydantic_ai/_parts_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_parts_manager.py:f55861c6d921c0",
+            "sha256": "57c60b2ddb8e483ada73a8048ed23968c72445e7181fc45aee3999c1836636ea",
+            "start": 316
+          },
+          {
+            "end": 2358,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:32c7a5d76bef7b",
+            "sha256": "0adebb50b7d012cc3e2d02dce0234f2d1a9e495e59e4a9a34285b60ab0eb2066",
+            "start": 2326
+          },
+          {
+            "end": 2197,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:4d2fb516fc658e",
+            "sha256": "ab19490a9badc2235d5e55114a864edc2d619b3fb3066497434a6354cf693f79",
+            "start": 2196
+          },
+          {
+            "end": 2282,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:10a53f0a5fb499",
+            "sha256": "fb845771e7e5d866d420b0bdaa599991e0cbd22980fbc64478224376302c2e9c",
+            "start": 2232
+          },
+          {
+            "end": 299,
+            "path": "pydantic_ai_slim/pydantic_ai/_parts_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_parts_manager.py:ff18fabe48058a",
+            "sha256": "7ddb40c65ca24abfd2a318e5f6e4e5edfdc4198f08f7d71c41f96a979df7628b",
+            "start": 268
+          }
+        ],
+        "multipart": [
+          {
+            "end": 352,
+            "path": "pydantic_ai_slim/pydantic_ai/_parts_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_parts_manager.py:f55861c6d921c0",
+            "sha256": "57c60b2ddb8e483ada73a8048ed23968c72445e7181fc45aee3999c1836636ea",
+            "start": 316
+          },
+          {
+            "end": 2358,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:32c7a5d76bef7b",
+            "sha256": "0adebb50b7d012cc3e2d02dce0234f2d1a9e495e59e4a9a34285b60ab0eb2066",
+            "start": 2326
+          },
+          {
+            "end": 2282,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:10a53f0a5fb499",
+            "sha256": "fb845771e7e5d866d420b0bdaa599991e0cbd22980fbc64478224376302c2e9c",
+            "start": 2232
+          },
+          {
+            "end": 2232,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:20b687a1a2e82d",
+            "sha256": "09a011d53512155ebed9c236489d3236987af939d5af54c48ddab274eac0f584",
+            "start": 2197
+          },
+          {
+            "end": 104,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:841dacca44534e",
+            "sha256": "deb64e92b404ea92c419b79e5b45083b13225b4fe77f78ae275f0e85b1de786e",
+            "start": 75
+          }
+        ],
+        "text": [
+          {
+            "end": 2282,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:10a53f0a5fb499",
+            "sha256": "fb845771e7e5d866d420b0bdaa599991e0cbd22980fbc64478224376302c2e9c",
+            "start": 2232
+          },
+          {
+            "end": 352,
+            "path": "pydantic_ai_slim/pydantic_ai/_parts_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_parts_manager.py:f55861c6d921c0",
+            "sha256": "57c60b2ddb8e483ada73a8048ed23968c72445e7181fc45aee3999c1836636ea",
+            "start": 316
+          },
+          {
+            "end": 299,
+            "path": "pydantic_ai_slim/pydantic_ai/_parts_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_parts_manager.py:ff18fabe48058a",
+            "sha256": "7ddb40c65ca24abfd2a318e5f6e4e5edfdc4198f08f7d71c41f96a979df7628b",
+            "start": 268
+          },
+          {
+            "end": 2232,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:20b687a1a2e82d",
+            "sha256": "09a011d53512155ebed9c236489d3236987af939d5af54c48ddab274eac0f584",
+            "start": 2197
+          },
+          {
+            "end": 2358,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:32c7a5d76bef7b",
+            "sha256": "0adebb50b7d012cc3e2d02dce0234f2d1a9e495e59e4a9a34285b60ab0eb2066",
+            "start": 2326
+          }
+        ],
+        "vector": [
+          {
+            "end": 2197,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:4d2fb516fc658e",
+            "sha256": "ab19490a9badc2235d5e55114a864edc2d619b3fb3066497434a6354cf693f79",
+            "start": 2196
+          },
+          {
+            "end": 352,
+            "path": "pydantic_ai_slim/pydantic_ai/_parts_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_parts_manager.py:f55861c6d921c0",
+            "sha256": "57c60b2ddb8e483ada73a8048ed23968c72445e7181fc45aee3999c1836636ea",
+            "start": 316
+          },
+          {
+            "end": 2358,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:32c7a5d76bef7b",
+            "sha256": "0adebb50b7d012cc3e2d02dce0234f2d1a9e495e59e4a9a34285b60ab0eb2066",
+            "start": 2326
+          },
+          {
+            "end": 268,
+            "path": "pydantic_ai_slim/pydantic_ai/_parts_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_parts_manager.py:4b04bb9f6042dd",
+            "sha256": "8660a3e96cbeb5e1c57f75d1de0e7348fdec31ecd858514b0e45929a7817a962",
+            "start": 258
+          },
+          {
+            "end": 316,
+            "path": "pydantic_ai_slim/pydantic_ai/_parts_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_parts_manager.py:36dbc222dee3d4",
+            "sha256": "530098c8466e13302923be96a86015201013420a99862460ea6d78042281b3a6",
+            "start": 299
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 352,
+            "path": "pydantic_ai_slim/pydantic_ai/_parts_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_parts_manager.py:f55861c6d921c0",
+            "sha256": "57c60b2ddb8e483ada73a8048ed23968c72445e7181fc45aee3999c1836636ea",
+            "start": 316
+          },
+          {
+            "end": 2358,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:32c7a5d76bef7b",
+            "sha256": "0adebb50b7d012cc3e2d02dce0234f2d1a9e495e59e4a9a34285b60ab0eb2066",
+            "start": 2326
+          },
+          {
+            "end": 2282,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:10a53f0a5fb499",
+            "sha256": "fb845771e7e5d866d420b0bdaa599991e0cbd22980fbc64478224376302c2e9c",
+            "start": 2232
+          },
+          {
+            "end": 2232,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:20b687a1a2e82d",
+            "sha256": "09a011d53512155ebed9c236489d3236987af939d5af54c48ddab274eac0f584",
+            "start": 2197
+          },
+          {
+            "end": 316,
+            "path": "pydantic_ai_slim/pydantic_ai/_parts_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_parts_manager.py:36dbc222dee3d4",
+            "sha256": "530098c8466e13302923be96a86015201013420a99862460ea6d78042281b3a6",
+            "start": 299
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "f60c5ea21d13b924d8c747834ec5e5d378a7c62c81da0290df4a76bb2a2191c3",
+          "line": 71,
+          "path": "pydantic_ai_slim/pydantic_ai/_parts_manager.py",
+          "positions": {
+            "anchored": null,
+            "baseline": null,
+            "multipart": null,
+            "pool": 18,
+            "text": null,
+            "vector": null,
+            "wide_head": null
+          },
+          "symbol": "get_parts"
+        },
+        {
+          "anchor_sha256": "ceb82e70bc3aa2198676a0a5a90b64cb581791dbbf0a6ad02b32c1e24db4c8ce",
+          "line": 2238,
+          "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+          "positions": {
+            "anchored": null,
+            "baseline": 4,
+            "multipart": 3,
+            "pool": 3,
+            "text": 1,
+            "vector": null,
+            "wide_head": 3
+          },
+          "symbol": "as_part"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "pydantic-09",
+      "pool_sha256": "c92115cb1cfb678bbcc3105066d97892376773a3a72b91a9372a2be858505421",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 1910,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:c23812f02d8262",
+            "sha256": "16b48ae72cd015924be3b73b9d0531558b375497ded0a961fb86d6f1c0add984",
+            "start": 1876
+          },
+          {
+            "end": 856,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:7988c6bf0cb11b",
+            "sha256": "d7442d42c089bb3c501a5b8db18a6c104bf2c208fac1fc3f9d82ad64fbe2fde1",
+            "start": 819
+          },
+          {
+            "end": 180,
+            "path": "pydantic_ai_slim/pydantic_ai/run.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/run.py:a4423b0d77aadb",
+            "sha256": "34dd6ce5a9e69995018ca57e2f624a0225dff3532339b9c72fbbc121b2b4fbe4",
+            "start": 130
+          },
+          {
+            "end": 222,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:07ab62554f90c5",
+            "sha256": "12a48f24609b1de6ea7528a7907d255e682efed1cb9f3f689036d0c71d3b3f25",
+            "start": 197
+          },
+          {
+            "end": 223,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:56fa88fc18b720",
+            "sha256": "434620b7e86790ef155cd2e942dca77d7ea239ab563930c0513b0de4dd41112d",
+            "start": 222
+          }
+        ],
+        "baseline": [
+          {
+            "end": 1910,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:c23812f02d8262",
+            "sha256": "16b48ae72cd015924be3b73b9d0531558b375497ded0a961fb86d6f1c0add984",
+            "start": 1876
+          },
+          {
+            "end": 856,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:7988c6bf0cb11b",
+            "sha256": "d7442d42c089bb3c501a5b8db18a6c104bf2c208fac1fc3f9d82ad64fbe2fde1",
+            "start": 819
+          },
+          {
+            "end": 180,
+            "path": "pydantic_ai_slim/pydantic_ai/run.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/run.py:a4423b0d77aadb",
+            "sha256": "34dd6ce5a9e69995018ca57e2f624a0225dff3532339b9c72fbbc121b2b4fbe4",
+            "start": 130
+          },
+          {
+            "end": 222,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:07ab62554f90c5",
+            "sha256": "12a48f24609b1de6ea7528a7907d255e682efed1cb9f3f689036d0c71d3b3f25",
+            "start": 197
+          },
+          {
+            "end": 223,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:56fa88fc18b720",
+            "sha256": "434620b7e86790ef155cd2e942dca77d7ea239ab563930c0513b0de4dd41112d",
+            "start": 222
+          }
+        ],
+        "multipart": [
+          {
+            "end": 1910,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:c23812f02d8262",
+            "sha256": "16b48ae72cd015924be3b73b9d0531558b375497ded0a961fb86d6f1c0add984",
+            "start": 1876
+          },
+          {
+            "end": 856,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:7988c6bf0cb11b",
+            "sha256": "d7442d42c089bb3c501a5b8db18a6c104bf2c208fac1fc3f9d82ad64fbe2fde1",
+            "start": 819
+          },
+          {
+            "end": 180,
+            "path": "pydantic_ai_slim/pydantic_ai/run.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/run.py:a4423b0d77aadb",
+            "sha256": "34dd6ce5a9e69995018ca57e2f624a0225dff3532339b9c72fbbc121b2b4fbe4",
+            "start": 130
+          },
+          {
+            "end": 222,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:07ab62554f90c5",
+            "sha256": "12a48f24609b1de6ea7528a7907d255e682efed1cb9f3f689036d0c71d3b3f25",
+            "start": 197
+          },
+          {
+            "end": 743,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:ff5b046df5aae5",
+            "sha256": "0827d899c303cc53537ebe3237b893e6570b4f60763f7e1862c9c49345f5ab8a",
+            "start": 711
+          }
+        ],
+        "text": [
+          {
+            "end": 180,
+            "path": "pydantic_ai_slim/pydantic_ai/run.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/run.py:a4423b0d77aadb",
+            "sha256": "34dd6ce5a9e69995018ca57e2f624a0225dff3532339b9c72fbbc121b2b4fbe4",
+            "start": 130
+          },
+          {
+            "end": 1910,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:c23812f02d8262",
+            "sha256": "16b48ae72cd015924be3b73b9d0531558b375497ded0a961fb86d6f1c0add984",
+            "start": 1876
+          },
+          {
+            "end": 856,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:7988c6bf0cb11b",
+            "sha256": "d7442d42c089bb3c501a5b8db18a6c104bf2c208fac1fc3f9d82ad64fbe2fde1",
+            "start": 819
+          },
+          {
+            "end": 743,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:ff5b046df5aae5",
+            "sha256": "0827d899c303cc53537ebe3237b893e6570b4f60763f7e1862c9c49345f5ab8a",
+            "start": 711
+          },
+          {
+            "end": 335,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:87db031457fa12",
+            "sha256": "2b5af4496aa5979dccd3570c1d48f7ba884a8407677c92750eeddfaf1764216b",
+            "start": 298
+          }
+        ],
+        "vector": [
+          {
+            "end": 1910,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:c23812f02d8262",
+            "sha256": "16b48ae72cd015924be3b73b9d0531558b375497ded0a961fb86d6f1c0add984",
+            "start": 1876
+          },
+          {
+            "end": 222,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:07ab62554f90c5",
+            "sha256": "12a48f24609b1de6ea7528a7907d255e682efed1cb9f3f689036d0c71d3b3f25",
+            "start": 197
+          },
+          {
+            "end": 856,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:7988c6bf0cb11b",
+            "sha256": "d7442d42c089bb3c501a5b8db18a6c104bf2c208fac1fc3f9d82ad64fbe2fde1",
+            "start": 819
+          },
+          {
+            "end": 223,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:56fa88fc18b720",
+            "sha256": "434620b7e86790ef155cd2e942dca77d7ea239ab563930c0513b0de4dd41112d",
+            "start": 222
+          },
+          {
+            "end": 1912,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:5e026502191770",
+            "sha256": "e9cbfa39440408e8f99d7cd1b129f5fed45a16228d2817483a94e5461e7e3f32",
+            "start": 1911
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 1910,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:c23812f02d8262",
+            "sha256": "16b48ae72cd015924be3b73b9d0531558b375497ded0a961fb86d6f1c0add984",
+            "start": 1876
+          },
+          {
+            "end": 856,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:7988c6bf0cb11b",
+            "sha256": "d7442d42c089bb3c501a5b8db18a6c104bf2c208fac1fc3f9d82ad64fbe2fde1",
+            "start": 819
+          },
+          {
+            "end": 180,
+            "path": "pydantic_ai_slim/pydantic_ai/run.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/run.py:a4423b0d77aadb",
+            "sha256": "34dd6ce5a9e69995018ca57e2f624a0225dff3532339b9c72fbbc121b2b4fbe4",
+            "start": 130
+          },
+          {
+            "end": 222,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:07ab62554f90c5",
+            "sha256": "12a48f24609b1de6ea7528a7907d255e682efed1cb9f3f689036d0c71d3b3f25",
+            "start": 197
+          },
+          {
+            "end": 743,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:ff5b046df5aae5",
+            "sha256": "0827d899c303cc53537ebe3237b893e6570b4f60763f7e1862c9c49345f5ab8a",
+            "start": 711
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "1f96427e2e16aa63e81d5624fe46c62a094e58d5f4b09691980203fb61871f2d",
+          "line": 494,
+          "path": "pydantic_ai_slim/pydantic_ai/run.py",
+          "positions": {
+            "anchored": null,
+            "baseline": null,
+            "multipart": null,
+            "pool": 6,
+            "text": null,
+            "vector": null,
+            "wide_head": null
+          },
+          "symbol": "new_messages"
+        },
+        {
+          "anchor_sha256": "40e33e22c7205eae5c356384dfa3bf9d729efffd4ec6c06017d8083705d3fee3",
+          "line": 1888,
+          "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": 2,
+            "vector": 1,
+            "wide_head": 1
+          },
+          "symbol": "_first_new_message_index"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "pydantic-10",
+      "pool_sha256": "cd207c78fb35be3594fca691826663b3e6dae7331f4b9f49410f6d91ea2fa02a",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 537,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:aa3041e9c970ae",
+            "sha256": "342e9fd23c6f66a02486f4225569234f402f7a026c50a664414df0c7f81423d0",
+            "start": 526
+          },
+          {
+            "end": 200,
+            "path": "pydantic_ai_slim/pydantic_ai/_json_schema.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_json_schema.py:2fa37a94949fbb",
+            "sha256": "957b654c1c2157108d3098455432ff051b915b4018b47ce124c8a5bd6c9c8f9f",
+            "start": 156
+          },
+          {
+            "end": 702,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:c90b3f509127fd",
+            "sha256": "7d2fc81e2e3764989d49474e8139fec35d24e0a3a200c37907b8c2df6457f404",
+            "start": 643
+          },
+          {
+            "end": 525,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:c32a9d6980bb94",
+            "sha256": "fa3d997e0d9cca107c813a5461725a52f99fd8d6888a1e4d7b6fff4ac13ce3d9",
+            "start": 482
+          },
+          {
+            "end": 58,
+            "path": "pydantic_ai_slim/pydantic_ai/_json_schema.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_json_schema.py:3c74516ad042be",
+            "sha256": "5a4033a17faa27eb913a3e677d72ec4c62d99362952ece598eeccdb8baff0092",
+            "start": 17
+          }
+        ],
+        "baseline": [
+          {
+            "end": 537,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:aa3041e9c970ae",
+            "sha256": "342e9fd23c6f66a02486f4225569234f402f7a026c50a664414df0c7f81423d0",
+            "start": 526
+          },
+          {
+            "end": 200,
+            "path": "pydantic_ai_slim/pydantic_ai/_json_schema.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_json_schema.py:2fa37a94949fbb",
+            "sha256": "957b654c1c2157108d3098455432ff051b915b4018b47ce124c8a5bd6c9c8f9f",
+            "start": 156
+          },
+          {
+            "end": 702,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:c90b3f509127fd",
+            "sha256": "7d2fc81e2e3764989d49474e8139fec35d24e0a3a200c37907b8c2df6457f404",
+            "start": 643
+          },
+          {
+            "end": 525,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:c32a9d6980bb94",
+            "sha256": "fa3d997e0d9cca107c813a5461725a52f99fd8d6888a1e4d7b6fff4ac13ce3d9",
+            "start": 482
+          },
+          {
+            "end": 58,
+            "path": "pydantic_ai_slim/pydantic_ai/_json_schema.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_json_schema.py:3c74516ad042be",
+            "sha256": "5a4033a17faa27eb913a3e677d72ec4c62d99362952ece598eeccdb8baff0092",
+            "start": 17
+          }
+        ],
+        "multipart": [
+          {
+            "end": 537,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:aa3041e9c970ae",
+            "sha256": "342e9fd23c6f66a02486f4225569234f402f7a026c50a664414df0c7f81423d0",
+            "start": 526
+          },
+          {
+            "end": 200,
+            "path": "pydantic_ai_slim/pydantic_ai/_json_schema.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_json_schema.py:2fa37a94949fbb",
+            "sha256": "957b654c1c2157108d3098455432ff051b915b4018b47ce124c8a5bd6c9c8f9f",
+            "start": 156
+          },
+          {
+            "end": 702,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:c90b3f509127fd",
+            "sha256": "7d2fc81e2e3764989d49474e8139fec35d24e0a3a200c37907b8c2df6457f404",
+            "start": 643
+          },
+          {
+            "end": 525,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:c32a9d6980bb94",
+            "sha256": "fa3d997e0d9cca107c813a5461725a52f99fd8d6888a1e4d7b6fff4ac13ce3d9",
+            "start": 482
+          },
+          {
+            "end": 642,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:d296f3f046d765",
+            "sha256": "33e7dab342004e6b1b4b6be5d975b548b7d3b3b37725d6746e9f15a1aa67245d",
+            "start": 617
+          }
+        ],
+        "text": [
+          {
+            "end": 200,
+            "path": "pydantic_ai_slim/pydantic_ai/_json_schema.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_json_schema.py:2fa37a94949fbb",
+            "sha256": "957b654c1c2157108d3098455432ff051b915b4018b47ce124c8a5bd6c9c8f9f",
+            "start": 156
+          },
+          {
+            "end": 537,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:aa3041e9c970ae",
+            "sha256": "342e9fd23c6f66a02486f4225569234f402f7a026c50a664414df0c7f81423d0",
+            "start": 526
+          },
+          {
+            "end": 58,
+            "path": "pydantic_ai_slim/pydantic_ai/_json_schema.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_json_schema.py:3c74516ad042be",
+            "sha256": "5a4033a17faa27eb913a3e677d72ec4c62d99362952ece598eeccdb8baff0092",
+            "start": 17
+          },
+          {
+            "end": 702,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:c90b3f509127fd",
+            "sha256": "7d2fc81e2e3764989d49474e8139fec35d24e0a3a200c37907b8c2df6457f404",
+            "start": 643
+          },
+          {
+            "end": 525,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:c32a9d6980bb94",
+            "sha256": "fa3d997e0d9cca107c813a5461725a52f99fd8d6888a1e4d7b6fff4ac13ce3d9",
+            "start": 482
+          }
+        ],
+        "vector": [
+          {
+            "end": 537,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:aa3041e9c970ae",
+            "sha256": "342e9fd23c6f66a02486f4225569234f402f7a026c50a664414df0c7f81423d0",
+            "start": 526
+          },
+          {
+            "end": 702,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:c90b3f509127fd",
+            "sha256": "7d2fc81e2e3764989d49474e8139fec35d24e0a3a200c37907b8c2df6457f404",
+            "start": 643
+          },
+          {
+            "end": 200,
+            "path": "pydantic_ai_slim/pydantic_ai/_json_schema.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_json_schema.py:2fa37a94949fbb",
+            "sha256": "957b654c1c2157108d3098455432ff051b915b4018b47ce124c8a5bd6c9c8f9f",
+            "start": 156
+          },
+          {
+            "end": 642,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:d296f3f046d765",
+            "sha256": "33e7dab342004e6b1b4b6be5d975b548b7d3b3b37725d6746e9f15a1aa67245d",
+            "start": 617
+          },
+          {
+            "end": 525,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:c32a9d6980bb94",
+            "sha256": "fa3d997e0d9cca107c813a5461725a52f99fd8d6888a1e4d7b6fff4ac13ce3d9",
+            "start": 482
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 537,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:aa3041e9c970ae",
+            "sha256": "342e9fd23c6f66a02486f4225569234f402f7a026c50a664414df0c7f81423d0",
+            "start": 526
+          },
+          {
+            "end": 200,
+            "path": "pydantic_ai_slim/pydantic_ai/_json_schema.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_json_schema.py:2fa37a94949fbb",
+            "sha256": "957b654c1c2157108d3098455432ff051b915b4018b47ce124c8a5bd6c9c8f9f",
+            "start": 156
+          },
+          {
+            "end": 702,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:c90b3f509127fd",
+            "sha256": "7d2fc81e2e3764989d49474e8139fec35d24e0a3a200c37907b8c2df6457f404",
+            "start": 643
+          },
+          {
+            "end": 525,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:c32a9d6980bb94",
+            "sha256": "fa3d997e0d9cca107c813a5461725a52f99fd8d6888a1e4d7b6fff4ac13ce3d9",
+            "start": 482
+          },
+          {
+            "end": 642,
+            "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/function_signature.py:d296f3f046d765",
+            "sha256": "33e7dab342004e6b1b4b6be5d975b548b7d3b3b37725d6746e9f15a1aa67245d",
+            "start": 617
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "9679885b8991a23d75ee4bc10c78b95b8fdb9876b384e5174d588be4c7616601",
+          "line": 532,
+          "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": 2,
+            "vector": 1,
+            "wide_head": 1
+          },
+          "symbol": "_schema_allows_null"
+        },
+        {
+          "anchor_sha256": "a8364c9fa4513944653af3e04c2dcc79f09632212923b3616aa3b1c6d3b49003",
+          "line": 190,
+          "path": "pydantic_ai_slim/pydantic_ai/_json_schema.py",
+          "positions": {
+            "anchored": 2,
+            "baseline": 2,
+            "multipart": 2,
+            "pool": 2,
+            "text": 1,
+            "vector": 3,
+            "wide_head": 2
+          },
+          "symbol": "_simplify_nullable_union"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "pydantic-11",
+      "pool_sha256": "b35228dffa6f2bc1d1c72d07009985af9c6da6143929845c89453bcb4e13ca21",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 184,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:ee7a4135bca2f2",
+            "sha256": "4adeb7809e8d1eb9a0458b1e004dd9e13b34b1ea3a8568698a98d7226a713da4",
+            "start": 143
+          },
+          {
+            "end": 589,
+            "path": "pydantic_ai_slim/pydantic_ai/tools.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tools.py:5c03fa7918c9ae",
+            "sha256": "5eb48b31860bfbc69db148756876aef239f3b849a5b560ad4d096490c722ad04",
+            "start": 554
+          },
+          {
+            "end": 1493,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:e91a5238106535",
+            "sha256": "169d91430ea03102619eb4a5e887d542d1a00863a239bc4e453563f30bb4b2f2",
+            "start": 1454
+          },
+          {
+            "end": 470,
+            "path": "pydantic_ai_slim/pydantic_ai/tools.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tools.py:89fb9f86fec595",
+            "sha256": "9e0a3b0006fadb167862973dceb2da14cfb9779d0c21b29e383d3c44c01f93b3",
+            "start": 451
+          },
+          {
+            "end": 678,
+            "path": "pydantic_ai_slim/pydantic_ai/tools.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tools.py:de2404bd879e9f",
+            "sha256": "a106315014ff655fafe378fc41971e4e3fe1519493d916368e55034c9a432b0a",
+            "start": 640
+          }
+        ],
+        "baseline": [
+          {
+            "end": 184,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:ee7a4135bca2f2",
+            "sha256": "4adeb7809e8d1eb9a0458b1e004dd9e13b34b1ea3a8568698a98d7226a713da4",
+            "start": 143
+          },
+          {
+            "end": 589,
+            "path": "pydantic_ai_slim/pydantic_ai/tools.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tools.py:5c03fa7918c9ae",
+            "sha256": "5eb48b31860bfbc69db148756876aef239f3b849a5b560ad4d096490c722ad04",
+            "start": 554
+          },
+          {
+            "end": 1493,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:e91a5238106535",
+            "sha256": "169d91430ea03102619eb4a5e887d542d1a00863a239bc4e453563f30bb4b2f2",
+            "start": 1454
+          },
+          {
+            "end": 470,
+            "path": "pydantic_ai_slim/pydantic_ai/tools.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tools.py:89fb9f86fec595",
+            "sha256": "9e0a3b0006fadb167862973dceb2da14cfb9779d0c21b29e383d3c44c01f93b3",
+            "start": 451
+          },
+          {
+            "end": 1576,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:d547087905d203",
+            "sha256": "669864dcee00f6af03b115b9dccdaea5c55afc0c58f634b340a6f737892cec5e",
+            "start": 1538
+          }
+        ],
+        "multipart": [
+          {
+            "end": 184,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:ee7a4135bca2f2",
+            "sha256": "4adeb7809e8d1eb9a0458b1e004dd9e13b34b1ea3a8568698a98d7226a713da4",
+            "start": 143
+          },
+          {
+            "end": 589,
+            "path": "pydantic_ai_slim/pydantic_ai/tools.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tools.py:5c03fa7918c9ae",
+            "sha256": "5eb48b31860bfbc69db148756876aef239f3b849a5b560ad4d096490c722ad04",
+            "start": 554
+          },
+          {
+            "end": 41,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:3e0b5c30af430d",
+            "sha256": "d64caaf212e7343760c4280460118719607fde46a055076f81413256c5a39716",
+            "start": 1
+          },
+          {
+            "end": 108,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:a3485b04cec961",
+            "sha256": "bfcebe0386f5f68c5d148c4741d70276237fc60215cfc98bfaf166621ee8cc61",
+            "start": 68
+          },
+          {
+            "end": 678,
+            "path": "pydantic_ai_slim/pydantic_ai/tools.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tools.py:de2404bd879e9f",
+            "sha256": "a106315014ff655fafe378fc41971e4e3fe1519493d916368e55034c9a432b0a",
+            "start": 640
+          }
+        ],
+        "text": [
+          {
+            "end": 470,
+            "path": "pydantic_ai_slim/pydantic_ai/tools.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tools.py:89fb9f86fec595",
+            "sha256": "9e0a3b0006fadb167862973dceb2da14cfb9779d0c21b29e383d3c44c01f93b3",
+            "start": 451
+          },
+          {
+            "end": 184,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:ee7a4135bca2f2",
+            "sha256": "4adeb7809e8d1eb9a0458b1e004dd9e13b34b1ea3a8568698a98d7226a713da4",
+            "start": 143
+          },
+          {
+            "end": 108,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:a3485b04cec961",
+            "sha256": "bfcebe0386f5f68c5d148c4741d70276237fc60215cfc98bfaf166621ee8cc61",
+            "start": 68
+          },
+          {
+            "end": 589,
+            "path": "pydantic_ai_slim/pydantic_ai/tools.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tools.py:5c03fa7918c9ae",
+            "sha256": "5eb48b31860bfbc69db148756876aef239f3b849a5b560ad4d096490c722ad04",
+            "start": 554
+          },
+          {
+            "end": 122,
+            "path": "pydantic_ai_slim/pydantic_ai/tools.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tools.py:bc108afc32f3bf",
+            "sha256": "a2cdfad4e04698bd5a1e98263421e09af64629bd01d0ffa9e125baf0ac05dfc6",
+            "start": 65
+          }
+        ],
+        "vector": [
+          {
+            "end": 1493,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:e91a5238106535",
+            "sha256": "169d91430ea03102619eb4a5e887d542d1a00863a239bc4e453563f30bb4b2f2",
+            "start": 1454
+          },
+          {
+            "end": 1576,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:d547087905d203",
+            "sha256": "669864dcee00f6af03b115b9dccdaea5c55afc0c58f634b340a6f737892cec5e",
+            "start": 1538
+          },
+          {
+            "end": 41,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:3e0b5c30af430d",
+            "sha256": "d64caaf212e7343760c4280460118719607fde46a055076f81413256c5a39716",
+            "start": 1
+          },
+          {
+            "end": 184,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:ee7a4135bca2f2",
+            "sha256": "4adeb7809e8d1eb9a0458b1e004dd9e13b34b1ea3a8568698a98d7226a713da4",
+            "start": 143
+          },
+          {
+            "end": 589,
+            "path": "pydantic_ai_slim/pydantic_ai/tools.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tools.py:5c03fa7918c9ae",
+            "sha256": "5eb48b31860bfbc69db148756876aef239f3b849a5b560ad4d096490c722ad04",
+            "start": 554
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 184,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:ee7a4135bca2f2",
+            "sha256": "4adeb7809e8d1eb9a0458b1e004dd9e13b34b1ea3a8568698a98d7226a713da4",
+            "start": 143
+          },
+          {
+            "end": 589,
+            "path": "pydantic_ai_slim/pydantic_ai/tools.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tools.py:5c03fa7918c9ae",
+            "sha256": "5eb48b31860bfbc69db148756876aef239f3b849a5b560ad4d096490c722ad04",
+            "start": 554
+          },
+          {
+            "end": 41,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:3e0b5c30af430d",
+            "sha256": "d64caaf212e7343760c4280460118719607fde46a055076f81413256c5a39716",
+            "start": 1
+          },
+          {
+            "end": 108,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:a3485b04cec961",
+            "sha256": "bfcebe0386f5f68c5d148c4741d70276237fc60215cfc98bfaf166621ee8cc61",
+            "start": 68
+          },
+          {
+            "end": 122,
+            "path": "pydantic_ai_slim/pydantic_ai/tools.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tools.py:bc108afc32f3bf",
+            "sha256": "a2cdfad4e04698bd5a1e98263421e09af64629bd01d0ffa9e125baf0ac05dfc6",
+            "start": 65
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "69036ff51ff43839fbc1bf7308625277f4c6684fca4ce8fdad84531bc3f643d8",
+          "line": 722,
+          "path": "pydantic_ai_slim/pydantic_ai/tools.py",
+          "positions": {
+            "anchored": null,
+            "baseline": null,
+            "multipart": null,
+            "pool": 10,
+            "text": null,
+            "vector": null,
+            "wide_head": null
+          },
+          "symbol": "defer"
+        },
+        {
+          "anchor_sha256": "c21129d8b5289ed50334ca9fb13c34ce558c0e431e1b5512c35e86369ba1195e",
+          "line": 151,
+          "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": 2,
+            "vector": 4,
+            "wide_head": 1
+          },
+          "symbol": "get_parallel_execution_mode"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "pydantic-12",
+      "pool_sha256": "19fe0cede7365817c821fedbc678a4fc911fc390bbe69f7871e35fb8e704e9ea",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 518,
+            "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_output.py:5e44e85aadf470",
+            "sha256": "2e177a29a9a27d4d82d3b8902ac880924d27bbba401444e8f6caab46feeee106",
+            "start": 467
+          },
+          {
+            "end": 72,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:d084775f1d8e92",
+            "sha256": "94107a97592c8e93d3ed57e214f0ddd0c2fe4d3840dda933e22dedffa8fc5620",
+            "start": 17
+          },
+          {
+            "end": 633,
+            "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_output.py:519c5558c50bf1",
+            "sha256": "94637f202d34c2153509a7ec7c142e28442f336a9b6da6bf3549875a8d3f1296",
+            "start": 615
+          },
+          {
+            "end": 479,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:af36790d3e7486",
+            "sha256": "258db53eb945fecfcd05779a811d237b2239bf495c6399e98b2717b37fb56638",
+            "start": 429
+          },
+          {
+            "end": 115,
+            "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_output.py:5c5266d2265768",
+            "sha256": "5eab49ade9e6302dba0578abe343faeb6866c5e92a66e4b64b8000e6535ace94",
+            "start": 83
+          }
+        ],
+        "baseline": [
+          {
+            "end": 518,
+            "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_output.py:5e44e85aadf470",
+            "sha256": "2e177a29a9a27d4d82d3b8902ac880924d27bbba401444e8f6caab46feeee106",
+            "start": 467
+          },
+          {
+            "end": 72,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:d084775f1d8e92",
+            "sha256": "94107a97592c8e93d3ed57e214f0ddd0c2fe4d3840dda933e22dedffa8fc5620",
+            "start": 17
+          },
+          {
+            "end": 633,
+            "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_output.py:519c5558c50bf1",
+            "sha256": "94637f202d34c2153509a7ec7c142e28442f336a9b6da6bf3549875a8d3f1296",
+            "start": 615
+          },
+          {
+            "end": 479,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:af36790d3e7486",
+            "sha256": "258db53eb945fecfcd05779a811d237b2239bf495c6399e98b2717b37fb56638",
+            "start": 429
+          },
+          {
+            "end": 392,
+            "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_output.py:7c8821c7aa84b7",
+            "sha256": "d5a104539f9c4d07702a245a29d53cc173a370a8fb7e30d6f9d39507bdb602d8",
+            "start": 344
+          }
+        ],
+        "multipart": [
+          {
+            "end": 518,
+            "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_output.py:5e44e85aadf470",
+            "sha256": "2e177a29a9a27d4d82d3b8902ac880924d27bbba401444e8f6caab46feeee106",
+            "start": 467
+          },
+          {
+            "end": 72,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:d084775f1d8e92",
+            "sha256": "94107a97592c8e93d3ed57e214f0ddd0c2fe4d3840dda933e22dedffa8fc5620",
+            "start": 17
+          },
+          {
+            "end": 15,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:f1d483a05e070a",
+            "sha256": "cf962fbd9697d3b498b59a88ea23ba9af829143536b1007dbd505918f7493f36",
+            "start": 1
+          },
+          {
+            "end": 890,
+            "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_output.py:3f1cfeebfb7e25",
+            "sha256": "6a36e74c09c307dfc50ab0ca26b7a2064aab828fb34b750d7ab7667b372b7b6f",
+            "start": 836
+          },
+          {
+            "end": 115,
+            "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_output.py:5c5266d2265768",
+            "sha256": "5eab49ade9e6302dba0578abe343faeb6866c5e92a66e4b64b8000e6535ace94",
+            "start": 83
+          }
+        ],
+        "text": [
+          {
+            "end": 72,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:d084775f1d8e92",
+            "sha256": "94107a97592c8e93d3ed57e214f0ddd0c2fe4d3840dda933e22dedffa8fc5620",
+            "start": 17
+          },
+          {
+            "end": 479,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:af36790d3e7486",
+            "sha256": "258db53eb945fecfcd05779a811d237b2239bf495c6399e98b2717b37fb56638",
+            "start": 429
+          },
+          {
+            "end": 890,
+            "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_output.py:3f1cfeebfb7e25",
+            "sha256": "6a36e74c09c307dfc50ab0ca26b7a2064aab828fb34b750d7ab7667b372b7b6f",
+            "start": 836
+          },
+          {
+            "end": 15,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:f1d483a05e070a",
+            "sha256": "cf962fbd9697d3b498b59a88ea23ba9af829143536b1007dbd505918f7493f36",
+            "start": 1
+          },
+          {
+            "end": 179,
+            "path": "pydantic_ai_slim/pydantic_ai/output.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/output.py:2ef382bd08a39c",
+            "sha256": "a9a44ee84af33bef0a0e39522774a1c8c418b68e196843afc92f426c8dc02b86",
+            "start": 142
+          }
+        ],
+        "vector": [
+          {
+            "end": 518,
+            "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_output.py:5e44e85aadf470",
+            "sha256": "2e177a29a9a27d4d82d3b8902ac880924d27bbba401444e8f6caab46feeee106",
+            "start": 467
+          },
+          {
+            "end": 633,
+            "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_output.py:519c5558c50bf1",
+            "sha256": "94637f202d34c2153509a7ec7c142e28442f336a9b6da6bf3549875a8d3f1296",
+            "start": 615
+          },
+          {
+            "end": 392,
+            "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_output.py:7c8821c7aa84b7",
+            "sha256": "d5a104539f9c4d07702a245a29d53cc173a370a8fb7e30d6f9d39507bdb602d8",
+            "start": 344
+          },
+          {
+            "end": 124,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:7798505fb418ad",
+            "sha256": "12f6e9101fa310ba23b58d8808e2236839f1164808171e347d241f1d8d949ae3",
+            "start": 118
+          },
+          {
+            "end": 250,
+            "path": "pydantic_ai_slim/pydantic_ai/result.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/result.py:ad47f82a2f4e38",
+            "sha256": "8d498d47bd634a820fd1602b5aa57ab965efdf91edb1cf7b2d24ae21020864e8",
+            "start": 225
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 518,
+            "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_output.py:5e44e85aadf470",
+            "sha256": "2e177a29a9a27d4d82d3b8902ac880924d27bbba401444e8f6caab46feeee106",
+            "start": 467
+          },
+          {
+            "end": 72,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:d084775f1d8e92",
+            "sha256": "94107a97592c8e93d3ed57e214f0ddd0c2fe4d3840dda933e22dedffa8fc5620",
+            "start": 17
+          },
+          {
+            "end": 15,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_template.py:f1d483a05e070a",
+            "sha256": "cf962fbd9697d3b498b59a88ea23ba9af829143536b1007dbd505918f7493f36",
+            "start": 1
+          },
+          {
+            "end": 890,
+            "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_output.py:3f1cfeebfb7e25",
+            "sha256": "6a36e74c09c307dfc50ab0ca26b7a2064aab828fb34b750d7ab7667b372b7b6f",
+            "start": 836
+          },
+          {
+            "end": 250,
+            "path": "pydantic_ai_slim/pydantic_ai/result.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/result.py:ad47f82a2f4e38",
+            "sha256": "8d498d47bd634a820fd1602b5aa57ab965efdf91edb1cf7b2d24ae21020864e8",
+            "start": 225
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "a1cc4fbf393b14b00974017c7f5a4c04bf9dd772897c0370d193d3cc2e9cf99c",
+          "line": 501,
+          "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": null,
+            "vector": 1,
+            "wide_head": 1
+          },
+          "symbol": "build_instructions"
+        },
+        {
+          "anchor_sha256": "b26768ea4ea9e7326d29c4020b50d796fe4bc06fab08bebd78da0264a3330479",
+          "line": 677,
+          "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+          "positions": {
+            "anchored": null,
+            "baseline": null,
+            "multipart": null,
+            "pool": 15,
+            "text": null,
+            "vector": null,
+            "wide_head": null
+          },
+          "symbol": "validate"
+        }
+      ]
+    },
+    {
+      "active": false,
+      "id": "pydantic-control-01",
+      "pool_sha256": "28e4fbd9f1a2b238448325faa474f7044359f252b3816a890c425bce86616f29",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 237,
+            "path": "pydantic_ai_slim/pydantic_ai/settings.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/settings.py:7055be921fb140",
+            "sha256": "bc93acf23b2f8f88d91532f0e5554f56ede2f1d69308a6baa7a80faed980118b",
+            "start": 228
+          },
+          {
+            "end": 114,
+            "path": "pydantic_ai_slim/pydantic_ai/_run_context.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_run_context.py:47464ad6bbb553",
+            "sha256": "8ba5547afa5b5fe5b7d64eab8ecb9ea5e24c163cd3e012928a8b627c70091e82",
+            "start": 77
+          },
+          {
+            "end": 25,
+            "path": "pydantic_ai_slim/pydantic_ai/settings.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/settings.py:53bb21a56e2362",
+            "sha256": "55514038193aaaf037ebe9ba22bf5601fe9dc827c6b8426a633c810b23d5beb2",
+            "start": 24
+          },
+          {
+            "end": 114,
+            "path": "pydantic_ai_slim/pydantic_ai/settings.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/settings.py:eaf662285bfb89",
+            "sha256": "ef801c4578f5ee5239eca4b57d25e13fc1962ad85afa1d2659e021664469acde",
+            "start": 25
+          },
+          {
+            "end": 166,
+            "path": "pydantic_ai_slim/pydantic_ai/ag_ui.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/ag_ui.py:c126ac4a1ff4d9",
+            "sha256": "efa5801cd760e5bbc7bbd5fac042803d82083e092172f9fa061d3fabde0c758b",
+            "start": 140
+          }
+        ],
+        "baseline": [
+          {
+            "end": 237,
+            "path": "pydantic_ai_slim/pydantic_ai/settings.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/settings.py:7055be921fb140",
+            "sha256": "bc93acf23b2f8f88d91532f0e5554f56ede2f1d69308a6baa7a80faed980118b",
+            "start": 228
+          },
+          {
+            "end": 114,
+            "path": "pydantic_ai_slim/pydantic_ai/_run_context.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_run_context.py:47464ad6bbb553",
+            "sha256": "8ba5547afa5b5fe5b7d64eab8ecb9ea5e24c163cd3e012928a8b627c70091e82",
+            "start": 77
+          },
+          {
+            "end": 25,
+            "path": "pydantic_ai_slim/pydantic_ai/settings.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/settings.py:53bb21a56e2362",
+            "sha256": "55514038193aaaf037ebe9ba22bf5601fe9dc827c6b8426a633c810b23d5beb2",
+            "start": 24
+          },
+          {
+            "end": 114,
+            "path": "pydantic_ai_slim/pydantic_ai/settings.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/settings.py:eaf662285bfb89",
+            "sha256": "ef801c4578f5ee5239eca4b57d25e13fc1962ad85afa1d2659e021664469acde",
+            "start": 25
+          },
+          {
+            "end": 166,
+            "path": "pydantic_ai_slim/pydantic_ai/ag_ui.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/ag_ui.py:c126ac4a1ff4d9",
+            "sha256": "efa5801cd760e5bbc7bbd5fac042803d82083e092172f9fa061d3fabde0c758b",
+            "start": 140
+          }
+        ],
+        "multipart": [
+          {
+            "end": 237,
+            "path": "pydantic_ai_slim/pydantic_ai/settings.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/settings.py:7055be921fb140",
+            "sha256": "bc93acf23b2f8f88d91532f0e5554f56ede2f1d69308a6baa7a80faed980118b",
+            "start": 228
+          },
+          {
+            "end": 114,
+            "path": "pydantic_ai_slim/pydantic_ai/_run_context.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_run_context.py:47464ad6bbb553",
+            "sha256": "8ba5547afa5b5fe5b7d64eab8ecb9ea5e24c163cd3e012928a8b627c70091e82",
+            "start": 77
+          },
+          {
+            "end": 25,
+            "path": "pydantic_ai_slim/pydantic_ai/settings.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/settings.py:53bb21a56e2362",
+            "sha256": "55514038193aaaf037ebe9ba22bf5601fe9dc827c6b8426a633c810b23d5beb2",
+            "start": 24
+          },
+          {
+            "end": 114,
+            "path": "pydantic_ai_slim/pydantic_ai/settings.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/settings.py:eaf662285bfb89",
+            "sha256": "ef801c4578f5ee5239eca4b57d25e13fc1962ad85afa1d2659e021664469acde",
+            "start": 25
+          },
+          {
+            "end": 166,
+            "path": "pydantic_ai_slim/pydantic_ai/ag_ui.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/ag_ui.py:c126ac4a1ff4d9",
+            "sha256": "efa5801cd760e5bbc7bbd5fac042803d82083e092172f9fa061d3fabde0c758b",
+            "start": 140
+          }
+        ],
+        "text": [
+          {
+            "end": 237,
+            "path": "pydantic_ai_slim/pydantic_ai/settings.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/settings.py:7055be921fb140",
+            "sha256": "bc93acf23b2f8f88d91532f0e5554f56ede2f1d69308a6baa7a80faed980118b",
+            "start": 228
+          },
+          {
+            "end": 114,
+            "path": "pydantic_ai_slim/pydantic_ai/_run_context.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_run_context.py:47464ad6bbb553",
+            "sha256": "8ba5547afa5b5fe5b7d64eab8ecb9ea5e24c163cd3e012928a8b627c70091e82",
+            "start": 77
+          },
+          {
+            "end": 166,
+            "path": "pydantic_ai_slim/pydantic_ai/ag_ui.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/ag_ui.py:c126ac4a1ff4d9",
+            "sha256": "efa5801cd760e5bbc7bbd5fac042803d82083e092172f9fa061d3fabde0c758b",
+            "start": 140
+          },
+          {
+            "end": 99,
+            "path": "pydantic_ai_slim/pydantic_ai/ag_ui.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/ag_ui.py:5a6d93774aaa6f",
+            "sha256": "260b54c384c3191b05da2f493583b8f83149c485227d5bc0242430c8c70ac5e1",
+            "start": 72
+          },
+          {
+            "end": 640,
+            "path": "pydantic_ai_slim/pydantic_ai/tools.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tools.py:65c1453dd29cdc",
+            "sha256": "97b4d461abf9fb2edf71971e16f5b7229357d98fb0911369e8c5a2a51ea6e6b0",
+            "start": 604
+          }
+        ],
+        "vector": [
+          {
+            "end": 237,
+            "path": "pydantic_ai_slim/pydantic_ai/settings.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/settings.py:7055be921fb140",
+            "sha256": "bc93acf23b2f8f88d91532f0e5554f56ede2f1d69308a6baa7a80faed980118b",
+            "start": 228
+          },
+          {
+            "end": 25,
+            "path": "pydantic_ai_slim/pydantic_ai/settings.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/settings.py:53bb21a56e2362",
+            "sha256": "55514038193aaaf037ebe9ba22bf5601fe9dc827c6b8426a633c810b23d5beb2",
+            "start": 24
+          },
+          {
+            "end": 114,
+            "path": "pydantic_ai_slim/pydantic_ai/settings.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/settings.py:eaf662285bfb89",
+            "sha256": "ef801c4578f5ee5239eca4b57d25e13fc1962ad85afa1d2659e021664469acde",
+            "start": 25
+          },
+          {
+            "end": 114,
+            "path": "pydantic_ai_slim/pydantic_ai/_run_context.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_run_context.py:47464ad6bbb553",
+            "sha256": "8ba5547afa5b5fe5b7d64eab8ecb9ea5e24c163cd3e012928a8b627c70091e82",
+            "start": 77
+          },
+          {
+            "end": 984,
+            "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_output.py:a927fea6f1026b",
+            "sha256": "25fe815d7a82ba74dfadd00ccd82c68e09884321a60ad76e585741fce3b7ef7d",
+            "start": 980
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 237,
+            "path": "pydantic_ai_slim/pydantic_ai/settings.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/settings.py:7055be921fb140",
+            "sha256": "bc93acf23b2f8f88d91532f0e5554f56ede2f1d69308a6baa7a80faed980118b",
+            "start": 228
+          },
+          {
+            "end": 114,
+            "path": "pydantic_ai_slim/pydantic_ai/_run_context.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_run_context.py:47464ad6bbb553",
+            "sha256": "8ba5547afa5b5fe5b7d64eab8ecb9ea5e24c163cd3e012928a8b627c70091e82",
+            "start": 77
+          },
+          {
+            "end": 227,
+            "path": "pydantic_ai_slim/pydantic_ai/settings.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/settings.py:f5660764ee8cc5",
+            "sha256": "bde1952f2457f096ffb6fb91084f9a59eed2a21392cdcd97efeff15fb1c5f5a8",
+            "start": 192
+          },
+          {
+            "end": 856,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:7988c6bf0cb11b",
+            "sha256": "d7442d42c089bb3c501a5b8db18a6c104bf2c208fac1fc3f9d82ad64fbe2fde1",
+            "start": 819
+          },
+          {
+            "end": 870,
+            "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:2ff46c36748455",
+            "sha256": "82a69eae02d622123cada441544557868f260476095092dee6f8356492b16ee9",
+            "start": 856
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "c1755e8dfb385320eac21355f21df03add2475e86edf37575ee2d40494934c98",
+          "line": 235,
+          "path": "pydantic_ai_slim/pydantic_ai/settings.py",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": 1,
+            "vector": 1,
+            "wide_head": 1
+          },
+          "symbol": "merge_model_settings"
+        }
+      ]
+    },
+    {
+      "active": false,
+      "id": "pydantic-control-02",
+      "pool_sha256": "577114c53b900dcd5e009ed4efe2860c7e2713790a26b49b6f65e6e2ac813732",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 19,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:a83dfe32fe2828",
+            "sha256": "5fdc8a745c79a9339a0096d3e10ebe1bcb6ec6004f4b05a265dc9114e4cff7aa",
+            "start": 1
+          },
+          {
+            "end": 135,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:973a82d3c7e230",
+            "sha256": "e4bd2828ab8d5a75120c87820c678c7d0b94f2afdabf499b2bdf54ec3ad0a4b2",
+            "start": 102
+          },
+          {
+            "end": 82,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:4ade495663313b",
+            "sha256": "92504960547d0b0ece2c735748b769c8fce274e2d855972d5d0fe53a95fb9a98",
+            "start": 81
+          },
+          {
+            "end": 71,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:1ea0e1376099fe",
+            "sha256": "57ae9ad9b88c990b3cd56076e0563ba949689457326a9593717737cfee797443",
+            "start": 28
+          },
+          {
+            "end": 28,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:250e9a161ef119",
+            "sha256": "a635cf4c5f82da9efd96a51f0d1e448c88d6a03362818f015f2765814e86cf3a",
+            "start": 20
+          }
+        ],
+        "baseline": [
+          {
+            "end": 19,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:a83dfe32fe2828",
+            "sha256": "5fdc8a745c79a9339a0096d3e10ebe1bcb6ec6004f4b05a265dc9114e4cff7aa",
+            "start": 1
+          },
+          {
+            "end": 135,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:973a82d3c7e230",
+            "sha256": "e4bd2828ab8d5a75120c87820c678c7d0b94f2afdabf499b2bdf54ec3ad0a4b2",
+            "start": 102
+          },
+          {
+            "end": 82,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:4ade495663313b",
+            "sha256": "92504960547d0b0ece2c735748b769c8fce274e2d855972d5d0fe53a95fb9a98",
+            "start": 81
+          },
+          {
+            "end": 71,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:1ea0e1376099fe",
+            "sha256": "57ae9ad9b88c990b3cd56076e0563ba949689457326a9593717737cfee797443",
+            "start": 28
+          },
+          {
+            "end": 28,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:250e9a161ef119",
+            "sha256": "a635cf4c5f82da9efd96a51f0d1e448c88d6a03362818f015f2765814e86cf3a",
+            "start": 20
+          }
+        ],
+        "multipart": [
+          {
+            "end": 19,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:a83dfe32fe2828",
+            "sha256": "5fdc8a745c79a9339a0096d3e10ebe1bcb6ec6004f4b05a265dc9114e4cff7aa",
+            "start": 1
+          },
+          {
+            "end": 135,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:973a82d3c7e230",
+            "sha256": "e4bd2828ab8d5a75120c87820c678c7d0b94f2afdabf499b2bdf54ec3ad0a4b2",
+            "start": 102
+          },
+          {
+            "end": 82,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:4ade495663313b",
+            "sha256": "92504960547d0b0ece2c735748b769c8fce274e2d855972d5d0fe53a95fb9a98",
+            "start": 81
+          },
+          {
+            "end": 71,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:1ea0e1376099fe",
+            "sha256": "57ae9ad9b88c990b3cd56076e0563ba949689457326a9593717737cfee797443",
+            "start": 28
+          },
+          {
+            "end": 28,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:250e9a161ef119",
+            "sha256": "a635cf4c5f82da9efd96a51f0d1e448c88d6a03362818f015f2765814e86cf3a",
+            "start": 20
+          }
+        ],
+        "text": [
+          {
+            "end": 71,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:1ea0e1376099fe",
+            "sha256": "57ae9ad9b88c990b3cd56076e0563ba949689457326a9593717737cfee797443",
+            "start": 28
+          },
+          {
+            "end": 19,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:a83dfe32fe2828",
+            "sha256": "5fdc8a745c79a9339a0096d3e10ebe1bcb6ec6004f4b05a265dc9114e4cff7aa",
+            "start": 1
+          },
+          {
+            "end": 187,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:0c8dd7ab01c103",
+            "sha256": "8b8ca7101acef800b366fa6ffa664f6475734037f7356643f8ef3850f4411291",
+            "start": 174
+          },
+          {
+            "end": 135,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:973a82d3c7e230",
+            "sha256": "e4bd2828ab8d5a75120c87820c678c7d0b94f2afdabf499b2bdf54ec3ad0a4b2",
+            "start": 102
+          },
+          {
+            "end": 48,
+            "path": "pydantic_ai_slim/pydantic_ai/_spec.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_spec.py:6f415eab30016b",
+            "sha256": "54154c89b5a0b6d11b037ce3ad8479abb242e0c6ca439e16a293f99d72d7e07d",
+            "start": 1
+          }
+        ],
+        "vector": [
+          {
+            "end": 82,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:4ade495663313b",
+            "sha256": "92504960547d0b0ece2c735748b769c8fce274e2d855972d5d0fe53a95fb9a98",
+            "start": 81
+          },
+          {
+            "end": 19,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:a83dfe32fe2828",
+            "sha256": "5fdc8a745c79a9339a0096d3e10ebe1bcb6ec6004f4b05a265dc9114e4cff7aa",
+            "start": 1
+          },
+          {
+            "end": 28,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:250e9a161ef119",
+            "sha256": "a635cf4c5f82da9efd96a51f0d1e448c88d6a03362818f015f2765814e86cf3a",
+            "start": 20
+          },
+          {
+            "end": 79,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:38cad8a4426db4",
+            "sha256": "b9acb15b9d6dd0ade7f56c5077b8e7499ad37bb6b79821ab82d8b7cb6b1849a9",
+            "start": 71
+          },
+          {
+            "end": 135,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:973a82d3c7e230",
+            "sha256": "e4bd2828ab8d5a75120c87820c678c7d0b94f2afdabf499b2bdf54ec3ad0a4b2",
+            "start": 102
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 19,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:a83dfe32fe2828",
+            "sha256": "5fdc8a745c79a9339a0096d3e10ebe1bcb6ec6004f4b05a265dc9114e4cff7aa",
+            "start": 1
+          },
+          {
+            "end": 71,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:1ea0e1376099fe",
+            "sha256": "57ae9ad9b88c990b3cd56076e0563ba949689457326a9593717737cfee797443",
+            "start": 28
+          },
+          {
+            "end": 135,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:973a82d3c7e230",
+            "sha256": "e4bd2828ab8d5a75120c87820c678c7d0b94f2afdabf499b2bdf54ec3ad0a4b2",
+            "start": 102
+          },
+          {
+            "end": 187,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:0c8dd7ab01c103",
+            "sha256": "8b8ca7101acef800b366fa6ffa664f6475734037f7356643f8ef3850f4411291",
+            "start": 174
+          },
+          {
+            "end": 28,
+            "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/format_prompt.py:250e9a161ef119",
+            "sha256": "a635cf4c5f82da9efd96a51f0d1e448c88d6a03362818f015f2765814e86cf3a",
+            "start": 20
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "a04306672e7990c2f96ad01f81cc77e79c099be6cb35d08e35f94c8f962eb9b8",
+          "line": 146,
+          "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+          "positions": {
+            "anchored": null,
+            "baseline": null,
+            "multipart": null,
+            "pool": 6,
+            "text": null,
+            "vector": null,
+            "wide_head": null
+          },
+          "symbol": "_set_scalar_text"
+        }
+      ]
+    },
+    {
+      "active": false,
+      "id": "pydantic-control-03",
+      "pool_sha256": "f8f843086ff4bbaaf1f6ce93951c1a1a5051396efdcd0fe60e9cddd8203de970",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 382,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:7a742bcfed90af",
+            "sha256": "c34b5183f4686342c86d7894d91171d779487500bde817ad5e7aae86bc099f06",
+            "start": 356
+          },
+          {
+            "end": 356,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:b5b92f6f25e4d3",
+            "sha256": "fecdd1a2fc2318a16bb88918068542fdc6e4ca57ba82b1e7d657662d63377224",
+            "start": 315
+          },
+          {
+            "end": 315,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:5cca94d42cdef8",
+            "sha256": "27738bcd86c86c12635b6fbfcbd5abbc2d03a23619052273407c21c6ccc9b354",
+            "start": 312
+          },
+          {
+            "end": 336,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:1f5879eb7c269a",
+            "sha256": "945cc683ec6abfdd6a2dfbdea4c6238f47003701d7380bbaf3127c99bfbd8e68",
+            "start": 302
+          },
+          {
+            "end": 116,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:5e54645c343ccf",
+            "sha256": "37d8e914337c398bf9364de1e1b7885641ce26f7b8029049cf00f9aa60c6a2b5",
+            "start": 107
+          }
+        ],
+        "baseline": [
+          {
+            "end": 382,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:7a742bcfed90af",
+            "sha256": "c34b5183f4686342c86d7894d91171d779487500bde817ad5e7aae86bc099f06",
+            "start": 356
+          },
+          {
+            "end": 356,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:b5b92f6f25e4d3",
+            "sha256": "fecdd1a2fc2318a16bb88918068542fdc6e4ca57ba82b1e7d657662d63377224",
+            "start": 315
+          },
+          {
+            "end": 315,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:5cca94d42cdef8",
+            "sha256": "27738bcd86c86c12635b6fbfcbd5abbc2d03a23619052273407c21c6ccc9b354",
+            "start": 312
+          },
+          {
+            "end": 336,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:1f5879eb7c269a",
+            "sha256": "945cc683ec6abfdd6a2dfbdea4c6238f47003701d7380bbaf3127c99bfbd8e68",
+            "start": 302
+          },
+          {
+            "end": 116,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:5e54645c343ccf",
+            "sha256": "37d8e914337c398bf9364de1e1b7885641ce26f7b8029049cf00f9aa60c6a2b5",
+            "start": 107
+          }
+        ],
+        "multipart": [
+          {
+            "end": 382,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:7a742bcfed90af",
+            "sha256": "c34b5183f4686342c86d7894d91171d779487500bde817ad5e7aae86bc099f06",
+            "start": 356
+          },
+          {
+            "end": 356,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:b5b92f6f25e4d3",
+            "sha256": "fecdd1a2fc2318a16bb88918068542fdc6e4ca57ba82b1e7d657662d63377224",
+            "start": 315
+          },
+          {
+            "end": 315,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:5cca94d42cdef8",
+            "sha256": "27738bcd86c86c12635b6fbfcbd5abbc2d03a23619052273407c21c6ccc9b354",
+            "start": 312
+          },
+          {
+            "end": 336,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:1f5879eb7c269a",
+            "sha256": "945cc683ec6abfdd6a2dfbdea4c6238f47003701d7380bbaf3127c99bfbd8e68",
+            "start": 302
+          },
+          {
+            "end": 116,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:5e54645c343ccf",
+            "sha256": "37d8e914337c398bf9364de1e1b7885641ce26f7b8029049cf00f9aa60c6a2b5",
+            "start": 107
+          }
+        ],
+        "text": [
+          {
+            "end": 356,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:b5b92f6f25e4d3",
+            "sha256": "fecdd1a2fc2318a16bb88918068542fdc6e4ca57ba82b1e7d657662d63377224",
+            "start": 315
+          },
+          {
+            "end": 382,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:7a742bcfed90af",
+            "sha256": "c34b5183f4686342c86d7894d91171d779487500bde817ad5e7aae86bc099f06",
+            "start": 356
+          },
+          {
+            "end": 336,
+            "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:1f5879eb7c269a",
+            "sha256": "945cc683ec6abfdd6a2dfbdea4c6238f47003701d7380bbaf3127c99bfbd8e68",
+            "start": 302
+          },
+          {
+            "end": 1137,
+            "path": "pydantic_ai_slim/pydantic_ai/mcp.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/mcp.py:131c519d170941",
+            "sha256": "e681380bfebf49ba51816e66bbbf1fe7cd0652c44c38fd9f3e9f47887b69366b",
+            "start": 1114
+          },
+          {
+            "end": 51,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:f07e8174e0474e",
+            "sha256": "f573176d210bf309c076dd37f29056376b0410cd49d726c8d8c5b49e223edbe3",
+            "start": 1
+          }
+        ],
+        "vector": [
+          {
+            "end": 382,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:7a742bcfed90af",
+            "sha256": "c34b5183f4686342c86d7894d91171d779487500bde817ad5e7aae86bc099f06",
+            "start": 356
+          },
+          {
+            "end": 315,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:5cca94d42cdef8",
+            "sha256": "27738bcd86c86c12635b6fbfcbd5abbc2d03a23619052273407c21c6ccc9b354",
+            "start": 312
+          },
+          {
+            "end": 356,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:b5b92f6f25e4d3",
+            "sha256": "fecdd1a2fc2318a16bb88918068542fdc6e4ca57ba82b1e7d657662d63377224",
+            "start": 315
+          },
+          {
+            "end": 116,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:5e54645c343ccf",
+            "sha256": "37d8e914337c398bf9364de1e1b7885641ce26f7b8029049cf00f9aa60c6a2b5",
+            "start": 107
+          },
+          {
+            "end": 118,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:9a388cc5625acd",
+            "sha256": "a1e0a4ece275a87e44bf5b9a9515d3b6d04c96db25c4bc3eb8284df6eb6e329b",
+            "start": 117
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 382,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:7a742bcfed90af",
+            "sha256": "c34b5183f4686342c86d7894d91171d779487500bde817ad5e7aae86bc099f06",
+            "start": 356
+          },
+          {
+            "end": 356,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:b5b92f6f25e4d3",
+            "sha256": "fecdd1a2fc2318a16bb88918068542fdc6e4ca57ba82b1e7d657662d63377224",
+            "start": 315
+          },
+          {
+            "end": 51,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:f07e8174e0474e",
+            "sha256": "f573176d210bf309c076dd37f29056376b0410cd49d726c8d8c5b49e223edbe3",
+            "start": 1
+          },
+          {
+            "end": 107,
+            "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/retries.py:88c2f57cc5f942",
+            "sha256": "41498cf7fed8a6db7c03e16c7381a2dbe924eaffdcc65d6b29cc7c878ae31e1d",
+            "start": 53
+          },
+          {
+            "end": 1178,
+            "path": "pydantic_ai_slim/pydantic_ai/mcp.py",
+            "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/mcp.py:820e0c2d3f6ac9",
+            "sha256": "19aa56eca790b5b7050e709387f8725c0a4ea8c1db7d7f95f67ff17b6bb6bb37",
+            "start": 1141
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "2d3b0343085da47c1f3b03d46a1f36a056a9cb180c7f3c83ff1bf8e10abca9e6",
+          "line": 364,
+          "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": 2,
+            "vector": 1,
+            "wide_head": 1
+          },
+          "symbol": "wait_func"
+        }
+      ]
+    }
+  ],
+  "chunks": 730,
+  "corpus_sha256": "530ca793e8527df3e145239b49c27bbb8060fb201687b60d7ecdae0770c60522",
+  "embedding_requests": 153,
+  "encoder_id": "lmstudio-sha256:913e2f5bb8df30c3754bff1742c5e0f44606355ccc0300eef6c6599962c819c3",
+  "files": 38,
+  "fixture_sha256": {
+    "hybrid_pydantic.json": "b114e407a6a8582859c213dcb84aacf0f5980a09fec99be522f4071ae2b78829"
+  },
+  "language": "python",
+  "limit": 5,
+  "model": {
+    "artifact_binding": "local-file-fingerprint-not-attested-against-resident-weights",
+    "artifact_sha256": "ca9829b369c715e486e9fdf7ec9bee3f91ad91028d867220bb686732947b65a5",
+    "context_length": 8192,
+    "dimension": 768,
+    "document_prefix": "",
+    "estimated_chars_per_token": 3,
+    "input_policy": "reject-if-provider-normalization-changes-text-v1",
+    "input_token_margin": 0.9,
+    "loaded_config": {
+      "context_length": 8192
+    },
+    "model": "text-embedding-jina-embeddings-v2-base-code",
+    "output_normalization": "cosine-unit-v1",
+    "provider": "lmstudio",
+    "query_prefix": "",
+    "runtime_version": "not-attested",
+    "tokenizer_pooling": "model-artifact-and-serving-runtime-defined"
+  },
+  "pool_limit": 50,
+  "project": "pydantic",
+  "revision": "ec355a26da0053ac171a20ce407502171739fd7c",
+  "summary": {
+    "controls": {
+      "active": 0,
+      "anchored": {
+        "complete": 2,
+        "hits": 2
+      },
+      "anchored_effect": {
+        "gained": [],
+        "leader_changed": [],
+        "lost": [],
+        "order_changed": []
+      },
+      "baseline": {
+        "complete": 2,
+        "hits": 2
+      },
+      "depth": {
+        "gained": [],
+        "leader_changed": [],
+        "lost": [],
+        "order_changed": []
+      },
+      "multipart": {
+        "complete": 2,
+        "hits": 2
+      },
+      "overall": {
+        "gained": [],
+        "leader_changed": [],
+        "lost": [],
+        "order_changed": []
+      },
+      "pool": {
+        "complete": 3,
+        "hits": 3
+      },
+      "questions": 3,
+      "ranking": {
+        "gained": [],
+        "leader_changed": [],
+        "lost": [],
+        "order_changed": []
+      },
+      "targets": 3,
+      "text": {
+        "complete": 2,
+        "hits": 2
+      },
+      "vector": {
+        "complete": 2,
+        "hits": 2
+      },
+      "wide_head": {
+        "complete": 2,
+        "hits": 2
+      }
+    },
+    "multipart": {
+      "active": 12,
+      "anchored": {
+        "complete": 6,
+        "hits": 16
+      },
+      "anchored_effect": {
+        "gained": [
+          {
+            "id": "pydantic-02",
+            "line": 110,
+            "path": "pydantic_ai_slim/pydantic_ai/_run_context.py"
+          },
+          {
+            "id": "pydantic-03",
+            "line": 87,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py"
+          }
+        ],
+        "leader_changed": [],
+        "lost": [
+          {
+            "id": "pydantic-08",
+            "line": 2238,
+            "path": "pydantic_ai_slim/pydantic_ai/messages.py"
+          }
+        ],
+        "order_changed": [
+          "pydantic-02",
+          "pydantic-03",
+          "pydantic-08",
+          "pydantic-11",
+          "pydantic-12"
+        ]
+      },
+      "baseline": {
+        "complete": 4,
+        "hits": 15
+      },
+      "depth": {
+        "gained": [],
+        "leader_changed": [
+          "pydantic-02"
+        ],
+        "lost": [
+          {
+            "id": "pydantic-05",
+            "line": 21,
+            "path": "pydantic_ai_slim/pydantic_ai/_system_prompt.py"
+          }
+        ],
+        "order_changed": [
+          "pydantic-01",
+          "pydantic-02",
+          "pydantic-03",
+          "pydantic-04",
+          "pydantic-05",
+          "pydantic-06",
+          "pydantic-07",
+          "pydantic-08",
+          "pydantic-09",
+          "pydantic-10",
+          "pydantic-11",
+          "pydantic-12"
+        ]
+      },
+      "multipart": {
+        "complete": 5,
+        "hits": 16
+      },
+      "overall": {
+        "gained": [
+          {
+            "id": "pydantic-02",
+            "line": 110,
+            "path": "pydantic_ai_slim/pydantic_ai/_run_context.py"
+          },
+          {
+            "id": "pydantic-03",
+            "line": 87,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py"
+          }
+        ],
+        "leader_changed": [
+          "pydantic-02"
+        ],
+        "lost": [
+          {
+            "id": "pydantic-05",
+            "line": 21,
+            "path": "pydantic_ai_slim/pydantic_ai/_system_prompt.py"
+          }
+        ],
+        "order_changed": [
+          "pydantic-01",
+          "pydantic-02",
+          "pydantic-03",
+          "pydantic-04",
+          "pydantic-05",
+          "pydantic-06",
+          "pydantic-07",
+          "pydantic-08",
+          "pydantic-09",
+          "pydantic-10",
+          "pydantic-11",
+          "pydantic-12"
+        ]
+      },
+      "pool": {
+        "complete": 12,
+        "hits": 24
+      },
+      "questions": 12,
+      "ranking": {
+        "gained": [
+          {
+            "id": "pydantic-02",
+            "line": 110,
+            "path": "pydantic_ai_slim/pydantic_ai/_run_context.py"
+          },
+          {
+            "id": "pydantic-03",
+            "line": 87,
+            "path": "pydantic_ai_slim/pydantic_ai/_template.py"
+          }
+        ],
+        "leader_changed": [],
+        "lost": [],
+        "order_changed": [
+          "pydantic-02",
+          "pydantic-03",
+          "pydantic-08",
+          "pydantic-11",
+          "pydantic-12"
+        ]
+      },
+      "targets": 24,
+      "text": {
+        "complete": 3,
+        "hits": 13
+      },
+      "vector": {
+        "complete": 3,
+        "hits": 13
+      },
+      "wide_head": {
+        "complete": 3,
+        "hits": 14
+      }
+    }
+  },
+  "verified_vectors": 791,
+  "versions": {
+    "ladybug": "0.21.2",
+    "lancedb": "0.39.0",
+    "tree-sitter-language-pack": "1.20.0"
+  }
+}

@@ -1,5 +1,7 @@
 # Multi-part code retrieval with five results
 
+[Follow-up with live hybrid retrieval](hybrid/README.md) covers four additional repositories and separates retrieval depth from reranking.
+
 The optional ranker found two additional source lines on 12 reserved questions and completed both questions. All the targets were already in the first 50 candidates. This tests selection within a shortlist. It says nothing about recovering a source missing from that shortlist.
 
 | Frozen question set | Required lines in top five, default → opt-in | Questions with every required line, default → opt-in | Gained / lost lines |
