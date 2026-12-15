@@ -1,0 +1,341 @@
+{
+  "revision": "9c0eec664d58281c532e91318a9ed5935b4b7602",
+  "cases": [
+    {
+      "id": "resolver-01",
+      "query": "For lowest-direct resolution, which lookaheads count as user requirements in transitive mode, where is the first-party set built, and how does the candidate selector decide whether to prefer the highest version in a given environment?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/manifest.rs",
+          "symbol": "user_requirements",
+          "line": 219
+        },
+        {
+          "path": "crates/uv-resolver/src/resolution_mode.rs",
+          "symbol": "from_mode",
+          "line": 54
+        },
+        {
+          "path": "crates/uv-resolver/src/candidate_selector.rs",
+          "symbol": "use_highest_version",
+          "line": 518
+        }
+      ]
+    },
+    {
+      "id": "resolver-02",
+      "query": "Why doesn't excluding a prerelease with != count as an explicit opt-in, and how does a stable release on another index affect prerelease selection when there is no preferred version?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/prerelease.rs",
+          "symbol": "from_mode",
+          "line": 88
+        },
+        {
+          "path": "crates/uv-resolver/src/candidate_selector.rs",
+          "symbol": "select_no_preference",
+          "line": 432
+        }
+      ]
+    },
+    {
+      "id": "resolver-03",
+      "query": "Which equality operator does a requirements.txt entry need to become a preference, and which operators does the resolver accept when allowing an explicitly pinned yanked release?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/preferences.rs",
+          "symbol": "from_entry",
+          "line": 59
+        },
+        {
+          "path": "crates/uv-resolver/src/yanks.rs",
+          "symbol": "from_manifest",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "id": "resolver-04",
+      "query": "How do existing version preferences get added to the allowed yanks, and where does the registry wheel compatibility check consult that exception before rejecting a yanked file?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/yanks.rs",
+          "symbol": "from_manifest",
+          "line": 48
+        },
+        {
+          "path": "crates/uv-resolver/src/version_map.rs",
+          "symbol": "wheel_compatibility",
+          "line": 599
+        }
+      ]
+    },
+    {
+      "id": "resolver-05",
+      "query": "When several pins exist for a package, where are preferences filtered by the requested index, and how does PreferenceIndex compare an explicit URL when the request includes credentials?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/candidate_selector.rs",
+          "symbol": "get_preferred",
+          "line": 202
+        },
+        {
+          "path": "crates/uv-resolver/src/preferences.rs",
+          "symbol": "matches",
+          "line": 169
+        }
+      ]
+    },
+    {
+      "id": "resolver-06",
+      "query": "Where does the provider suppress flat-index candidates for an explicit registry, and how does VersionMap retain both distributions when a flat entry shares a version with the simple index?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/resolver/provider.rs",
+          "symbol": "get_package_versions",
+          "line": 186
+        },
+        {
+          "path": "crates/uv-resolver/src/version_map.rs",
+          "symbol": "from_simple_metadata",
+          "line": 106
+        }
+      ]
+    },
+    {
+      "id": "resolver-07",
+      "query": "How does the default provider look up an index-specific exclude-newer setting, where can a package disable that cutoff, and what happens to a simple-index file uploaded exactly at the effective timestamp?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/resolver/provider.rs",
+          "symbol": "effective_exclude_newer",
+          "line": 160
+        },
+        {
+          "path": "crates/uv-resolver/src/exclude_newer.rs",
+          "symbol": "exclude_newer_package_for_index_with_source",
+          "line": 507
+        },
+        {
+          "path": "crates/uv-resolver/src/version_map.rs",
+          "symbol": "get_simple",
+          "line": 458
+        }
+      ]
+    },
+    {
+      "id": "resolver-08",
+      "query": "When platform tags are unavailable, what Python compatibility check still applies to registry wheels, and what priority does the flat index give wheels in that situation?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/version_map.rs",
+          "symbol": "wheel_compatibility",
+          "line": 615
+        },
+        {
+          "path": "crates/uv-resolver/src/flat_index.rs",
+          "symbol": "wheel_compatibility",
+          "line": 222
+        }
+      ]
+    },
+    {
+      "id": "resolver-09",
+      "query": "When a path dependency comes from a dependency group, where does ForkMap recover the conflict from its origin, and how does it test group inclusion when matching the entry against a resolver environment?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/resolver/fork_map.rs",
+          "symbol": "conflict_for_requirement",
+          "line": 62
+        },
+        {
+          "path": "crates/uv-resolver/src/resolver/fork_map.rs",
+          "symbol": "matches",
+          "line": 77
+        }
+      ]
+    },
+    {
+      "id": "resolver-10",
+      "query": "Within one resolution fork, how are two conflicting direct URLs for a package ordered before reporting an error, and where is the equivalent ordering applied to conflicting registry indexes?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/fork_urls.rs",
+          "symbol": "insert",
+          "line": 38
+        },
+        {
+          "path": "crates/uv-resolver/src/fork_indexes.rs",
+          "symbol": "insert",
+          "line": 28
+        }
+      ]
+    },
+    {
+      "id": "resolver-11",
+      "query": "When checking a direct Git requirement against allowed URLs, how are Git references compared, and where does canonicalization require exactly one matching resource?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/resolver/urls.rs",
+          "symbol": "same_resource",
+          "line": 183
+        },
+        {
+          "path": "crates/uv-resolver/src/resolver/urls.rs",
+          "symbol": "canonicalize_allowed_url",
+          "line": 155
+        }
+      ]
+    },
+    {
+      "id": "resolver-12",
+      "query": "What tried-version thresholds trigger another batch prefetch, and when does the prefetcher abandon the batch because a registry cannot supply wheel metadata efficiently?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/resolver/batch_prefetch.rs",
+          "symbol": "should_prefetch",
+          "line": 178
+        },
+        {
+          "path": "crates/uv-resolver/src/resolver/batch_prefetch.rs",
+          "symbol": "send_prefetch",
+          "line": 292
+        }
+      ]
+    },
+    {
+      "id": "resolver-13",
+      "query": "How does PubGrub protect an already prioritized package from being demoted by a later conflict, and where does the resolver backtrack a culprit after its priority actually changes?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/pubgrub/priority.rs",
+          "symbol": "mark_conflict_late",
+          "line": 225
+        },
+        {
+          "path": "crates/uv-resolver/src/resolver/mod.rs",
+          "symbol": "reprioritize_conflicts",
+          "line": 779
+        }
+      ]
+    },
+    {
+      "id": "resolver-14",
+      "query": "Where does a file pin record the metadata ID of the distribution used for resolution, how does dependency lookup retrieve it, and where does resolution output compute the separate hash ID from the installation distribution?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/pins.rs",
+          "symbol": "insert",
+          "line": 36
+        },
+        {
+          "path": "crates/uv-resolver/src/resolver/mod.rs",
+          "symbol": "get_dependencies",
+          "line": 1818
+        },
+        {
+          "path": "crates/uv-resolver/src/resolution/output.rs",
+          "symbol": "parse_dist",
+          "line": 463
+        }
+      ]
+    },
+    {
+      "id": "resolver-15",
+      "query": "How does Preferences find the hashes pinned to a specific version, and where does the resolver return those nonempty digests before consulting cached distribution metadata?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/preferences.rs",
+          "symbol": "match_hashes",
+          "line": 350
+        },
+        {
+          "path": "crates/uv-resolver/src/resolution/output.rs",
+          "symbol": "get_hashes",
+          "line": 525
+        }
+      ]
+    },
+    {
+      "id": "resolver-16",
+      "query": "When upgrading a dependency group in a workspace, where are names collected from resolved groups on locked packages, and where are names added from the lock's top-level group requirements?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/upgrade.rs",
+          "symbol": "for_workspace",
+          "line": 56
+        },
+        {
+          "path": "crates/uv-resolver/src/upgrade.rs",
+          "symbol": "for_workspace",
+          "line": 67
+        }
+      ]
+    },
+    {
+      "id": "resolver-17",
+      "query": "In CycloneDX export, when does a registry package get a repository_url qualifier in its PURL, and how are qualifier values escaped before they are joined?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/lock/export/cyclonedx_json.rs",
+          "symbol": "create_purl",
+          "line": 101
+        },
+        {
+          "path": "crates/uv-resolver/src/lock/export/cyclonedx_json.rs",
+          "symbol": "format_qualifiers",
+          "line": 134
+        }
+      ]
+    },
+    {
+      "id": "resolver-18",
+      "query": "For a local editable package, where does the lock exporter write the -e requirements.txt entry, and how does it prefix a relative path that starts with an ordinary directory name?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/lock/export/requirements_txt.rs",
+          "symbol": "fmt",
+          "line": 134
+        },
+        {
+          "path": "crates/uv-resolver/src/lock/export/requirements_txt.rs",
+          "symbol": "anchor",
+          "line": 214
+        }
+      ]
+    },
+    {
+      "id": "resolver-control-01",
+      "query": "When considering an installed package without a matching preference, where does the candidate selector reject incompatible wheel tags?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/candidate_selector.rs",
+          "symbol": "get_installed",
+          "line": 389
+        }
+      ]
+    },
+    {
+      "id": "resolver-control-02",
+      "query": "Where does the resolver's requirements.txt formatter remove duplicate extras after sorting them?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/resolution/requirements_txt.rs",
+          "symbol": "to_requirements_txt",
+          "line": 121
+        }
+      ]
+    },
+    {
+      "id": "resolver-control-03",
+      "query": "How does the CycloneDX exporter generate distinct BOM references for multiple components with the same package name and version?",
+      "targets": [
+        {
+          "path": "crates/uv-resolver/src/lock/export/cyclonedx_json.rs",
+          "symbol": "create_bom_ref",
+          "line": 63
+        }
+      ]
+    }
+  ]
+}

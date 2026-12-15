@@ -1,0 +1,314 @@
+{
+  "revision": "b66b0c3c9be9584f75277ac704541cb6a18e2dfd",
+  "cases": [
+    {
+      "id": "fresh-python-01",
+      "query": "How does PairListManager assign a position to each handler, where does the resolver pass that position to the plugin, and why can't a RemotePairList blacklist come first?",
+      "targets": [
+        {
+          "path": "freqtrade/plugins/pairlistmanager.py",
+          "symbol": "__init__",
+          "line": 42
+        },
+        {
+          "path": "freqtrade/resolvers/pairlist_resolver.py",
+          "symbol": "load_pairlist",
+          "line": 55
+        },
+        {
+          "path": "freqtrade/plugins/pairlist/RemotePairList.py",
+          "symbol": "__init__",
+          "line": 63
+        }
+      ]
+    },
+    {
+      "id": "fresh-python-02",
+      "query": "Where does a pairlist refresh ask the first handler to generate the initial pairs, and how does IPairList reject a filter that cannot act as a generator?",
+      "targets": [
+        {
+          "path": "freqtrade/plugins/pairlistmanager.py",
+          "symbol": "refresh_pairlist",
+          "line": 157
+        },
+        {
+          "path": "freqtrade/plugins/pairlist/IPairList.py",
+          "symbol": "gen_pairlist",
+          "line": 184
+        }
+      ]
+    },
+    {
+      "id": "fresh-python-03",
+      "query": "How does StaticPairList request that unmatched whitelist entries survive expansion, and where does the wildcard helper discard unmatched patterns that don't look like literal pairs?",
+      "targets": [
+        {
+          "path": "freqtrade/plugins/pairlist/StaticPairList.py",
+          "symbol": "gen_pairlist",
+          "line": 63
+        },
+        {
+          "path": "freqtrade/plugins/pairlist/pairlist_helpers.py",
+          "symbol": "expand_pairlist",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "id": "fresh-python-04",
+      "query": "Where does RemotePairList remove duplicates while preserving the order of an appended whitelist, and where does the manager enforce the blacklist after all filters have run?",
+      "targets": [
+        {
+          "path": "freqtrade/plugins/pairlist/RemotePairList.py",
+          "symbol": "filter_pairlist",
+          "line": 293
+        },
+        {
+          "path": "freqtrade/plugins/pairlistmanager.py",
+          "symbol": "refresh_pairlist",
+          "line": 171
+        }
+      ]
+    },
+    {
+      "id": "fresh-python-05",
+      "query": "Where does IPairList pass a missing ticker to the pair validator, and how does SpreadFilter calculate the spread when both quotes are available?",
+      "targets": [
+        {
+          "path": "freqtrade/plugins/pairlist/IPairList.py",
+          "symbol": "filter_pairlist",
+          "line": 206
+        },
+        {
+          "path": "freqtrade/plugins/pairlist/SpreadFilter.py",
+          "symbol": "_validate_pair",
+          "line": 70
+        }
+      ]
+    },
+    {
+      "id": "fresh-python-06",
+      "query": "How does ShuffleFilter handle a configured seed in dry run, when does it reuse a cached ordering, and where does a subsequent OffsetFilter skip the first few pairs?",
+      "targets": [
+        {
+          "path": "freqtrade/plugins/pairlist/ShuffleFilter.py",
+          "symbol": "__init__",
+          "line": 30
+        },
+        {
+          "path": "freqtrade/plugins/pairlist/ShuffleFilter.py",
+          "symbol": "filter_pairlist",
+          "line": 82
+        },
+        {
+          "path": "freqtrade/plugins/pairlist/OffsetFilter.py",
+          "symbol": "filter_pairlist",
+          "line": 69
+        }
+      ]
+    },
+    {
+      "id": "fresh-python-07",
+      "query": "How does AgeFilter avoid downloading candles for previously checked symbols, and where does it record a pair that failed the listing age check?",
+      "targets": [
+        {
+          "path": "freqtrade/plugins/pairlist/AgeFilter.py",
+          "symbol": "filter_pairlist",
+          "line": 97
+        },
+        {
+          "path": "freqtrade/plugins/pairlist/AgeFilter.py",
+          "symbol": "_validate_pair_loc",
+          "line": 156
+        }
+      ]
+    },
+    {
+      "id": "fresh-python-08",
+      "query": "How does VolumePairList convert base volume into quote volume for a candle, and how does PercentChangePairList compute the percentage change from the previous close over its lookback period?",
+      "targets": [
+        {
+          "path": "freqtrade/plugins/pairlist/VolumePairList.py",
+          "symbol": "filter_pairlist",
+          "line": 279
+        },
+        {
+          "path": "freqtrade/plugins/pairlist/PercentChangePairList.py",
+          "symbol": "fetch_percent_change_from_lookback_period",
+          "line": 302
+        }
+      ]
+    },
+    {
+      "id": "fresh-python-09",
+      "query": "How does the range stability filter handle a zero low when computing the rate of change, and how does the volatility filter scale the rolling standard deviation of returns?",
+      "targets": [
+        {
+          "path": "freqtrade/plugins/pairlist/rangestabilityfilter.py",
+          "symbol": "_calculate_rate_of_change",
+          "line": 142
+        },
+        {
+          "path": "freqtrade/plugins/pairlist/VolatilityFilter.py",
+          "symbol": "_calculate_volatility",
+          "line": 148
+        }
+      ]
+    },
+    {
+      "id": "fresh-python-10",
+      "query": "Where does RemotePairList mark initialization complete after parsing JSON, how are errors before initialization handled, and when can a later failure reuse the last fetched pairlist?",
+      "targets": [
+        {
+          "path": "freqtrade/plugins/pairlist/RemotePairList.py",
+          "symbol": "process_json",
+          "line": 149
+        },
+        {
+          "path": "freqtrade/plugins/pairlist/RemotePairList.py",
+          "symbol": "_handle_error",
+          "line": 199
+        },
+        {
+          "path": "freqtrade/plugins/pairlist/RemotePairList.py",
+          "symbol": "return_last_pairlist",
+          "line": 155
+        }
+      ]
+    },
+    {
+      "id": "fresh-python-11",
+      "query": "Where does ProtectionManager validate the format of unlock_at, and how does the protection base class move an unlock time to the next day if it precedes the trade close?",
+      "targets": [
+        {
+          "path": "freqtrade/plugins/protectionmanager.py",
+          "symbol": "validate_protections",
+          "line": 100
+        },
+        {
+          "path": "freqtrade/plugins/protections/iprotection.py",
+          "symbol": "calculate_lock_end",
+          "line": 139
+        }
+      ]
+    },
+    {
+      "id": "fresh-python-12",
+      "query": "How does IProtection convert a candle count into a lookback period in minutes, and where does CooldownPeriod choose the most recently closed trade in that window?",
+      "targets": [
+        {
+          "path": "freqtrade/plugins/protections/iprotection.py",
+          "symbol": "__init__",
+          "line": 50
+        },
+        {
+          "path": "freqtrade/plugins/protections/cooldown_period.py",
+          "symbol": "_cooldown_period",
+          "line": 43
+        }
+      ]
+    },
+    {
+      "id": "fresh-python-13",
+      "query": "How does StoplossGuard restrict the trades it counts to the requested side, how does LowProfitPairs restrict the profits it sums by direction, and where does the manager check for a matching pair lock before adding one?",
+      "targets": [
+        {
+          "path": "freqtrade/plugins/protections/stoploss_guard.py",
+          "symbol": "_stoploss_guard",
+          "line": 71
+        },
+        {
+          "path": "freqtrade/plugins/protections/low_profit_pairs.py",
+          "symbol": "_low_profit",
+          "line": 65
+        },
+        {
+          "path": "freqtrade/plugins/protectionmanager.py",
+          "symbol": "stop_per_pair",
+          "line": 84
+        }
+      ]
+    },
+    {
+      "id": "fresh-python-14",
+      "query": "Where does the protection manager pass the starting balance to a global stop handler, and how does the equity drawdown calculation adjust it for profits before the lookback window?",
+      "targets": [
+        {
+          "path": "freqtrade/plugins/protectionmanager.py",
+          "symbol": "global_stop",
+          "line": 59
+        },
+        {
+          "path": "freqtrade/plugins/protections/max_drawdown_protection.py",
+          "symbol": "_max_drawdown",
+          "line": 74
+        }
+      ]
+    },
+    {
+      "id": "fresh-python-15",
+      "query": "How does StrategyResolver collect subdirectories during recursive strategy search, and where does the base resolver prioritize the explicitly configured extra path?",
+      "targets": [
+        {
+          "path": "freqtrade/resolvers/strategy_resolver.py",
+          "symbol": "_load_strategy",
+          "line": 269
+        },
+        {
+          "path": "freqtrade/resolvers/iresolver.py",
+          "symbol": "build_search_paths",
+          "line": 71
+        }
+      ]
+    },
+    {
+      "id": "fresh-python-16",
+      "query": "Where does the strategy loader copy a max_open_trades value of -1 into the config as infinity, and how does it normalize a negative limit on the strategy object itself?",
+      "targets": [
+        {
+          "path": "freqtrade/resolvers/strategy_resolver.py",
+          "symbol": "_override_attribute_helper",
+          "line": 121
+        },
+        {
+          "path": "freqtrade/resolvers/strategy_resolver.py",
+          "symbol": "_normalize_attributes",
+          "line": 145
+        }
+      ]
+    },
+    {
+      "id": "fresh-python-control-01",
+      "query": "How does the resolver skip Python files missing the requested class declaration before importing them?",
+      "targets": [
+        {
+          "path": "freqtrade/resolvers/iresolver.py",
+          "symbol": "_search_object",
+          "line": 151
+        }
+      ]
+    },
+    {
+      "id": "fresh-python-control-02",
+      "query": "Where does PairListManager cache a copy of the expanded blacklist during backtesting?",
+      "targets": [
+        {
+          "path": "freqtrade/plugins/pairlistmanager.py",
+          "symbol": "expanded_blacklist",
+          "line": 120
+        }
+      ]
+    },
+    {
+      "id": "fresh-python-control-03",
+      "query": "How does PercentChangePairList reject a ticker with a missing percentage?",
+      "targets": [
+        {
+          "path": "freqtrade/plugins/pairlist/PercentChangePairList.py",
+          "symbol": "_validate_pair",
+          "line": 336
+        }
+      ]
+    }
+  ]
+}
