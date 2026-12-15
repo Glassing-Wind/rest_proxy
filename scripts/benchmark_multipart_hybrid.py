@@ -203,7 +203,7 @@ def check_pair(arms: dict, query: str, query_hashes: list[str]) -> bool:
     return active
 
 
-async def evaluate(runtime, audit, name, source, case, ordinal, timings):
+async def evaluate(runtime, audit, name, source, case, ordinal, timings, *, observe=None):
     # Send only the question and project to retrieval, never the expected source or line.
     query = case["query"]
     audit.query_hashes = []
@@ -217,6 +217,8 @@ async def evaluate(runtime, audit, name, source, case, ordinal, timings):
     arms["vector"] = await runtime.search(name, query, "vector", LIMIT)
     arms["text"] = await runtime.search(name, query, "text", LIMIT)
     active = check_pair(arms, query, audit.query_hashes)
+    if observe is not None:
+        await observe(runtime, audit, name, source, case, arms)
     audit.query_hashes = None
     # Reconstruct the prior flag without an extra embedding. Against the seven
     # original indexes the offline audit checks every previous citation and rank.
@@ -287,7 +289,7 @@ def summarize(cases, *, legacy=False):
     return summary
 
 
-async def benchmark(name: str, repo: Path, fingerprint: str, directory: Path, timings: list) -> dict:
+async def benchmark(name: str, repo: Path, fingerprint: str, directory: Path, timings: list, *, observe=None) -> dict:
     revision, fixture_hashes, questions = fixtures(name)
     source = directory / "src"
     hashes = corpus(name, repo, source, revision)
@@ -320,7 +322,10 @@ async def benchmark(name: str, repo: Path, fingerprint: str, directory: Path, ti
         if audit.inputs != chunks + 1:
             raise RuntimeError("Index embeddings do not match published chunk count")
         print(name, "searching", chunks, "chunks", flush=True)
-        cases = [await evaluate(runtime, audit, name, source, case, i, timings) for i, case in enumerate(questions)]
+        cases = [
+            await evaluate(runtime, audit, name, source, case, i, timings, observe=observe)
+            for i, case in enumerate(questions)
+        ]
     finally:
         await runtime.close()
 
