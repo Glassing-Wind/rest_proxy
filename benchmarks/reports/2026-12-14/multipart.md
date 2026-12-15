@@ -1,5 +1,7 @@
 # Multi-part code retrieval with five results
 
+[The latest hybrid results](hybrid-preservation/README.md) measure citation retention, Rust path handling, fresh questions and latency.
+
 [Follow-up with live hybrid retrieval](hybrid/README.md) covers four additional repositories and separates retrieval depth from reranking.
 
 The optional ranker found two additional source lines on 12 reserved questions and completed both questions. All the targets were already in the first 50 candidates. This tests selection within a shortlist. It says nothing about recovering a source missing from that shortlist.

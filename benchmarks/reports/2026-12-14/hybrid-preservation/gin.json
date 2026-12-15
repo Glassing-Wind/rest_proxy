@@ -1,0 +1,4748 @@
+{
+  "cases": [
+    {
+      "active": true,
+      "id": "gin-01",
+      "pool_sha256": "3d94121f275bce083604c70e30209e5e4b8049af344ef3ff0bbf1a40ddecdc0e",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 52,
+            "path": "recovery.go",
+            "ref_id": "gin:v6:recovery.go:884690e957a94e",
+            "sha256": "e12273eef1a65080c625215d3b7e9b9d4fb96cb808ca3817462c2354c72bc484",
+            "start": 1
+          },
+          {
+            "end": 251,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9c8e22d3be5eba",
+            "sha256": "e8ba0fb93d1332b9442053b3bc37d326768a7e970f1f53690e38b0b90af5be7d",
+            "start": 191
+          },
+          {
+            "end": 112,
+            "path": "recovery.go",
+            "ref_id": "gin:v6:recovery.go:d48c504b24fb01",
+            "sha256": "aad2ea31b791aa20714d894df66b69923f43b7939f2b7c696f5f2e2df872f1a5",
+            "start": 53
+          },
+          {
+            "end": 248,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:3e6efef46c87e9",
+            "sha256": "46a4966eb90965a5756b5b90a62addebab76f1858b2dd413dbcfc53e250aed87",
+            "start": 203
+          },
+          {
+            "end": 244,
+            "path": "logger.go",
+            "ref_id": "gin:v6:logger.go:71b7a67426b027",
+            "sha256": "5950aefa0c138719fefb460eafb5bc485637d476b727f8b4adc38449e8e8a339",
+            "start": 207
+          }
+        ],
+        "baseline": [
+          {
+            "end": 52,
+            "path": "recovery.go",
+            "ref_id": "gin:v6:recovery.go:884690e957a94e",
+            "sha256": "e12273eef1a65080c625215d3b7e9b9d4fb96cb808ca3817462c2354c72bc484",
+            "start": 1
+          },
+          {
+            "end": 251,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9c8e22d3be5eba",
+            "sha256": "e8ba0fb93d1332b9442053b3bc37d326768a7e970f1f53690e38b0b90af5be7d",
+            "start": 191
+          },
+          {
+            "end": 112,
+            "path": "recovery.go",
+            "ref_id": "gin:v6:recovery.go:d48c504b24fb01",
+            "sha256": "aad2ea31b791aa20714d894df66b69923f43b7939f2b7c696f5f2e2df872f1a5",
+            "start": 53
+          },
+          {
+            "end": 248,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:3e6efef46c87e9",
+            "sha256": "46a4966eb90965a5756b5b90a62addebab76f1858b2dd413dbcfc53e250aed87",
+            "start": 203
+          },
+          {
+            "end": 244,
+            "path": "logger.go",
+            "ref_id": "gin:v6:logger.go:71b7a67426b027",
+            "sha256": "5950aefa0c138719fefb460eafb5bc485637d476b727f8b4adc38449e8e8a339",
+            "start": 207
+          }
+        ],
+        "multipart": [
+          {
+            "end": 52,
+            "path": "recovery.go",
+            "ref_id": "gin:v6:recovery.go:884690e957a94e",
+            "sha256": "e12273eef1a65080c625215d3b7e9b9d4fb96cb808ca3817462c2354c72bc484",
+            "start": 1
+          },
+          {
+            "end": 251,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9c8e22d3be5eba",
+            "sha256": "e8ba0fb93d1332b9442053b3bc37d326768a7e970f1f53690e38b0b90af5be7d",
+            "start": 191
+          },
+          {
+            "end": 112,
+            "path": "recovery.go",
+            "ref_id": "gin:v6:recovery.go:d48c504b24fb01",
+            "sha256": "aad2ea31b791aa20714d894df66b69923f43b7939f2b7c696f5f2e2df872f1a5",
+            "start": 53
+          },
+          {
+            "end": 248,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:3e6efef46c87e9",
+            "sha256": "46a4966eb90965a5756b5b90a62addebab76f1858b2dd413dbcfc53e250aed87",
+            "start": 203
+          },
+          {
+            "end": 244,
+            "path": "logger.go",
+            "ref_id": "gin:v6:logger.go:71b7a67426b027",
+            "sha256": "5950aefa0c138719fefb460eafb5bc485637d476b727f8b4adc38449e8e8a339",
+            "start": 207
+          }
+        ],
+        "text": [
+          {
+            "end": 52,
+            "path": "recovery.go",
+            "ref_id": "gin:v6:recovery.go:884690e957a94e",
+            "sha256": "e12273eef1a65080c625215d3b7e9b9d4fb96cb808ca3817462c2354c72bc484",
+            "start": 1
+          },
+          {
+            "end": 251,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9c8e22d3be5eba",
+            "sha256": "e8ba0fb93d1332b9442053b3bc37d326768a7e970f1f53690e38b0b90af5be7d",
+            "start": 191
+          },
+          {
+            "end": 248,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:3e6efef46c87e9",
+            "sha256": "46a4966eb90965a5756b5b90a62addebab76f1858b2dd413dbcfc53e250aed87",
+            "start": 203
+          },
+          {
+            "end": 86,
+            "path": "mode.go",
+            "ref_id": "gin:v6:mode.go:ae6c7e50efde12",
+            "sha256": "65d57357bf06af00edb8dcfa49642d10fb93e4569c663baf6883aa1e6c824c22",
+            "start": 1
+          },
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          }
+        ],
+        "vector": [
+          {
+            "end": 52,
+            "path": "recovery.go",
+            "ref_id": "gin:v6:recovery.go:884690e957a94e",
+            "sha256": "e12273eef1a65080c625215d3b7e9b9d4fb96cb808ca3817462c2354c72bc484",
+            "start": 1
+          },
+          {
+            "end": 112,
+            "path": "recovery.go",
+            "ref_id": "gin:v6:recovery.go:d48c504b24fb01",
+            "sha256": "aad2ea31b791aa20714d894df66b69923f43b7939f2b7c696f5f2e2df872f1a5",
+            "start": 53
+          },
+          {
+            "end": 251,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9c8e22d3be5eba",
+            "sha256": "e8ba0fb93d1332b9442053b3bc37d326768a7e970f1f53690e38b0b90af5be7d",
+            "start": 191
+          },
+          {
+            "end": 244,
+            "path": "logger.go",
+            "ref_id": "gin:v6:logger.go:71b7a67426b027",
+            "sha256": "5950aefa0c138719fefb460eafb5bc485637d476b727f8b4adc38449e8e8a339",
+            "start": 207
+          },
+          {
+            "end": 114,
+            "path": "debug.go",
+            "ref_id": "gin:v6:debug.go:4409605e258b26",
+            "sha256": "3a53914fad2d79666701bc7da47ffefe1c147c7093eed43fc572851bfb9c6063",
+            "start": 72
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 52,
+            "path": "recovery.go",
+            "ref_id": "gin:v6:recovery.go:884690e957a94e",
+            "sha256": "e12273eef1a65080c625215d3b7e9b9d4fb96cb808ca3817462c2354c72bc484",
+            "start": 1
+          },
+          {
+            "end": 251,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9c8e22d3be5eba",
+            "sha256": "e8ba0fb93d1332b9442053b3bc37d326768a7e970f1f53690e38b0b90af5be7d",
+            "start": 191
+          },
+          {
+            "end": 112,
+            "path": "recovery.go",
+            "ref_id": "gin:v6:recovery.go:d48c504b24fb01",
+            "sha256": "aad2ea31b791aa20714d894df66b69923f43b7939f2b7c696f5f2e2df872f1a5",
+            "start": 53
+          },
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          },
+          {
+            "end": 65,
+            "path": "ginS/gins.go",
+            "ref_id": "gin:v6:ginS/gins.go:da4350a43f525c",
+            "sha256": "6f0462692c4aa31e8b181d7fcf016b0bb65dce5d385345d7a9041f27452e3fd1",
+            "start": 1
+          }
+        ],
+        "wide_ranked": [
+          {
+            "end": 52,
+            "path": "recovery.go",
+            "ref_id": "gin:v6:recovery.go:884690e957a94e",
+            "sha256": "e12273eef1a65080c625215d3b7e9b9d4fb96cb808ca3817462c2354c72bc484",
+            "start": 1
+          },
+          {
+            "end": 251,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9c8e22d3be5eba",
+            "sha256": "e8ba0fb93d1332b9442053b3bc37d326768a7e970f1f53690e38b0b90af5be7d",
+            "start": 191
+          },
+          {
+            "end": 112,
+            "path": "recovery.go",
+            "ref_id": "gin:v6:recovery.go:d48c504b24fb01",
+            "sha256": "aad2ea31b791aa20714d894df66b69923f43b7939f2b7c696f5f2e2df872f1a5",
+            "start": 53
+          },
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          },
+          {
+            "end": 65,
+            "path": "ginS/gins.go",
+            "ref_id": "gin:v6:ginS/gins.go:da4350a43f525c",
+            "sha256": "6f0462692c4aa31e8b181d7fcf016b0bb65dce5d385345d7a9041f27452e3fd1",
+            "start": 1
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "9b617a126b724b47fa4b8298e0b97c6c699cfed4ca68ec812aea5cb0d4625b98",
+          "line": 239,
+          "path": "gin.go",
+          "positions": {
+            "anchored": 2,
+            "baseline": 2,
+            "multipart": 2,
+            "pool": 2,
+            "text": 2,
+            "vector": 3,
+            "wide_head": 2,
+            "wide_ranked": 2
+          },
+          "symbol": "Default"
+        },
+        {
+          "anchor_sha256": "fc8075a4973448b1955800f45d7e5620a4143ddd82e8fb519a4bb3ac8f955125",
+          "line": 110,
+          "path": "recovery.go",
+          "positions": {
+            "anchored": 3,
+            "baseline": 3,
+            "multipart": 3,
+            "pool": 3,
+            "text": null,
+            "vector": 2,
+            "wide_head": 3,
+            "wide_ranked": 3
+          },
+          "symbol": "defaultHandleRecovery"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "gin-02",
+      "pool_sha256": "ba9bd770d88146f9f0af3d5fe61acfc21c829f16a4a0dfb895ae8400b1a7289d",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 413,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:d0b639fe536c1d",
+            "sha256": "3d8c4d01b4670ab3c43f4150bccfefdf76cb9c15b8a0cc02bb123aadf13a138d",
+            "start": 360
+          },
+          {
+            "end": 134,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:56c92020d4e7ed",
+            "sha256": "3c76546e5c2f37310b2527e2c2a03cbdfba85c20ec466a87de9c618427ae00b6",
+            "start": 80
+          },
+          {
+            "end": 420,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:43ee26328ffde8",
+            "sha256": "388c981428c6ca3ce4ba15f9809ea35e44bec6eedcf2b30fb0974d27222e5ef7",
+            "start": 419
+          },
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          },
+          {
+            "end": 584,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:707b3dd13922c6",
+            "sha256": "d142cb2ffc2f7f8e258ecc6306d3a91fdb6d4eb8ba14585bffba3a8125de0bb2",
+            "start": 549
+          }
+        ],
+        "baseline": [
+          {
+            "end": 413,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:d0b639fe536c1d",
+            "sha256": "3d8c4d01b4670ab3c43f4150bccfefdf76cb9c15b8a0cc02bb123aadf13a138d",
+            "start": 360
+          },
+          {
+            "end": 134,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:56c92020d4e7ed",
+            "sha256": "3c76546e5c2f37310b2527e2c2a03cbdfba85c20ec466a87de9c618427ae00b6",
+            "start": 80
+          },
+          {
+            "end": 420,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:43ee26328ffde8",
+            "sha256": "388c981428c6ca3ce4ba15f9809ea35e44bec6eedcf2b30fb0974d27222e5ef7",
+            "start": 419
+          },
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          },
+          {
+            "end": 584,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:707b3dd13922c6",
+            "sha256": "d142cb2ffc2f7f8e258ecc6306d3a91fdb6d4eb8ba14585bffba3a8125de0bb2",
+            "start": 549
+          }
+        ],
+        "multipart": [
+          {
+            "end": 413,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:d0b639fe536c1d",
+            "sha256": "3d8c4d01b4670ab3c43f4150bccfefdf76cb9c15b8a0cc02bb123aadf13a138d",
+            "start": 360
+          },
+          {
+            "end": 134,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:56c92020d4e7ed",
+            "sha256": "3c76546e5c2f37310b2527e2c2a03cbdfba85c20ec466a87de9c618427ae00b6",
+            "start": 80
+          },
+          {
+            "end": 420,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:43ee26328ffde8",
+            "sha256": "388c981428c6ca3ce4ba15f9809ea35e44bec6eedcf2b30fb0974d27222e5ef7",
+            "start": 419
+          },
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          },
+          {
+            "end": 584,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:707b3dd13922c6",
+            "sha256": "d142cb2ffc2f7f8e258ecc6306d3a91fdb6d4eb8ba14585bffba3a8125de0bb2",
+            "start": 549
+          }
+        ],
+        "text": [
+          {
+            "end": 413,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:d0b639fe536c1d",
+            "sha256": "3d8c4d01b4670ab3c43f4150bccfefdf76cb9c15b8a0cc02bb123aadf13a138d",
+            "start": 360
+          },
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          },
+          {
+            "end": 380,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:cfa501edbdb0fe",
+            "sha256": "af7d7336a4f8dfa2d16065d9cfd80a476d4ba6520072f3c0fa26b9cc0eff6b3a",
+            "start": 291
+          },
+          {
+            "end": 134,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:56c92020d4e7ed",
+            "sha256": "3c76546e5c2f37310b2527e2c2a03cbdfba85c20ec466a87de9c618427ae00b6",
+            "start": 80
+          },
+          {
+            "end": 539,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:1dc18003fb4f63",
+            "sha256": "3c9e8aa28315b47869da4573a930b8ab93d2e23592a1949717e821191a09cdfc",
+            "start": 469
+          }
+        ],
+        "vector": [
+          {
+            "end": 420,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:43ee26328ffde8",
+            "sha256": "388c981428c6ca3ce4ba15f9809ea35e44bec6eedcf2b30fb0974d27222e5ef7",
+            "start": 419
+          },
+          {
+            "end": 134,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:56c92020d4e7ed",
+            "sha256": "3c76546e5c2f37310b2527e2c2a03cbdfba85c20ec466a87de9c618427ae00b6",
+            "start": 80
+          },
+          {
+            "end": 584,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:707b3dd13922c6",
+            "sha256": "d142cb2ffc2f7f8e258ecc6306d3a91fdb6d4eb8ba14585bffba3a8125de0bb2",
+            "start": 549
+          },
+          {
+            "end": 577,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:916d421211fd78",
+            "sha256": "fad74d53b6f6ac028cdefa4793df35bef00ceb8b7fe394cad2f3563974c601dd",
+            "start": 510
+          },
+          {
+            "end": 413,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:d0b639fe536c1d",
+            "sha256": "3d8c4d01b4670ab3c43f4150bccfefdf76cb9c15b8a0cc02bb123aadf13a138d",
+            "start": 360
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 413,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:d0b639fe536c1d",
+            "sha256": "3d8c4d01b4670ab3c43f4150bccfefdf76cb9c15b8a0cc02bb123aadf13a138d",
+            "start": 360
+          },
+          {
+            "end": 134,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:56c92020d4e7ed",
+            "sha256": "3c76546e5c2f37310b2527e2c2a03cbdfba85c20ec466a87de9c618427ae00b6",
+            "start": 80
+          },
+          {
+            "end": 79,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:9bed58139c8391",
+            "sha256": "829ccadd3986b0eed5cee9a371e40ac090f317fefd163419a51d81bc32b654fe",
+            "start": 1
+          },
+          {
+            "end": 380,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:cfa501edbdb0fe",
+            "sha256": "af7d7336a4f8dfa2d16065d9cfd80a476d4ba6520072f3c0fa26b9cc0eff6b3a",
+            "start": 291
+          },
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          }
+        ],
+        "wide_ranked": [
+          {
+            "end": 413,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:d0b639fe536c1d",
+            "sha256": "3d8c4d01b4670ab3c43f4150bccfefdf76cb9c15b8a0cc02bb123aadf13a138d",
+            "start": 360
+          },
+          {
+            "end": 134,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:56c92020d4e7ed",
+            "sha256": "3c76546e5c2f37310b2527e2c2a03cbdfba85c20ec466a87de9c618427ae00b6",
+            "start": 80
+          },
+          {
+            "end": 79,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:9bed58139c8391",
+            "sha256": "829ccadd3986b0eed5cee9a371e40ac090f317fefd163419a51d81bc32b654fe",
+            "start": 1
+          },
+          {
+            "end": 380,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:cfa501edbdb0fe",
+            "sha256": "af7d7336a4f8dfa2d16065d9cfd80a476d4ba6520072f3c0fa26b9cc0eff6b3a",
+            "start": 291
+          },
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "cb65e09ff5547a7f21c3dcd1fb2732715ed70c210928252fba0a99aa1a382710",
+          "line": 83,
+          "path": "tree.go",
+          "positions": {
+            "anchored": 2,
+            "baseline": 2,
+            "multipart": 2,
+            "pool": 2,
+            "text": 4,
+            "vector": 2,
+            "wide_head": 2,
+            "wide_ranked": 2
+          },
+          "symbol": "countParams"
+        },
+        {
+          "anchor_sha256": "165462ff2d99dabbe0711e961878830b58e238a5cfc336c69bd0b8e05f3120ab",
+          "line": 380,
+          "path": "gin.go",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": 1,
+            "vector": 5,
+            "wide_head": 1,
+            "wide_ranked": 1
+          },
+          "symbol": "addRoute"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "gin-03",
+      "pool_sha256": "4e13cca16abc82304c7d9a0332692af081007c758069c3a6ed39a948cfcd5209",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 115,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:8bfb9665e8fda6",
+            "sha256": "ed4f1300af44990b618442d13536654381d0bfec98dfc6d5520f2caf9d96941b",
+            "start": 71
+          },
+          {
+            "end": 165,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:cb4be70d056df8",
+            "sha256": "2fe122fb2a621042c8974861feb8e8a798ead79c34910fc0eacfcfa9f52ddc75",
+            "start": 116
+          },
+          {
+            "end": 70,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:8ec9d7a7c40ec5",
+            "sha256": "f70941a5d8c927136aa42caab0dbe1cd274f1d6b231800c42588847afce6d9b9",
+            "start": 1
+          },
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          },
+          {
+            "end": 202,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:512f9e8acb536f",
+            "sha256": "c4aa406de27257a555563626b191bfb4b23c0ff6d7a2ac44daaa42cd2c660d7b",
+            "start": 122
+          }
+        ],
+        "baseline": [
+          {
+            "end": 115,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:8bfb9665e8fda6",
+            "sha256": "ed4f1300af44990b618442d13536654381d0bfec98dfc6d5520f2caf9d96941b",
+            "start": 71
+          },
+          {
+            "end": 165,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:cb4be70d056df8",
+            "sha256": "2fe122fb2a621042c8974861feb8e8a798ead79c34910fc0eacfcfa9f52ddc75",
+            "start": 116
+          },
+          {
+            "end": 70,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:8ec9d7a7c40ec5",
+            "sha256": "f70941a5d8c927136aa42caab0dbe1cd274f1d6b231800c42588847afce6d9b9",
+            "start": 1
+          },
+          {
+            "end": 259,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:64b18fc8ffbe67",
+            "sha256": "3aa317c2d8f37097fd8ad2970f5c5926cdf8206aabdd1e53d48ed0341bb386a4",
+            "start": 216
+          },
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          }
+        ],
+        "multipart": [
+          {
+            "end": 115,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:8bfb9665e8fda6",
+            "sha256": "ed4f1300af44990b618442d13536654381d0bfec98dfc6d5520f2caf9d96941b",
+            "start": 71
+          },
+          {
+            "end": 165,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:cb4be70d056df8",
+            "sha256": "2fe122fb2a621042c8974861feb8e8a798ead79c34910fc0eacfcfa9f52ddc75",
+            "start": 116
+          },
+          {
+            "end": 259,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:64b18fc8ffbe67",
+            "sha256": "3aa317c2d8f37097fd8ad2970f5c5926cdf8206aabdd1e53d48ed0341bb386a4",
+            "start": 216
+          },
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          },
+          {
+            "end": 202,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:512f9e8acb536f",
+            "sha256": "c4aa406de27257a555563626b191bfb4b23c0ff6d7a2ac44daaa42cd2c660d7b",
+            "start": 122
+          }
+        ],
+        "text": [
+          {
+            "end": 115,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:8bfb9665e8fda6",
+            "sha256": "ed4f1300af44990b618442d13536654381d0bfec98dfc6d5520f2caf9d96941b",
+            "start": 71
+          },
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          },
+          {
+            "end": 165,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:cb4be70d056df8",
+            "sha256": "2fe122fb2a621042c8974861feb8e8a798ead79c34910fc0eacfcfa9f52ddc75",
+            "start": 116
+          },
+          {
+            "end": 65,
+            "path": "ginS/gins.go",
+            "ref_id": "gin:v6:ginS/gins.go:da4350a43f525c",
+            "sha256": "6f0462692c4aa31e8b181d7fcf016b0bb65dce5d385345d7a9041f27452e3fd1",
+            "start": 1
+          },
+          {
+            "end": 70,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:8ec9d7a7c40ec5",
+            "sha256": "f70941a5d8c927136aa42caab0dbe1cd274f1d6b231800c42588847afce6d9b9",
+            "start": 1
+          }
+        ],
+        "vector": [
+          {
+            "end": 115,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:8bfb9665e8fda6",
+            "sha256": "ed4f1300af44990b618442d13536654381d0bfec98dfc6d5520f2caf9d96941b",
+            "start": 71
+          },
+          {
+            "end": 259,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:64b18fc8ffbe67",
+            "sha256": "3aa317c2d8f37097fd8ad2970f5c5926cdf8206aabdd1e53d48ed0341bb386a4",
+            "start": 216
+          },
+          {
+            "end": 70,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:8ec9d7a7c40ec5",
+            "sha256": "f70941a5d8c927136aa42caab0dbe1cd274f1d6b231800c42588847afce6d9b9",
+            "start": 1
+          },
+          {
+            "end": 165,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:cb4be70d056df8",
+            "sha256": "2fe122fb2a621042c8974861feb8e8a798ead79c34910fc0eacfcfa9f52ddc75",
+            "start": 116
+          },
+          {
+            "end": 413,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:d0b639fe536c1d",
+            "sha256": "3d8c4d01b4670ab3c43f4150bccfefdf76cb9c15b8a0cc02bb123aadf13a138d",
+            "start": 360
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 115,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:8bfb9665e8fda6",
+            "sha256": "ed4f1300af44990b618442d13536654381d0bfec98dfc6d5520f2caf9d96941b",
+            "start": 71
+          },
+          {
+            "end": 165,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:cb4be70d056df8",
+            "sha256": "2fe122fb2a621042c8974861feb8e8a798ead79c34910fc0eacfcfa9f52ddc75",
+            "start": 116
+          },
+          {
+            "end": 70,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:8ec9d7a7c40ec5",
+            "sha256": "f70941a5d8c927136aa42caab0dbe1cd274f1d6b231800c42588847afce6d9b9",
+            "start": 1
+          },
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          },
+          {
+            "end": 65,
+            "path": "ginS/gins.go",
+            "ref_id": "gin:v6:ginS/gins.go:da4350a43f525c",
+            "sha256": "6f0462692c4aa31e8b181d7fcf016b0bb65dce5d385345d7a9041f27452e3fd1",
+            "start": 1
+          }
+        ],
+        "wide_ranked": [
+          {
+            "end": 115,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:8bfb9665e8fda6",
+            "sha256": "ed4f1300af44990b618442d13536654381d0bfec98dfc6d5520f2caf9d96941b",
+            "start": 71
+          },
+          {
+            "end": 165,
+            "path": "routergroup.go",
+            "ref_id": "gin:v6:routergroup.go:cb4be70d056df8",
+            "sha256": "2fe122fb2a621042c8974861feb8e8a798ead79c34910fc0eacfcfa9f52ddc75",
+            "start": 116
+          },
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          },
+          {
+            "end": 65,
+            "path": "ginS/gins.go",
+            "ref_id": "gin:v6:ginS/gins.go:da4350a43f525c",
+            "sha256": "6f0462692c4aa31e8b181d7fcf016b0bb65dce5d385345d7a9041f27452e3fd1",
+            "start": 1
+          },
+          {
+            "end": 202,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:512f9e8acb536f",
+            "sha256": "c4aa406de27257a555563626b191bfb4b23c0ff6d7a2ac44daaa42cd2c660d7b",
+            "start": 122
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "3d31d2015eda38e6382a768e03713a5f9694d49d0699bdbe4b75ea762ad01c99",
+          "line": 246,
+          "path": "routergroup.go",
+          "positions": {
+            "anchored": null,
+            "baseline": 4,
+            "multipart": 3,
+            "pool": 6,
+            "text": null,
+            "vector": 2,
+            "wide_head": null,
+            "wide_ranked": null
+          },
+          "symbol": "combineHandlers"
+        },
+        {
+          "anchor_sha256": "99648557eb56184c7db4c03c26cd773d808a7ec91b63f90c5ce6f4d2b3aa4f85",
+          "line": 192,
+          "path": "context.go",
+          "positions": {
+            "anchored": 5,
+            "baseline": null,
+            "multipart": 5,
+            "pool": 10,
+            "text": null,
+            "vector": null,
+            "wide_head": null,
+            "wide_ranked": 5
+          },
+          "symbol": "Next"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "gin-04",
+      "pool_sha256": "267daa7d8586552c16118ad0783153aceb782cdb1cd96d4ea0a4302e1424846e",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 56,
+            "path": "binding/json.go",
+            "ref_id": "gin:v6:binding/json.go:48798da9bb0a25",
+            "sha256": "991c8cb4e440580dab7f9680e446e22dfea1db8a7119077c0e30e3ba6d8792e8",
+            "start": 1
+          },
+          {
+            "end": 974,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:70c76bbddba18c",
+            "sha256": "4f6df3233b1293d74695d808006f76b92c04f3b2020180ab8644486709e61949",
+            "start": 926
+          },
+          {
+            "end": 872,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:f24d542b082013",
+            "sha256": "a50a0bef1a05f6537dda2cf79defbd81ad4154137f202929cb977abe76cacae1",
+            "start": 810
+          },
+          {
+            "end": 200,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:83210e8a9bdbbf",
+            "sha256": "395887ea2ac30f588ad0cb00ccbc74c2e4e1a8a7563edb3d07e17085a49da64d",
+            "start": 145
+          },
+          {
+            "end": 925,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:9e243294e451c0",
+            "sha256": "91a08873e487f1eb183aa19427b8608d38775afb91934ee844119c277d68adfb",
+            "start": 873
+          }
+        ],
+        "baseline": [
+          {
+            "end": 56,
+            "path": "binding/json.go",
+            "ref_id": "gin:v6:binding/json.go:48798da9bb0a25",
+            "sha256": "991c8cb4e440580dab7f9680e446e22dfea1db8a7119077c0e30e3ba6d8792e8",
+            "start": 1
+          },
+          {
+            "end": 974,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:70c76bbddba18c",
+            "sha256": "4f6df3233b1293d74695d808006f76b92c04f3b2020180ab8644486709e61949",
+            "start": 926
+          },
+          {
+            "end": 872,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:f24d542b082013",
+            "sha256": "a50a0bef1a05f6537dda2cf79defbd81ad4154137f202929cb977abe76cacae1",
+            "start": 810
+          },
+          {
+            "end": 200,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:83210e8a9bdbbf",
+            "sha256": "395887ea2ac30f588ad0cb00ccbc74c2e4e1a8a7563edb3d07e17085a49da64d",
+            "start": 145
+          },
+          {
+            "end": 925,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:9e243294e451c0",
+            "sha256": "91a08873e487f1eb183aa19427b8608d38775afb91934ee844119c277d68adfb",
+            "start": 873
+          }
+        ],
+        "multipart": [
+          {
+            "end": 56,
+            "path": "binding/json.go",
+            "ref_id": "gin:v6:binding/json.go:48798da9bb0a25",
+            "sha256": "991c8cb4e440580dab7f9680e446e22dfea1db8a7119077c0e30e3ba6d8792e8",
+            "start": 1
+          },
+          {
+            "end": 974,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:70c76bbddba18c",
+            "sha256": "4f6df3233b1293d74695d808006f76b92c04f3b2020180ab8644486709e61949",
+            "start": 926
+          },
+          {
+            "end": 872,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:f24d542b082013",
+            "sha256": "a50a0bef1a05f6537dda2cf79defbd81ad4154137f202929cb977abe76cacae1",
+            "start": 810
+          },
+          {
+            "end": 200,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:83210e8a9bdbbf",
+            "sha256": "395887ea2ac30f588ad0cb00ccbc74c2e4e1a8a7563edb3d07e17085a49da64d",
+            "start": 145
+          },
+          {
+            "end": 925,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:9e243294e451c0",
+            "sha256": "91a08873e487f1eb183aa19427b8608d38775afb91934ee844119c277d68adfb",
+            "start": 873
+          }
+        ],
+        "text": [
+          {
+            "end": 974,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:70c76bbddba18c",
+            "sha256": "4f6df3233b1293d74695d808006f76b92c04f3b2020180ab8644486709e61949",
+            "start": 926
+          },
+          {
+            "end": 56,
+            "path": "binding/json.go",
+            "ref_id": "gin:v6:binding/json.go:48798da9bb0a25",
+            "sha256": "991c8cb4e440580dab7f9680e446e22dfea1db8a7119077c0e30e3ba6d8792e8",
+            "start": 1
+          },
+          {
+            "end": 200,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:83210e8a9bdbbf",
+            "sha256": "395887ea2ac30f588ad0cb00ccbc74c2e4e1a8a7563edb3d07e17085a49da64d",
+            "start": 145
+          },
+          {
+            "end": 872,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:f24d542b082013",
+            "sha256": "a50a0bef1a05f6537dda2cf79defbd81ad4154137f202929cb977abe76cacae1",
+            "start": 810
+          },
+          {
+            "end": 57,
+            "path": "codec/json/api.go",
+            "ref_id": "gin:v6:codec/json/api.go:a39bc57542d725",
+            "sha256": "baa61f9f72f10bb7e8de6944abb4983b45b52bdb2822e30edd9156e7345f3622",
+            "start": 1
+          }
+        ],
+        "vector": [
+          {
+            "end": 56,
+            "path": "binding/json.go",
+            "ref_id": "gin:v6:binding/json.go:48798da9bb0a25",
+            "sha256": "991c8cb4e440580dab7f9680e446e22dfea1db8a7119077c0e30e3ba6d8792e8",
+            "start": 1
+          },
+          {
+            "end": 872,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:f24d542b082013",
+            "sha256": "a50a0bef1a05f6537dda2cf79defbd81ad4154137f202929cb977abe76cacae1",
+            "start": 810
+          },
+          {
+            "end": 974,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:70c76bbddba18c",
+            "sha256": "4f6df3233b1293d74695d808006f76b92c04f3b2020180ab8644486709e61949",
+            "start": 926
+          },
+          {
+            "end": 925,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:9e243294e451c0",
+            "sha256": "91a08873e487f1eb183aa19427b8608d38775afb91934ee844119c277d68adfb",
+            "start": 873
+          },
+          {
+            "end": 56,
+            "path": "binding/plain.go",
+            "ref_id": "gin:v6:binding/plain.go:f19145c9a7afb9",
+            "sha256": "27be94d314ec8d8cf522b41392f64a50a8f143145a95cb94c74a8e0af8d57d24",
+            "start": 1
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 56,
+            "path": "binding/json.go",
+            "ref_id": "gin:v6:binding/json.go:48798da9bb0a25",
+            "sha256": "991c8cb4e440580dab7f9680e446e22dfea1db8a7119077c0e30e3ba6d8792e8",
+            "start": 1
+          },
+          {
+            "end": 974,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:70c76bbddba18c",
+            "sha256": "4f6df3233b1293d74695d808006f76b92c04f3b2020180ab8644486709e61949",
+            "start": 926
+          },
+          {
+            "end": 872,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:f24d542b082013",
+            "sha256": "a50a0bef1a05f6537dda2cf79defbd81ad4154137f202929cb977abe76cacae1",
+            "start": 810
+          },
+          {
+            "end": 56,
+            "path": "binding/plain.go",
+            "ref_id": "gin:v6:binding/plain.go:f19145c9a7afb9",
+            "sha256": "27be94d314ec8d8cf522b41392f64a50a8f143145a95cb94c74a8e0af8d57d24",
+            "start": 1
+          },
+          {
+            "end": 35,
+            "path": "binding/yaml.go",
+            "ref_id": "gin:v6:binding/yaml.go:6b414845e21394",
+            "sha256": "ed70746ad6e4f9f8139edced44db84e8a5dcf8501c85ce1ae9b1ec5a21bbebfb",
+            "start": 1
+          }
+        ],
+        "wide_ranked": [
+          {
+            "end": 56,
+            "path": "binding/json.go",
+            "ref_id": "gin:v6:binding/json.go:48798da9bb0a25",
+            "sha256": "991c8cb4e440580dab7f9680e446e22dfea1db8a7119077c0e30e3ba6d8792e8",
+            "start": 1
+          },
+          {
+            "end": 974,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:70c76bbddba18c",
+            "sha256": "4f6df3233b1293d74695d808006f76b92c04f3b2020180ab8644486709e61949",
+            "start": 926
+          },
+          {
+            "end": 872,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:f24d542b082013",
+            "sha256": "a50a0bef1a05f6537dda2cf79defbd81ad4154137f202929cb977abe76cacae1",
+            "start": 810
+          },
+          {
+            "end": 56,
+            "path": "binding/plain.go",
+            "ref_id": "gin:v6:binding/plain.go:f19145c9a7afb9",
+            "sha256": "27be94d314ec8d8cf522b41392f64a50a8f143145a95cb94c74a8e0af8d57d24",
+            "start": 1
+          },
+          {
+            "end": 35,
+            "path": "binding/yaml.go",
+            "ref_id": "gin:v6:binding/yaml.go:6b414845e21394",
+            "sha256": "ed70746ad6e4f9f8139edced44db84e8a5dcf8501c85ce1ae9b1ec5a21bbebfb",
+            "start": 1
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "f29a4bce0deb46ccf6a5ab8d98f25e3be2c8a25adb1c73eacc3aed3178100a2e",
+          "line": 940,
+          "path": "context.go",
+          "positions": {
+            "anchored": 2,
+            "baseline": 2,
+            "multipart": 2,
+            "pool": 2,
+            "text": 1,
+            "vector": 3,
+            "wide_head": 2,
+            "wide_ranked": 2
+          },
+          "symbol": "ShouldBindBodyWith"
+        },
+        {
+          "anchor_sha256": "9e5732cbcd65e135cfccd67829830d44acce53099395f0676a50d6330f169b80",
+          "line": 50,
+          "path": "binding/json.go",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": 2,
+            "vector": 1,
+            "wide_head": 1,
+            "wide_ranked": 1
+          },
+          "symbol": "decodeJSON"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "gin-05",
+      "pool_sha256": "f19dafdb655b3fd1caeabd89e10c53b69eb19ef7dd384cf007e35e5584d091ca",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 42,
+            "path": "render/render.go",
+            "ref_id": "gin:v6:render/render.go:1721e16f4a69de",
+            "sha256": "b554931662354bb518f0aa73ca761c3cee1a37a3e78ccc74f1085731a3c0df98",
+            "start": 1
+          },
+          {
+            "end": 87,
+            "path": "render/json.go",
+            "ref_id": "gin:v6:render/json.go:7c5e8867d24072",
+            "sha256": "9fddbaf6d4f0e8e411f95beb92fe0bba52110287025447edf2c3abd9b27ea15f",
+            "start": 1
+          },
+          {
+            "end": 194,
+            "path": "render/json.go",
+            "ref_id": "gin:v6:render/json.go:c3b84645aeea28",
+            "sha256": "50c4022c68acfa4c9cb50e2e989107e620bce15aa76b0fb67d74a99aa8649bbe",
+            "start": 155
+          },
+          {
+            "end": 1220,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c1c286dfa2faa9",
+            "sha256": "6f0ad0f06c0022a4f89c23dd2c9442627e6ea180793dd309f863881bddf7f24b",
+            "start": 1176
+          },
+          {
+            "end": 154,
+            "path": "render/json.go",
+            "ref_id": "gin:v6:render/json.go:efa8f29678ea92",
+            "sha256": "28d2030727d2180b0a4dee8c22200a370430acbce26520cef49ff8e5f80024c8",
+            "start": 88
+          }
+        ],
+        "baseline": [
+          {
+            "end": 42,
+            "path": "render/render.go",
+            "ref_id": "gin:v6:render/render.go:1721e16f4a69de",
+            "sha256": "b554931662354bb518f0aa73ca761c3cee1a37a3e78ccc74f1085731a3c0df98",
+            "start": 1
+          },
+          {
+            "end": 87,
+            "path": "render/json.go",
+            "ref_id": "gin:v6:render/json.go:7c5e8867d24072",
+            "sha256": "9fddbaf6d4f0e8e411f95beb92fe0bba52110287025447edf2c3abd9b27ea15f",
+            "start": 1
+          },
+          {
+            "end": 194,
+            "path": "render/json.go",
+            "ref_id": "gin:v6:render/json.go:c3b84645aeea28",
+            "sha256": "50c4022c68acfa4c9cb50e2e989107e620bce15aa76b0fb67d74a99aa8649bbe",
+            "start": 155
+          },
+          {
+            "end": 1220,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c1c286dfa2faa9",
+            "sha256": "6f0ad0f06c0022a4f89c23dd2c9442627e6ea180793dd309f863881bddf7f24b",
+            "start": 1176
+          },
+          {
+            "end": 154,
+            "path": "render/json.go",
+            "ref_id": "gin:v6:render/json.go:efa8f29678ea92",
+            "sha256": "28d2030727d2180b0a4dee8c22200a370430acbce26520cef49ff8e5f80024c8",
+            "start": 88
+          }
+        ],
+        "multipart": [
+          {
+            "end": 42,
+            "path": "render/render.go",
+            "ref_id": "gin:v6:render/render.go:1721e16f4a69de",
+            "sha256": "b554931662354bb518f0aa73ca761c3cee1a37a3e78ccc74f1085731a3c0df98",
+            "start": 1
+          },
+          {
+            "end": 87,
+            "path": "render/json.go",
+            "ref_id": "gin:v6:render/json.go:7c5e8867d24072",
+            "sha256": "9fddbaf6d4f0e8e411f95beb92fe0bba52110287025447edf2c3abd9b27ea15f",
+            "start": 1
+          },
+          {
+            "end": 194,
+            "path": "render/json.go",
+            "ref_id": "gin:v6:render/json.go:c3b84645aeea28",
+            "sha256": "50c4022c68acfa4c9cb50e2e989107e620bce15aa76b0fb67d74a99aa8649bbe",
+            "start": 155
+          },
+          {
+            "end": 1220,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c1c286dfa2faa9",
+            "sha256": "6f0ad0f06c0022a4f89c23dd2c9442627e6ea180793dd309f863881bddf7f24b",
+            "start": 1176
+          },
+          {
+            "end": 154,
+            "path": "render/json.go",
+            "ref_id": "gin:v6:render/json.go:efa8f29678ea92",
+            "sha256": "28d2030727d2180b0a4dee8c22200a370430acbce26520cef49ff8e5f80024c8",
+            "start": 88
+          }
+        ],
+        "text": [
+          {
+            "end": 1220,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c1c286dfa2faa9",
+            "sha256": "6f0ad0f06c0022a4f89c23dd2c9442627e6ea180793dd309f863881bddf7f24b",
+            "start": 1176
+          },
+          {
+            "end": 42,
+            "path": "render/render.go",
+            "ref_id": "gin:v6:render/render.go:1721e16f4a69de",
+            "sha256": "b554931662354bb518f0aa73ca761c3cee1a37a3e78ccc74f1085731a3c0df98",
+            "start": 1
+          },
+          {
+            "end": 1175,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:75447bfb2fda15",
+            "sha256": "71e3b59051e1241674fe0e380dd7f0ae5a2b8f8837aceb27881f8cfbe9da4e8f",
+            "start": 1109
+          },
+          {
+            "end": 70,
+            "path": "render/html.go",
+            "ref_id": "gin:v6:render/html.go:b222fec9817c27",
+            "sha256": "e5d522ac3610b001de9ccef2c9105b15dfbb131cfd4a128ae6039e48266147ca",
+            "start": 1
+          },
+          {
+            "end": 87,
+            "path": "render/json.go",
+            "ref_id": "gin:v6:render/json.go:7c5e8867d24072",
+            "sha256": "9fddbaf6d4f0e8e411f95beb92fe0bba52110287025447edf2c3abd9b27ea15f",
+            "start": 1
+          }
+        ],
+        "vector": [
+          {
+            "end": 194,
+            "path": "render/json.go",
+            "ref_id": "gin:v6:render/json.go:c3b84645aeea28",
+            "sha256": "50c4022c68acfa4c9cb50e2e989107e620bce15aa76b0fb67d74a99aa8649bbe",
+            "start": 155
+          },
+          {
+            "end": 87,
+            "path": "render/json.go",
+            "ref_id": "gin:v6:render/json.go:7c5e8867d24072",
+            "sha256": "9fddbaf6d4f0e8e411f95beb92fe0bba52110287025447edf2c3abd9b27ea15f",
+            "start": 1
+          },
+          {
+            "end": 154,
+            "path": "render/json.go",
+            "ref_id": "gin:v6:render/json.go:efa8f29678ea92",
+            "sha256": "28d2030727d2180b0a4dee8c22200a370430acbce26520cef49ff8e5f80024c8",
+            "start": 88
+          },
+          {
+            "end": 42,
+            "path": "render/render.go",
+            "ref_id": "gin:v6:render/render.go:1721e16f4a69de",
+            "sha256": "b554931662354bb518f0aa73ca761c3cee1a37a3e78ccc74f1085731a3c0df98",
+            "start": 1
+          },
+          {
+            "end": 41,
+            "path": "render/text.go",
+            "ref_id": "gin:v6:render/text.go:3ac6969f52db3c",
+            "sha256": "34b5d72ec9b9df888fc782ec025a75fd3b747377218979787d2b2111d1a99793",
+            "start": 1
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 42,
+            "path": "render/render.go",
+            "ref_id": "gin:v6:render/render.go:1721e16f4a69de",
+            "sha256": "b554931662354bb518f0aa73ca761c3cee1a37a3e78ccc74f1085731a3c0df98",
+            "start": 1
+          },
+          {
+            "end": 87,
+            "path": "render/json.go",
+            "ref_id": "gin:v6:render/json.go:7c5e8867d24072",
+            "sha256": "9fddbaf6d4f0e8e411f95beb92fe0bba52110287025447edf2c3abd9b27ea15f",
+            "start": 1
+          },
+          {
+            "end": 194,
+            "path": "render/json.go",
+            "ref_id": "gin:v6:render/json.go:c3b84645aeea28",
+            "sha256": "50c4022c68acfa4c9cb50e2e989107e620bce15aa76b0fb67d74a99aa8649bbe",
+            "start": 155
+          },
+          {
+            "end": 1220,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c1c286dfa2faa9",
+            "sha256": "6f0ad0f06c0022a4f89c23dd2c9442627e6ea180793dd309f863881bddf7f24b",
+            "start": 1176
+          },
+          {
+            "end": 31,
+            "path": "render/data.go",
+            "ref_id": "gin:v6:render/data.go:1d037d0238f169",
+            "sha256": "517e557b0c4dc03395bbe682e7605141dc8f6902372f8435a2c7519538e3a0b8",
+            "start": 1
+          }
+        ],
+        "wide_ranked": [
+          {
+            "end": 42,
+            "path": "render/render.go",
+            "ref_id": "gin:v6:render/render.go:1721e16f4a69de",
+            "sha256": "b554931662354bb518f0aa73ca761c3cee1a37a3e78ccc74f1085731a3c0df98",
+            "start": 1
+          },
+          {
+            "end": 87,
+            "path": "render/json.go",
+            "ref_id": "gin:v6:render/json.go:7c5e8867d24072",
+            "sha256": "9fddbaf6d4f0e8e411f95beb92fe0bba52110287025447edf2c3abd9b27ea15f",
+            "start": 1
+          },
+          {
+            "end": 194,
+            "path": "render/json.go",
+            "ref_id": "gin:v6:render/json.go:c3b84645aeea28",
+            "sha256": "50c4022c68acfa4c9cb50e2e989107e620bce15aa76b0fb67d74a99aa8649bbe",
+            "start": 155
+          },
+          {
+            "end": 1220,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c1c286dfa2faa9",
+            "sha256": "6f0ad0f06c0022a4f89c23dd2c9442627e6ea180793dd309f863881bddf7f24b",
+            "start": 1176
+          },
+          {
+            "end": 31,
+            "path": "render/data.go",
+            "ref_id": "gin:v6:render/data.go:1d037d0238f169",
+            "sha256": "517e557b0c4dc03395bbe682e7605141dc8f6902372f8435a2c7519538e3a0b8",
+            "start": 1
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "1b6615c6fb36bdeab7931b922af305b9a2d994df4cd2c69885a50a8af485a409",
+          "line": 187,
+          "path": "render/json.go",
+          "positions": {
+            "anchored": 3,
+            "baseline": 3,
+            "multipart": 3,
+            "pool": 3,
+            "text": null,
+            "vector": 1,
+            "wide_head": 3,
+            "wide_ranked": 3
+          },
+          "symbol": "Render"
+        },
+        {
+          "anchor_sha256": "7a93380ae1a01864d527671688f2349eac526d602ba1307ea2e3a37012df301a",
+          "line": 39,
+          "path": "render/render.go",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": 2,
+            "vector": 4,
+            "wide_head": 1,
+            "wide_ranked": 1
+          },
+          "symbol": "writeContentType"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "gin-06",
+      "pool_sha256": "8046e39b3a03b51f1ae984f0f9942d45c018f05f7c9228674445d72e8d4d47d0",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 121,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c874b1fd78afe8",
+            "sha256": "47ee0aae656bc6bcc1772703efc125fcd4e4acc4467655129fad6c347717cab5",
+            "start": 61
+          },
+          {
+            "end": 248,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:3e6efef46c87e9",
+            "sha256": "46a4966eb90965a5756b5b90a62addebab76f1858b2dd413dbcfc53e250aed87",
+            "start": 203
+          },
+          {
+            "end": 689,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:221eccb90c3ccd",
+            "sha256": "8e6ab8a06b53be1a559b034aca671a900f2327c0fc774c90815233265f37e326",
+            "start": 630
+          },
+          {
+            "end": 202,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:512f9e8acb536f",
+            "sha256": "c4aa406de27257a555563626b191bfb4b23c0ff6d7a2ac44daaa42cd2c660d7b",
+            "start": 122
+          },
+          {
+            "end": 159,
+            "path": "ginS/gins.go",
+            "ref_id": "gin:v6:ginS/gins.go:a85a7ae2c8125e",
+            "sha256": "9b79c6ccc01839b3142c16ce721aab6395897a0c82e5e34c4d6ace80426e263b",
+            "start": 121
+          }
+        ],
+        "baseline": [
+          {
+            "end": 121,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c874b1fd78afe8",
+            "sha256": "47ee0aae656bc6bcc1772703efc125fcd4e4acc4467655129fad6c347717cab5",
+            "start": 61
+          },
+          {
+            "end": 248,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:3e6efef46c87e9",
+            "sha256": "46a4966eb90965a5756b5b90a62addebab76f1858b2dd413dbcfc53e250aed87",
+            "start": 203
+          },
+          {
+            "end": 689,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:221eccb90c3ccd",
+            "sha256": "8e6ab8a06b53be1a559b034aca671a900f2327c0fc774c90815233265f37e326",
+            "start": 630
+          },
+          {
+            "end": 202,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:512f9e8acb536f",
+            "sha256": "c4aa406de27257a555563626b191bfb4b23c0ff6d7a2ac44daaa42cd2c660d7b",
+            "start": 122
+          },
+          {
+            "end": 159,
+            "path": "ginS/gins.go",
+            "ref_id": "gin:v6:ginS/gins.go:a85a7ae2c8125e",
+            "sha256": "9b79c6ccc01839b3142c16ce721aab6395897a0c82e5e34c4d6ace80426e263b",
+            "start": 121
+          }
+        ],
+        "multipart": [
+          {
+            "end": 121,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c874b1fd78afe8",
+            "sha256": "47ee0aae656bc6bcc1772703efc125fcd4e4acc4467655129fad6c347717cab5",
+            "start": 61
+          },
+          {
+            "end": 248,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:3e6efef46c87e9",
+            "sha256": "46a4966eb90965a5756b5b90a62addebab76f1858b2dd413dbcfc53e250aed87",
+            "start": 203
+          },
+          {
+            "end": 689,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:221eccb90c3ccd",
+            "sha256": "8e6ab8a06b53be1a559b034aca671a900f2327c0fc774c90815233265f37e326",
+            "start": 630
+          },
+          {
+            "end": 202,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:512f9e8acb536f",
+            "sha256": "c4aa406de27257a555563626b191bfb4b23c0ff6d7a2ac44daaa42cd2c660d7b",
+            "start": 122
+          },
+          {
+            "end": 159,
+            "path": "ginS/gins.go",
+            "ref_id": "gin:v6:ginS/gins.go:a85a7ae2c8125e",
+            "sha256": "9b79c6ccc01839b3142c16ce721aab6395897a0c82e5e34c4d6ace80426e263b",
+            "start": 121
+          }
+        ],
+        "text": [
+          {
+            "end": 121,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c874b1fd78afe8",
+            "sha256": "47ee0aae656bc6bcc1772703efc125fcd4e4acc4467655129fad6c347717cab5",
+            "start": 61
+          },
+          {
+            "end": 248,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:3e6efef46c87e9",
+            "sha256": "46a4966eb90965a5756b5b90a62addebab76f1858b2dd413dbcfc53e250aed87",
+            "start": 203
+          },
+          {
+            "end": 689,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:221eccb90c3ccd",
+            "sha256": "8e6ab8a06b53be1a559b034aca671a900f2327c0fc774c90815233265f37e326",
+            "start": 630
+          },
+          {
+            "end": 159,
+            "path": "ginS/gins.go",
+            "ref_id": "gin:v6:ginS/gins.go:a85a7ae2c8125e",
+            "sha256": "9b79c6ccc01839b3142c16ce721aab6395897a0c82e5e34c4d6ace80426e263b",
+            "start": 121
+          },
+          {
+            "end": 623,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c629ee1e263420",
+            "sha256": "19c8f98410d9f03f697f7784005647d0648aa60f30eecf1e88adf2b9f0efca69",
+            "start": 578
+          }
+        ],
+        "vector": [
+          {
+            "end": 202,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:512f9e8acb536f",
+            "sha256": "c4aa406de27257a555563626b191bfb4b23c0ff6d7a2ac44daaa42cd2c660d7b",
+            "start": 122
+          },
+          {
+            "end": 121,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c874b1fd78afe8",
+            "sha256": "47ee0aae656bc6bcc1772703efc125fcd4e4acc4467655129fad6c347717cab5",
+            "start": 61
+          },
+          {
+            "end": 248,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:3e6efef46c87e9",
+            "sha256": "46a4966eb90965a5756b5b90a62addebab76f1858b2dd413dbcfc53e250aed87",
+            "start": 203
+          },
+          {
+            "end": 689,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:221eccb90c3ccd",
+            "sha256": "8e6ab8a06b53be1a559b034aca671a900f2327c0fc774c90815233265f37e326",
+            "start": 630
+          },
+          {
+            "end": 646,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:6a6a994bb68706",
+            "sha256": "f54be47a996619ce550fdcbdecbac71ba95c972206d42f589d2971c6eab409a1",
+            "start": 587
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 121,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c874b1fd78afe8",
+            "sha256": "47ee0aae656bc6bcc1772703efc125fcd4e4acc4467655129fad6c347717cab5",
+            "start": 61
+          },
+          {
+            "end": 248,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:3e6efef46c87e9",
+            "sha256": "46a4966eb90965a5756b5b90a62addebab76f1858b2dd413dbcfc53e250aed87",
+            "start": 203
+          },
+          {
+            "end": 689,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:221eccb90c3ccd",
+            "sha256": "8e6ab8a06b53be1a559b034aca671a900f2327c0fc774c90815233265f37e326",
+            "start": 630
+          },
+          {
+            "end": 202,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:512f9e8acb536f",
+            "sha256": "c4aa406de27257a555563626b191bfb4b23c0ff6d7a2ac44daaa42cd2c660d7b",
+            "start": 122
+          },
+          {
+            "end": 623,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c629ee1e263420",
+            "sha256": "19c8f98410d9f03f697f7784005647d0648aa60f30eecf1e88adf2b9f0efca69",
+            "start": 578
+          }
+        ],
+        "wide_ranked": [
+          {
+            "end": 121,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c874b1fd78afe8",
+            "sha256": "47ee0aae656bc6bcc1772703efc125fcd4e4acc4467655129fad6c347717cab5",
+            "start": 61
+          },
+          {
+            "end": 248,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:3e6efef46c87e9",
+            "sha256": "46a4966eb90965a5756b5b90a62addebab76f1858b2dd413dbcfc53e250aed87",
+            "start": 203
+          },
+          {
+            "end": 689,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:221eccb90c3ccd",
+            "sha256": "8e6ab8a06b53be1a559b034aca671a900f2327c0fc774c90815233265f37e326",
+            "start": 630
+          },
+          {
+            "end": 202,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:512f9e8acb536f",
+            "sha256": "c4aa406de27257a555563626b191bfb4b23c0ff6d7a2ac44daaa42cd2c660d7b",
+            "start": 122
+          },
+          {
+            "end": 623,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c629ee1e263420",
+            "sha256": "19c8f98410d9f03f697f7784005647d0648aa60f30eecf1e88adf2b9f0efca69",
+            "start": 578
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "8cd3f7bdc85d450497b4ccffa90d935b08af57ab681f6b48efa392ad065706a8",
+          "line": 687,
+          "path": "gin.go",
+          "positions": {
+            "anchored": 3,
+            "baseline": 3,
+            "multipart": 3,
+            "pool": 3,
+            "text": 3,
+            "vector": 4,
+            "wide_head": 3,
+            "wide_ranked": 3
+          },
+          "symbol": "HandleContext"
+        },
+        {
+          "anchor_sha256": "5a6321f5a58618e93b3fa9aa1b5e0baecc86404e34498700b590538717a42214",
+          "line": 113,
+          "path": "context.go",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": 1,
+            "vector": 2,
+            "wide_head": 1,
+            "wide_ranked": 1
+          },
+          "symbol": "reset"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "gin-07",
+      "pool_sha256": "ad4646407cb5b86fdfa26c1f2274279da02c461abbbe12076807d037f65a03ec",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 101,
+            "path": "render/html.go",
+            "ref_id": "gin:v6:render/html.go:7e581ed1bd04bc",
+            "sha256": "8c5d00f03cb4e2463bcb6169324b6f4fdd2fd0a647a226b7ad0cab7e7fc1f77c",
+            "start": 71
+          },
+          {
+            "end": 299,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:2882289e140d52",
+            "sha256": "cfe5bfaf88ebd83cd32711aea846c031d5e70646b6b2cd73aac260b9153d119f",
+            "start": 252
+          },
+          {
+            "end": 70,
+            "path": "render/html.go",
+            "ref_id": "gin:v6:render/html.go:b222fec9817c27",
+            "sha256": "e5d522ac3610b001de9ccef2c9105b15dfbb131cfd4a128ae6039e48266147ca",
+            "start": 1
+          },
+          {
+            "end": 71,
+            "path": "debug.go",
+            "ref_id": "gin:v6:debug.go:29ddd7f5b4f407",
+            "sha256": "a17cc3bc3619f21bd03b77ffcfb9a326a907e1cb569f34d603c1393d84b683c5",
+            "start": 1
+          },
+          {
+            "end": 65,
+            "path": "ginS/gins.go",
+            "ref_id": "gin:v6:ginS/gins.go:da4350a43f525c",
+            "sha256": "6f0462692c4aa31e8b181d7fcf016b0bb65dce5d385345d7a9041f27452e3fd1",
+            "start": 1
+          }
+        ],
+        "baseline": [
+          {
+            "end": 101,
+            "path": "render/html.go",
+            "ref_id": "gin:v6:render/html.go:7e581ed1bd04bc",
+            "sha256": "8c5d00f03cb4e2463bcb6169324b6f4fdd2fd0a647a226b7ad0cab7e7fc1f77c",
+            "start": 71
+          },
+          {
+            "end": 299,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:2882289e140d52",
+            "sha256": "cfe5bfaf88ebd83cd32711aea846c031d5e70646b6b2cd73aac260b9153d119f",
+            "start": 252
+          },
+          {
+            "end": 70,
+            "path": "render/html.go",
+            "ref_id": "gin:v6:render/html.go:b222fec9817c27",
+            "sha256": "e5d522ac3610b001de9ccef2c9105b15dfbb131cfd4a128ae6039e48266147ca",
+            "start": 1
+          },
+          {
+            "end": 71,
+            "path": "debug.go",
+            "ref_id": "gin:v6:debug.go:29ddd7f5b4f407",
+            "sha256": "a17cc3bc3619f21bd03b77ffcfb9a326a907e1cb569f34d603c1393d84b683c5",
+            "start": 1
+          },
+          {
+            "end": 359,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:01d8b76c308591",
+            "sha256": "d316808422002608f09e1c0d5d004f23e5e0ace659b12bd9c83d874d13378e67",
+            "start": 300
+          }
+        ],
+        "multipart": [
+          {
+            "end": 101,
+            "path": "render/html.go",
+            "ref_id": "gin:v6:render/html.go:7e581ed1bd04bc",
+            "sha256": "8c5d00f03cb4e2463bcb6169324b6f4fdd2fd0a647a226b7ad0cab7e7fc1f77c",
+            "start": 71
+          },
+          {
+            "end": 299,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:2882289e140d52",
+            "sha256": "cfe5bfaf88ebd83cd32711aea846c031d5e70646b6b2cd73aac260b9153d119f",
+            "start": 252
+          },
+          {
+            "end": 70,
+            "path": "render/html.go",
+            "ref_id": "gin:v6:render/html.go:b222fec9817c27",
+            "sha256": "e5d522ac3610b001de9ccef2c9105b15dfbb131cfd4a128ae6039e48266147ca",
+            "start": 1
+          },
+          {
+            "end": 71,
+            "path": "debug.go",
+            "ref_id": "gin:v6:debug.go:29ddd7f5b4f407",
+            "sha256": "a17cc3bc3619f21bd03b77ffcfb9a326a907e1cb569f34d603c1393d84b683c5",
+            "start": 1
+          },
+          {
+            "end": 65,
+            "path": "ginS/gins.go",
+            "ref_id": "gin:v6:ginS/gins.go:da4350a43f525c",
+            "sha256": "6f0462692c4aa31e8b181d7fcf016b0bb65dce5d385345d7a9041f27452e3fd1",
+            "start": 1
+          }
+        ],
+        "text": [
+          {
+            "end": 299,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:2882289e140d52",
+            "sha256": "cfe5bfaf88ebd83cd32711aea846c031d5e70646b6b2cd73aac260b9153d119f",
+            "start": 252
+          },
+          {
+            "end": 101,
+            "path": "render/html.go",
+            "ref_id": "gin:v6:render/html.go:7e581ed1bd04bc",
+            "sha256": "8c5d00f03cb4e2463bcb6169324b6f4fdd2fd0a647a226b7ad0cab7e7fc1f77c",
+            "start": 71
+          },
+          {
+            "end": 71,
+            "path": "debug.go",
+            "ref_id": "gin:v6:debug.go:29ddd7f5b4f407",
+            "sha256": "a17cc3bc3619f21bd03b77ffcfb9a326a907e1cb569f34d603c1393d84b683c5",
+            "start": 1
+          },
+          {
+            "end": 70,
+            "path": "render/html.go",
+            "ref_id": "gin:v6:render/html.go:b222fec9817c27",
+            "sha256": "e5d522ac3610b001de9ccef2c9105b15dfbb131cfd4a128ae6039e48266147ca",
+            "start": 1
+          },
+          {
+            "end": 114,
+            "path": "debug.go",
+            "ref_id": "gin:v6:debug.go:4409605e258b26",
+            "sha256": "3a53914fad2d79666701bc7da47ffefe1c147c7093eed43fc572851bfb9c6063",
+            "start": 72
+          }
+        ],
+        "vector": [
+          {
+            "end": 101,
+            "path": "render/html.go",
+            "ref_id": "gin:v6:render/html.go:7e581ed1bd04bc",
+            "sha256": "8c5d00f03cb4e2463bcb6169324b6f4fdd2fd0a647a226b7ad0cab7e7fc1f77c",
+            "start": 71
+          },
+          {
+            "end": 70,
+            "path": "render/html.go",
+            "ref_id": "gin:v6:render/html.go:b222fec9817c27",
+            "sha256": "e5d522ac3610b001de9ccef2c9105b15dfbb131cfd4a128ae6039e48266147ca",
+            "start": 1
+          },
+          {
+            "end": 299,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:2882289e140d52",
+            "sha256": "cfe5bfaf88ebd83cd32711aea846c031d5e70646b6b2cd73aac260b9153d119f",
+            "start": 252
+          },
+          {
+            "end": 359,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:01d8b76c308591",
+            "sha256": "d316808422002608f09e1c0d5d004f23e5e0ace659b12bd9c83d874d13378e67",
+            "start": 300
+          },
+          {
+            "end": 71,
+            "path": "debug.go",
+            "ref_id": "gin:v6:debug.go:29ddd7f5b4f407",
+            "sha256": "a17cc3bc3619f21bd03b77ffcfb9a326a907e1cb569f34d603c1393d84b683c5",
+            "start": 1
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 101,
+            "path": "render/html.go",
+            "ref_id": "gin:v6:render/html.go:7e581ed1bd04bc",
+            "sha256": "8c5d00f03cb4e2463bcb6169324b6f4fdd2fd0a647a226b7ad0cab7e7fc1f77c",
+            "start": 71
+          },
+          {
+            "end": 299,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:2882289e140d52",
+            "sha256": "cfe5bfaf88ebd83cd32711aea846c031d5e70646b6b2cd73aac260b9153d119f",
+            "start": 252
+          },
+          {
+            "end": 70,
+            "path": "render/html.go",
+            "ref_id": "gin:v6:render/html.go:b222fec9817c27",
+            "sha256": "e5d522ac3610b001de9ccef2c9105b15dfbb131cfd4a128ae6039e48266147ca",
+            "start": 1
+          },
+          {
+            "end": 71,
+            "path": "debug.go",
+            "ref_id": "gin:v6:debug.go:29ddd7f5b4f407",
+            "sha256": "a17cc3bc3619f21bd03b77ffcfb9a326a907e1cb569f34d603c1393d84b683c5",
+            "start": 1
+          },
+          {
+            "end": 114,
+            "path": "debug.go",
+            "ref_id": "gin:v6:debug.go:4409605e258b26",
+            "sha256": "3a53914fad2d79666701bc7da47ffefe1c147c7093eed43fc572851bfb9c6063",
+            "start": 72
+          }
+        ],
+        "wide_ranked": [
+          {
+            "end": 101,
+            "path": "render/html.go",
+            "ref_id": "gin:v6:render/html.go:7e581ed1bd04bc",
+            "sha256": "8c5d00f03cb4e2463bcb6169324b6f4fdd2fd0a647a226b7ad0cab7e7fc1f77c",
+            "start": 71
+          },
+          {
+            "end": 299,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:2882289e140d52",
+            "sha256": "cfe5bfaf88ebd83cd32711aea846c031d5e70646b6b2cd73aac260b9153d119f",
+            "start": 252
+          },
+          {
+            "end": 70,
+            "path": "render/html.go",
+            "ref_id": "gin:v6:render/html.go:b222fec9817c27",
+            "sha256": "e5d522ac3610b001de9ccef2c9105b15dfbb131cfd4a128ae6039e48266147ca",
+            "start": 1
+          },
+          {
+            "end": 114,
+            "path": "debug.go",
+            "ref_id": "gin:v6:debug.go:4409605e258b26",
+            "sha256": "3a53914fad2d79666701bc7da47ffefe1c147c7093eed43fc572851bfb9c6063",
+            "start": 72
+          },
+          {
+            "end": 65,
+            "path": "ginS/gins.go",
+            "ref_id": "gin:v6:ginS/gins.go:da4350a43f525c",
+            "sha256": "6f0462692c4aa31e8b181d7fcf016b0bb65dce5d385345d7a9041f27452e3fd1",
+            "start": 1
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "f4a9f1bd3487e22b64f19d271aab8bde280884e86aa94caf7a2a5faa3820f5b7",
+          "line": 279,
+          "path": "gin.go",
+          "positions": {
+            "anchored": 2,
+            "baseline": 2,
+            "multipart": 2,
+            "pool": 2,
+            "text": 1,
+            "vector": 3,
+            "wide_head": 2,
+            "wide_ranked": 2
+          },
+          "symbol": "LoadHTMLGlob"
+        },
+        {
+          "anchor_sha256": "d82683654d23732baee7e494f0564c459449fd879ad6980c2e7864af70d727ed",
+          "line": 79,
+          "path": "render/html.go",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": 2,
+            "vector": 1,
+            "wide_head": 1,
+            "wide_ranked": 1
+          },
+          "symbol": "loadTemplate"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "gin-08",
+      "pool_sha256": "fc65268f19235ccb28208d6e6deb1a86e82e2b457423b98f358e44210c229674",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          },
+          {
+            "end": 832,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:574abf7b603f04",
+            "sha256": "eeaa6a48e3eafaffb641f7768f0b8028424d3a3537cb80f59eef6965291d6a57",
+            "start": 764
+          },
+          {
+            "end": 646,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:6a6a994bb68706",
+            "sha256": "f54be47a996619ce550fdcbdecbac71ba95c972206d42f589d2971c6eab409a1",
+            "start": 587
+          },
+          {
+            "end": 763,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:b7bcbb34407001",
+            "sha256": "375ebcfb942cb976cc19013bb73962c15ac872a2898efe672aa8a87929a396c8",
+            "start": 690
+          },
+          {
+            "end": 740,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:96e4963e616656",
+            "sha256": "8ce54176e75cf1bf1d5b85aab6daa0fd536783386d79026a49c17bb1b577b95a",
+            "start": 709
+          }
+        ],
+        "baseline": [
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          },
+          {
+            "end": 832,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:574abf7b603f04",
+            "sha256": "eeaa6a48e3eafaffb641f7768f0b8028424d3a3537cb80f59eef6965291d6a57",
+            "start": 764
+          },
+          {
+            "end": 646,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:6a6a994bb68706",
+            "sha256": "f54be47a996619ce550fdcbdecbac71ba95c972206d42f589d2971c6eab409a1",
+            "start": 587
+          },
+          {
+            "end": 763,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:b7bcbb34407001",
+            "sha256": "375ebcfb942cb976cc19013bb73962c15ac872a2898efe672aa8a87929a396c8",
+            "start": 690
+          },
+          {
+            "end": 740,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:96e4963e616656",
+            "sha256": "8ce54176e75cf1bf1d5b85aab6daa0fd536783386d79026a49c17bb1b577b95a",
+            "start": 709
+          }
+        ],
+        "multipart": [
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          },
+          {
+            "end": 832,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:574abf7b603f04",
+            "sha256": "eeaa6a48e3eafaffb641f7768f0b8028424d3a3537cb80f59eef6965291d6a57",
+            "start": 764
+          },
+          {
+            "end": 646,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:6a6a994bb68706",
+            "sha256": "f54be47a996619ce550fdcbdecbac71ba95c972206d42f589d2971c6eab409a1",
+            "start": 587
+          },
+          {
+            "end": 763,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:b7bcbb34407001",
+            "sha256": "375ebcfb942cb976cc19013bb73962c15ac872a2898efe672aa8a87929a396c8",
+            "start": 690
+          },
+          {
+            "end": 740,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:96e4963e616656",
+            "sha256": "8ce54176e75cf1bf1d5b85aab6daa0fd536783386d79026a49c17bb1b577b95a",
+            "start": 709
+          }
+        ],
+        "text": [
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          },
+          {
+            "end": 646,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:6a6a994bb68706",
+            "sha256": "f54be47a996619ce550fdcbdecbac71ba95c972206d42f589d2971c6eab409a1",
+            "start": 587
+          },
+          {
+            "end": 740,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:96e4963e616656",
+            "sha256": "8ce54176e75cf1bf1d5b85aab6daa0fd536783386d79026a49c17bb1b577b95a",
+            "start": 709
+          },
+          {
+            "end": 22,
+            "path": "path.go",
+            "ref_id": "gin:v6:path.go:195d04a26b09c8",
+            "sha256": "819f57092ffe157b9d27581fa451c47cad57997362effae72d30d6cee4547731",
+            "start": 1
+          },
+          {
+            "end": 417,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:bf195435c2733a",
+            "sha256": "e4075b289c0d9165674d14e7c5dadb9de2051b3de4b148cd1a9633c9834c9a77",
+            "start": 399
+          }
+        ],
+        "vector": [
+          {
+            "end": 832,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:574abf7b603f04",
+            "sha256": "eeaa6a48e3eafaffb641f7768f0b8028424d3a3537cb80f59eef6965291d6a57",
+            "start": 764
+          },
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          },
+          {
+            "end": 763,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:b7bcbb34407001",
+            "sha256": "375ebcfb942cb976cc19013bb73962c15ac872a2898efe672aa8a87929a396c8",
+            "start": 690
+          },
+          {
+            "end": 251,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9c8e22d3be5eba",
+            "sha256": "e8ba0fb93d1332b9442053b3bc37d326768a7e970f1f53690e38b0b90af5be7d",
+            "start": 191
+          },
+          {
+            "end": 120,
+            "path": "ginS/gins.go",
+            "ref_id": "gin:v6:ginS/gins.go:e3a283695954f5",
+            "sha256": "f3f447ef3d4b813adbcc3a10d90d4ae4cd24ed30de2998bced32eaeae55d6c19",
+            "start": 66
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          },
+          {
+            "end": 832,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:574abf7b603f04",
+            "sha256": "eeaa6a48e3eafaffb641f7768f0b8028424d3a3537cb80f59eef6965291d6a57",
+            "start": 764
+          },
+          {
+            "end": 646,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:6a6a994bb68706",
+            "sha256": "f54be47a996619ce550fdcbdecbac71ba95c972206d42f589d2971c6eab409a1",
+            "start": 587
+          },
+          {
+            "end": 740,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:96e4963e616656",
+            "sha256": "8ce54176e75cf1bf1d5b85aab6daa0fd536783386d79026a49c17bb1b577b95a",
+            "start": 709
+          },
+          {
+            "end": 22,
+            "path": "path.go",
+            "ref_id": "gin:v6:path.go:195d04a26b09c8",
+            "sha256": "819f57092ffe157b9d27581fa451c47cad57997362effae72d30d6cee4547731",
+            "start": 1
+          }
+        ],
+        "wide_ranked": [
+          {
+            "end": 133,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:9ce6960eca17bc",
+            "sha256": "9d9c698773fce4390ee7105d52de7e16f596f317f2ff2940476437c8c698ba98",
+            "start": 92
+          },
+          {
+            "end": 832,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:574abf7b603f04",
+            "sha256": "eeaa6a48e3eafaffb641f7768f0b8028424d3a3537cb80f59eef6965291d6a57",
+            "start": 764
+          },
+          {
+            "end": 646,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:6a6a994bb68706",
+            "sha256": "f54be47a996619ce550fdcbdecbac71ba95c972206d42f589d2971c6eab409a1",
+            "start": 587
+          },
+          {
+            "end": 740,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:96e4963e616656",
+            "sha256": "8ce54176e75cf1bf1d5b85aab6daa0fd536783386d79026a49c17bb1b577b95a",
+            "start": 709
+          },
+          {
+            "end": 22,
+            "path": "path.go",
+            "ref_id": "gin:v6:path.go:195d04a26b09c8",
+            "sha256": "819f57092ffe157b9d27581fa451c47cad57997362effae72d30d6cee4547731",
+            "start": 1
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "f1941b42c6f07b8d9d062b4e588466d9da54c4b66b0458fca40ff3f5d3b6d605",
+          "line": 142,
+          "path": "utils.go",
+          "positions": {
+            "anchored": null,
+            "baseline": null,
+            "multipart": null,
+            "pool": null,
+            "text": null,
+            "vector": null,
+            "wide_head": null,
+            "wide_ranked": null
+          },
+          "symbol": "joinPaths"
+        },
+        {
+          "anchor_sha256": "b9b9461d881eb5161ea65df4ea787714c5a5f0396136e7527428e74ab7b747a4",
+          "line": 827,
+          "path": "gin.go",
+          "positions": {
+            "anchored": 2,
+            "baseline": 2,
+            "multipart": 2,
+            "pool": 2,
+            "text": null,
+            "vector": 1,
+            "wide_head": 2,
+            "wide_ranked": 2
+          },
+          "symbol": "redirectRequest"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "gin-09",
+      "pool_sha256": "ec9d1b3e0baecdbcbcffd8f35ee9ac3cf3d0d07d69c13683e5ea767d010da874",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 244,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:ce6c532dcb5ba4",
+            "sha256": "fdf0bbe008296ada7c5907dbff49073eb3217fb4047aeef4ef27470e4d626041",
+            "start": 201
+          },
+          {
+            "end": 37,
+            "path": "binding/header.go",
+            "ref_id": "gin:v6:binding/header.go:b6e03433534ce4",
+            "sha256": "e7742f22035a4d148cac6e2acdb6b5f4415292fd41b19411ba9b11cb46f1c4b0",
+            "start": 1
+          },
+          {
+            "end": 322,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:ed7dfa189d436f",
+            "sha256": "4763e5966b367e0516b2a7a71bad2a6b46f1b4b90635d80902cda7cb1602d3df",
+            "start": 245
+          },
+          {
+            "end": 62,
+            "path": "binding/multipart_form_mapping.go",
+            "ref_id": "gin:v6:binding/multipart_form_mapping.go:555fb4f4967287",
+            "sha256": "afff1257927847a0f60d695f2ddf6f21371ff9aee1fc13d41243590a5c98c2a6",
+            "start": 1
+          },
+          {
+            "end": 200,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:83210e8a9bdbbf",
+            "sha256": "395887ea2ac30f588ad0cb00ccbc74c2e4e1a8a7563edb3d07e17085a49da64d",
+            "start": 145
+          }
+        ],
+        "baseline": [
+          {
+            "end": 244,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:ce6c532dcb5ba4",
+            "sha256": "fdf0bbe008296ada7c5907dbff49073eb3217fb4047aeef4ef27470e4d626041",
+            "start": 201
+          },
+          {
+            "end": 37,
+            "path": "binding/header.go",
+            "ref_id": "gin:v6:binding/header.go:b6e03433534ce4",
+            "sha256": "e7742f22035a4d148cac6e2acdb6b5f4415292fd41b19411ba9b11cb46f1c4b0",
+            "start": 1
+          },
+          {
+            "end": 322,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:ed7dfa189d436f",
+            "sha256": "4763e5966b367e0516b2a7a71bad2a6b46f1b4b90635d80902cda7cb1602d3df",
+            "start": 245
+          },
+          {
+            "end": 62,
+            "path": "binding/multipart_form_mapping.go",
+            "ref_id": "gin:v6:binding/multipart_form_mapping.go:555fb4f4967287",
+            "sha256": "afff1257927847a0f60d695f2ddf6f21371ff9aee1fc13d41243590a5c98c2a6",
+            "start": 1
+          },
+          {
+            "end": 200,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:83210e8a9bdbbf",
+            "sha256": "395887ea2ac30f588ad0cb00ccbc74c2e4e1a8a7563edb3d07e17085a49da64d",
+            "start": 145
+          }
+        ],
+        "multipart": [
+          {
+            "end": 244,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:ce6c532dcb5ba4",
+            "sha256": "fdf0bbe008296ada7c5907dbff49073eb3217fb4047aeef4ef27470e4d626041",
+            "start": 201
+          },
+          {
+            "end": 37,
+            "path": "binding/header.go",
+            "ref_id": "gin:v6:binding/header.go:b6e03433534ce4",
+            "sha256": "e7742f22035a4d148cac6e2acdb6b5f4415292fd41b19411ba9b11cb46f1c4b0",
+            "start": 1
+          },
+          {
+            "end": 322,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:ed7dfa189d436f",
+            "sha256": "4763e5966b367e0516b2a7a71bad2a6b46f1b4b90635d80902cda7cb1602d3df",
+            "start": 245
+          },
+          {
+            "end": 62,
+            "path": "binding/multipart_form_mapping.go",
+            "ref_id": "gin:v6:binding/multipart_form_mapping.go:555fb4f4967287",
+            "sha256": "afff1257927847a0f60d695f2ddf6f21371ff9aee1fc13d41243590a5c98c2a6",
+            "start": 1
+          },
+          {
+            "end": 200,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:83210e8a9bdbbf",
+            "sha256": "395887ea2ac30f588ad0cb00ccbc74c2e4e1a8a7563edb3d07e17085a49da64d",
+            "start": 145
+          }
+        ],
+        "text": [
+          {
+            "end": 244,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:ce6c532dcb5ba4",
+            "sha256": "fdf0bbe008296ada7c5907dbff49073eb3217fb4047aeef4ef27470e4d626041",
+            "start": 201
+          },
+          {
+            "end": 200,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:83210e8a9bdbbf",
+            "sha256": "395887ea2ac30f588ad0cb00ccbc74c2e4e1a8a7563edb3d07e17085a49da64d",
+            "start": 145
+          },
+          {
+            "end": 322,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:ed7dfa189d436f",
+            "sha256": "4763e5966b367e0516b2a7a71bad2a6b46f1b4b90635d80902cda7cb1602d3df",
+            "start": 245
+          },
+          {
+            "end": 62,
+            "path": "binding/multipart_form_mapping.go",
+            "ref_id": "gin:v6:binding/multipart_form_mapping.go:555fb4f4967287",
+            "sha256": "afff1257927847a0f60d695f2ddf6f21371ff9aee1fc13d41243590a5c98c2a6",
+            "start": 1
+          },
+          {
+            "end": 37,
+            "path": "binding/header.go",
+            "ref_id": "gin:v6:binding/header.go:b6e03433534ce4",
+            "sha256": "e7742f22035a4d148cac6e2acdb6b5f4415292fd41b19411ba9b11cb46f1c4b0",
+            "start": 1
+          }
+        ],
+        "vector": [
+          {
+            "end": 244,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:ce6c532dcb5ba4",
+            "sha256": "fdf0bbe008296ada7c5907dbff49073eb3217fb4047aeef4ef27470e4d626041",
+            "start": 201
+          },
+          {
+            "end": 37,
+            "path": "binding/header.go",
+            "ref_id": "gin:v6:binding/header.go:b6e03433534ce4",
+            "sha256": "e7742f22035a4d148cac6e2acdb6b5f4415292fd41b19411ba9b11cb46f1c4b0",
+            "start": 1
+          },
+          {
+            "end": 550,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:11f4d47212deaa",
+            "sha256": "2607e3b56384aed4ee4e40cdd2b498057b8725118a87c80a715daaa7f8c5049d",
+            "start": 490
+          },
+          {
+            "end": 322,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:ed7dfa189d436f",
+            "sha256": "4763e5966b367e0516b2a7a71bad2a6b46f1b4b90635d80902cda7cb1602d3df",
+            "start": 245
+          },
+          {
+            "end": 62,
+            "path": "binding/multipart_form_mapping.go",
+            "ref_id": "gin:v6:binding/multipart_form_mapping.go:555fb4f4967287",
+            "sha256": "afff1257927847a0f60d695f2ddf6f21371ff9aee1fc13d41243590a5c98c2a6",
+            "start": 1
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 244,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:ce6c532dcb5ba4",
+            "sha256": "fdf0bbe008296ada7c5907dbff49073eb3217fb4047aeef4ef27470e4d626041",
+            "start": 201
+          },
+          {
+            "end": 37,
+            "path": "binding/header.go",
+            "ref_id": "gin:v6:binding/header.go:b6e03433534ce4",
+            "sha256": "e7742f22035a4d148cac6e2acdb6b5f4415292fd41b19411ba9b11cb46f1c4b0",
+            "start": 1
+          },
+          {
+            "end": 322,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:ed7dfa189d436f",
+            "sha256": "4763e5966b367e0516b2a7a71bad2a6b46f1b4b90635d80902cda7cb1602d3df",
+            "start": 245
+          },
+          {
+            "end": 200,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:83210e8a9bdbbf",
+            "sha256": "395887ea2ac30f588ad0cb00ccbc74c2e4e1a8a7563edb3d07e17085a49da64d",
+            "start": 145
+          },
+          {
+            "end": 62,
+            "path": "binding/multipart_form_mapping.go",
+            "ref_id": "gin:v6:binding/multipart_form_mapping.go:555fb4f4967287",
+            "sha256": "afff1257927847a0f60d695f2ddf6f21371ff9aee1fc13d41243590a5c98c2a6",
+            "start": 1
+          }
+        ],
+        "wide_ranked": [
+          {
+            "end": 244,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:ce6c532dcb5ba4",
+            "sha256": "fdf0bbe008296ada7c5907dbff49073eb3217fb4047aeef4ef27470e4d626041",
+            "start": 201
+          },
+          {
+            "end": 37,
+            "path": "binding/header.go",
+            "ref_id": "gin:v6:binding/header.go:b6e03433534ce4",
+            "sha256": "e7742f22035a4d148cac6e2acdb6b5f4415292fd41b19411ba9b11cb46f1c4b0",
+            "start": 1
+          },
+          {
+            "end": 322,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:ed7dfa189d436f",
+            "sha256": "4763e5966b367e0516b2a7a71bad2a6b46f1b4b90635d80902cda7cb1602d3df",
+            "start": 245
+          },
+          {
+            "end": 200,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:83210e8a9bdbbf",
+            "sha256": "395887ea2ac30f588ad0cb00ccbc74c2e4e1a8a7563edb3d07e17085a49da64d",
+            "start": 145
+          },
+          {
+            "end": 62,
+            "path": "binding/multipart_form_mapping.go",
+            "ref_id": "gin:v6:binding/multipart_form_mapping.go:555fb4f4967287",
+            "sha256": "afff1257927847a0f60d695f2ddf6f21371ff9aee1fc13d41243590a5c98c2a6",
+            "start": 1
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "9fdb2b3c17f65d63535dfca95c205f58fa53e92afe0d4c997c4b6a7ea703e38f",
+          "line": 36,
+          "path": "binding/header.go",
+          "positions": {
+            "anchored": 2,
+            "baseline": 2,
+            "multipart": 2,
+            "pool": 2,
+            "text": 5,
+            "vector": 2,
+            "wide_head": 2,
+            "wide_ranked": 2
+          },
+          "symbol": "TrySet"
+        },
+        {
+          "anchor_sha256": "dbc7e88fe5ba14507f85785a9dc6151a037c70f72b857a8f635c0b939b2d6dda",
+          "line": 230,
+          "path": "binding/form_mapping.go",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": 1,
+            "vector": 1,
+            "wide_head": 1,
+            "wide_ranked": 1
+          },
+          "symbol": "trySplit"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "gin-10",
+      "pool_sha256": "de476026697c367ab30596665db5ac2ef1725cddf4e577af65a0d011983f7b8e",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 83,
+            "path": "binding/default_validator.go",
+            "ref_id": "gin:v6:binding/default_validator.go:f17cc26547adbc",
+            "sha256": "6c87d30b3457e3016648413ce0ca8614ccc6491f392ec56a8e95763d5da13f50",
+            "start": 1
+          },
+          {
+            "end": 94,
+            "path": "binding/binding.go",
+            "ref_id": "gin:v6:binding/binding.go:6e042ec48863dd",
+            "sha256": "2653b65085e30a2abce307974e698a59773a3a4624660bc18d6cdbab385cb84c",
+            "start": 55
+          },
+          {
+            "end": 115,
+            "path": "binding/binding_nomsgpack.go",
+            "ref_id": "gin:v6:binding/binding_nomsgpack.go:7d0ebee11561cc",
+            "sha256": "46224cb463846b235a4c94ce0e10c12117c40438e4725474f89bf84a53142b64",
+            "start": 53
+          },
+          {
+            "end": 121,
+            "path": "binding/binding_nomsgpack.go",
+            "ref_id": "gin:v6:binding/binding_nomsgpack.go:66a10731236be2",
+            "sha256": "b2f4bdc1f48800874393ad351782ec70070f48fe6f35224544cb4bd29a3ef210",
+            "start": 116
+          },
+          {
+            "end": 86,
+            "path": "mode.go",
+            "ref_id": "gin:v6:mode.go:ae6c7e50efde12",
+            "sha256": "65d57357bf06af00edb8dcfa49642d10fb93e4569c663baf6883aa1e6c824c22",
+            "start": 1
+          }
+        ],
+        "baseline": [
+          {
+            "end": 83,
+            "path": "binding/default_validator.go",
+            "ref_id": "gin:v6:binding/default_validator.go:f17cc26547adbc",
+            "sha256": "6c87d30b3457e3016648413ce0ca8614ccc6491f392ec56a8e95763d5da13f50",
+            "start": 1
+          },
+          {
+            "end": 94,
+            "path": "binding/binding.go",
+            "ref_id": "gin:v6:binding/binding.go:6e042ec48863dd",
+            "sha256": "2653b65085e30a2abce307974e698a59773a3a4624660bc18d6cdbab385cb84c",
+            "start": 55
+          },
+          {
+            "end": 115,
+            "path": "binding/binding_nomsgpack.go",
+            "ref_id": "gin:v6:binding/binding_nomsgpack.go:7d0ebee11561cc",
+            "sha256": "46224cb463846b235a4c94ce0e10c12117c40438e4725474f89bf84a53142b64",
+            "start": 53
+          },
+          {
+            "end": 121,
+            "path": "binding/binding_nomsgpack.go",
+            "ref_id": "gin:v6:binding/binding_nomsgpack.go:66a10731236be2",
+            "sha256": "b2f4bdc1f48800874393ad351782ec70070f48fe6f35224544cb4bd29a3ef210",
+            "start": 116
+          },
+          {
+            "end": 173,
+            "path": "errors.go",
+            "ref_id": "gin:v6:errors.go:e9e5e8489c03d3",
+            "sha256": "da0453b68aec27c4742b6726b162831dd12d7cef8d1125d84979e07410077e8c",
+            "start": 91
+          }
+        ],
+        "multipart": [
+          {
+            "end": 83,
+            "path": "binding/default_validator.go",
+            "ref_id": "gin:v6:binding/default_validator.go:f17cc26547adbc",
+            "sha256": "6c87d30b3457e3016648413ce0ca8614ccc6491f392ec56a8e95763d5da13f50",
+            "start": 1
+          },
+          {
+            "end": 94,
+            "path": "binding/binding.go",
+            "ref_id": "gin:v6:binding/binding.go:6e042ec48863dd",
+            "sha256": "2653b65085e30a2abce307974e698a59773a3a4624660bc18d6cdbab385cb84c",
+            "start": 55
+          },
+          {
+            "end": 115,
+            "path": "binding/binding_nomsgpack.go",
+            "ref_id": "gin:v6:binding/binding_nomsgpack.go:7d0ebee11561cc",
+            "sha256": "46224cb463846b235a4c94ce0e10c12117c40438e4725474f89bf84a53142b64",
+            "start": 53
+          },
+          {
+            "end": 121,
+            "path": "binding/binding_nomsgpack.go",
+            "ref_id": "gin:v6:binding/binding_nomsgpack.go:66a10731236be2",
+            "sha256": "b2f4bdc1f48800874393ad351782ec70070f48fe6f35224544cb4bd29a3ef210",
+            "start": 116
+          },
+          {
+            "end": 86,
+            "path": "mode.go",
+            "ref_id": "gin:v6:mode.go:ae6c7e50efde12",
+            "sha256": "65d57357bf06af00edb8dcfa49642d10fb93e4569c663baf6883aa1e6c824c22",
+            "start": 1
+          }
+        ],
+        "text": [
+          {
+            "end": 94,
+            "path": "binding/binding.go",
+            "ref_id": "gin:v6:binding/binding.go:6e042ec48863dd",
+            "sha256": "2653b65085e30a2abce307974e698a59773a3a4624660bc18d6cdbab385cb84c",
+            "start": 55
+          },
+          {
+            "end": 83,
+            "path": "binding/default_validator.go",
+            "ref_id": "gin:v6:binding/default_validator.go:f17cc26547adbc",
+            "sha256": "6c87d30b3457e3016648413ce0ca8614ccc6491f392ec56a8e95763d5da13f50",
+            "start": 1
+          },
+          {
+            "end": 115,
+            "path": "binding/binding_nomsgpack.go",
+            "ref_id": "gin:v6:binding/binding_nomsgpack.go:7d0ebee11561cc",
+            "sha256": "46224cb463846b235a4c94ce0e10c12117c40438e4725474f89bf84a53142b64",
+            "start": 53
+          },
+          {
+            "end": 95,
+            "path": "binding/default_validator.go",
+            "ref_id": "gin:v6:binding/default_validator.go:53c046cb36ac8a",
+            "sha256": "b700fe9d0a3bfef1569a4e9c945e6d397a60624e6743c8a284666488bb13e27e",
+            "start": 84
+          },
+          {
+            "end": 127,
+            "path": "binding/binding.go",
+            "ref_id": "gin:v6:binding/binding.go:199401d90a15ea",
+            "sha256": "2d9d0793d80e55ccd11473e36b62932d28202415fb10aee91411ba0675727f30",
+            "start": 95
+          }
+        ],
+        "vector": [
+          {
+            "end": 83,
+            "path": "binding/default_validator.go",
+            "ref_id": "gin:v6:binding/default_validator.go:f17cc26547adbc",
+            "sha256": "6c87d30b3457e3016648413ce0ca8614ccc6491f392ec56a8e95763d5da13f50",
+            "start": 1
+          },
+          {
+            "end": 94,
+            "path": "binding/binding.go",
+            "ref_id": "gin:v6:binding/binding.go:6e042ec48863dd",
+            "sha256": "2653b65085e30a2abce307974e698a59773a3a4624660bc18d6cdbab385cb84c",
+            "start": 55
+          },
+          {
+            "end": 121,
+            "path": "binding/binding_nomsgpack.go",
+            "ref_id": "gin:v6:binding/binding_nomsgpack.go:66a10731236be2",
+            "sha256": "b2f4bdc1f48800874393ad351782ec70070f48fe6f35224544cb4bd29a3ef210",
+            "start": 116
+          },
+          {
+            "end": 173,
+            "path": "errors.go",
+            "ref_id": "gin:v6:errors.go:e9e5e8489c03d3",
+            "sha256": "da0453b68aec27c4742b6726b162831dd12d7cef8d1125d84979e07410077e8c",
+            "start": 91
+          },
+          {
+            "end": 115,
+            "path": "binding/binding_nomsgpack.go",
+            "ref_id": "gin:v6:binding/binding_nomsgpack.go:7d0ebee11561cc",
+            "sha256": "46224cb463846b235a4c94ce0e10c12117c40438e4725474f89bf84a53142b64",
+            "start": 53
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 83,
+            "path": "binding/default_validator.go",
+            "ref_id": "gin:v6:binding/default_validator.go:f17cc26547adbc",
+            "sha256": "6c87d30b3457e3016648413ce0ca8614ccc6491f392ec56a8e95763d5da13f50",
+            "start": 1
+          },
+          {
+            "end": 94,
+            "path": "binding/binding.go",
+            "ref_id": "gin:v6:binding/binding.go:6e042ec48863dd",
+            "sha256": "2653b65085e30a2abce307974e698a59773a3a4624660bc18d6cdbab385cb84c",
+            "start": 55
+          },
+          {
+            "end": 115,
+            "path": "binding/binding_nomsgpack.go",
+            "ref_id": "gin:v6:binding/binding_nomsgpack.go:7d0ebee11561cc",
+            "sha256": "46224cb463846b235a4c94ce0e10c12117c40438e4725474f89bf84a53142b64",
+            "start": 53
+          },
+          {
+            "end": 95,
+            "path": "binding/default_validator.go",
+            "ref_id": "gin:v6:binding/default_validator.go:53c046cb36ac8a",
+            "sha256": "b700fe9d0a3bfef1569a4e9c945e6d397a60624e6743c8a284666488bb13e27e",
+            "start": 84
+          },
+          {
+            "end": 121,
+            "path": "binding/binding_nomsgpack.go",
+            "ref_id": "gin:v6:binding/binding_nomsgpack.go:66a10731236be2",
+            "sha256": "b2f4bdc1f48800874393ad351782ec70070f48fe6f35224544cb4bd29a3ef210",
+            "start": 116
+          }
+        ],
+        "wide_ranked": [
+          {
+            "end": 83,
+            "path": "binding/default_validator.go",
+            "ref_id": "gin:v6:binding/default_validator.go:f17cc26547adbc",
+            "sha256": "6c87d30b3457e3016648413ce0ca8614ccc6491f392ec56a8e95763d5da13f50",
+            "start": 1
+          },
+          {
+            "end": 94,
+            "path": "binding/binding.go",
+            "ref_id": "gin:v6:binding/binding.go:6e042ec48863dd",
+            "sha256": "2653b65085e30a2abce307974e698a59773a3a4624660bc18d6cdbab385cb84c",
+            "start": 55
+          },
+          {
+            "end": 115,
+            "path": "binding/binding_nomsgpack.go",
+            "ref_id": "gin:v6:binding/binding_nomsgpack.go:7d0ebee11561cc",
+            "sha256": "46224cb463846b235a4c94ce0e10c12117c40438e4725474f89bf84a53142b64",
+            "start": 53
+          },
+          {
+            "end": 95,
+            "path": "binding/default_validator.go",
+            "ref_id": "gin:v6:binding/default_validator.go:53c046cb36ac8a",
+            "sha256": "b700fe9d0a3bfef1569a4e9c945e6d397a60624e6743c8a284666488bb13e27e",
+            "start": 84
+          },
+          {
+            "end": 86,
+            "path": "mode.go",
+            "ref_id": "gin:v6:mode.go:ae6c7e50efde12",
+            "sha256": "65d57357bf06af00edb8dcfa49642d10fb93e4569c663baf6883aa1e6c824c22",
+            "start": 1
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "52ef9181ba5af6a0e9acb4a53fbd46a4c08d7bb5174b93e0d358f8c97a656932",
+          "line": 82,
+          "path": "mode.go",
+          "positions": {
+            "anchored": 5,
+            "baseline": null,
+            "multipart": 5,
+            "pool": 39,
+            "text": null,
+            "vector": null,
+            "wide_head": null,
+            "wide_ranked": 5
+          },
+          "symbol": "DisableBindValidation"
+        },
+        {
+          "anchor_sha256": "23f884606e32e2fa45a26365cc160a0f89b4373b3ab140d6e9ae2f4d7a262a0c",
+          "line": 63,
+          "path": "binding/default_validator.go",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": 2,
+            "vector": 1,
+            "wide_head": 1,
+            "wide_ranked": 1
+          },
+          "symbol": "ValidateStruct"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "gin-11",
+      "pool_sha256": "54ed9a9b54f493f26a91c3fc2a621c7c4a0a3525e3350397530b45f8a037f1c3",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 90,
+            "path": "response_writer.go",
+            "ref_id": "gin:v6:response_writer.go:9ffe5f17c67cd2",
+            "sha256": "49478f344cf8059745b16cf8b3e713b929f636ddd697885284ffe901b7fb0bf3",
+            "start": 1
+          },
+          {
+            "end": 1108,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:67fb1217d35697",
+            "sha256": "dd323b2b5292952a889aa502ba3da4f905ff3baaa9a55ae259afc08169526fe6",
+            "start": 1040
+          },
+          {
+            "end": 141,
+            "path": "response_writer.go",
+            "ref_id": "gin:v6:response_writer.go:450ebd60fb7550",
+            "sha256": "6e02595214fd0272c631f2f1500c259fcf1065781b73cab57fb473b313d22e50",
+            "start": 91
+          },
+          {
+            "end": 1175,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:75447bfb2fda15",
+            "sha256": "71e3b59051e1241674fe0e380dd7f0ae5a2b8f8837aceb27881f8cfbe9da4e8f",
+            "start": 1109
+          },
+          {
+            "end": 48,
+            "path": "render/reader.go",
+            "ref_id": "gin:v6:render/reader.go:b25c0bf1da9474",
+            "sha256": "23b6cf3d3a1057f8939b00c350c7abd6d7213693d8343095f994174a9daa9f09",
+            "start": 1
+          }
+        ],
+        "baseline": [
+          {
+            "end": 90,
+            "path": "response_writer.go",
+            "ref_id": "gin:v6:response_writer.go:9ffe5f17c67cd2",
+            "sha256": "49478f344cf8059745b16cf8b3e713b929f636ddd697885284ffe901b7fb0bf3",
+            "start": 1
+          },
+          {
+            "end": 1108,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:67fb1217d35697",
+            "sha256": "dd323b2b5292952a889aa502ba3da4f905ff3baaa9a55ae259afc08169526fe6",
+            "start": 1040
+          },
+          {
+            "end": 141,
+            "path": "response_writer.go",
+            "ref_id": "gin:v6:response_writer.go:450ebd60fb7550",
+            "sha256": "6e02595214fd0272c631f2f1500c259fcf1065781b73cab57fb473b313d22e50",
+            "start": 91
+          },
+          {
+            "end": 1175,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:75447bfb2fda15",
+            "sha256": "71e3b59051e1241674fe0e380dd7f0ae5a2b8f8837aceb27881f8cfbe9da4e8f",
+            "start": 1109
+          },
+          {
+            "end": 48,
+            "path": "render/reader.go",
+            "ref_id": "gin:v6:render/reader.go:b25c0bf1da9474",
+            "sha256": "23b6cf3d3a1057f8939b00c350c7abd6d7213693d8343095f994174a9daa9f09",
+            "start": 1
+          }
+        ],
+        "multipart": [
+          {
+            "end": 90,
+            "path": "response_writer.go",
+            "ref_id": "gin:v6:response_writer.go:9ffe5f17c67cd2",
+            "sha256": "49478f344cf8059745b16cf8b3e713b929f636ddd697885284ffe901b7fb0bf3",
+            "start": 1
+          },
+          {
+            "end": 1108,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:67fb1217d35697",
+            "sha256": "dd323b2b5292952a889aa502ba3da4f905ff3baaa9a55ae259afc08169526fe6",
+            "start": 1040
+          },
+          {
+            "end": 141,
+            "path": "response_writer.go",
+            "ref_id": "gin:v6:response_writer.go:450ebd60fb7550",
+            "sha256": "6e02595214fd0272c631f2f1500c259fcf1065781b73cab57fb473b313d22e50",
+            "start": 91
+          },
+          {
+            "end": 1175,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:75447bfb2fda15",
+            "sha256": "71e3b59051e1241674fe0e380dd7f0ae5a2b8f8837aceb27881f8cfbe9da4e8f",
+            "start": 1109
+          },
+          {
+            "end": 48,
+            "path": "render/reader.go",
+            "ref_id": "gin:v6:render/reader.go:b25c0bf1da9474",
+            "sha256": "23b6cf3d3a1057f8939b00c350c7abd6d7213693d8343095f994174a9daa9f09",
+            "start": 1
+          }
+        ],
+        "text": [
+          {
+            "end": 1108,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:67fb1217d35697",
+            "sha256": "dd323b2b5292952a889aa502ba3da4f905ff3baaa9a55ae259afc08169526fe6",
+            "start": 1040
+          },
+          {
+            "end": 90,
+            "path": "response_writer.go",
+            "ref_id": "gin:v6:response_writer.go:9ffe5f17c67cd2",
+            "sha256": "49478f344cf8059745b16cf8b3e713b929f636ddd697885284ffe901b7fb0bf3",
+            "start": 1
+          },
+          {
+            "end": 1175,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:75447bfb2fda15",
+            "sha256": "71e3b59051e1241674fe0e380dd7f0ae5a2b8f8837aceb27881f8cfbe9da4e8f",
+            "start": 1109
+          },
+          {
+            "end": 1344,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c8b9d0dd4d26aa",
+            "sha256": "e2e2b0d06c7d7fe31bf320dc6c518b86d67a28e6805a46a1b6b392aec2905b07",
+            "start": 1276
+          },
+          {
+            "end": 1220,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c1c286dfa2faa9",
+            "sha256": "6f0ad0f06c0022a4f89c23dd2c9442627e6ea180793dd309f863881bddf7f24b",
+            "start": 1176
+          }
+        ],
+        "vector": [
+          {
+            "end": 90,
+            "path": "response_writer.go",
+            "ref_id": "gin:v6:response_writer.go:9ffe5f17c67cd2",
+            "sha256": "49478f344cf8059745b16cf8b3e713b929f636ddd697885284ffe901b7fb0bf3",
+            "start": 1
+          },
+          {
+            "end": 141,
+            "path": "response_writer.go",
+            "ref_id": "gin:v6:response_writer.go:450ebd60fb7550",
+            "sha256": "6e02595214fd0272c631f2f1500c259fcf1065781b73cab57fb473b313d22e50",
+            "start": 91
+          },
+          {
+            "end": 1108,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:67fb1217d35697",
+            "sha256": "dd323b2b5292952a889aa502ba3da4f905ff3baaa9a55ae259afc08169526fe6",
+            "start": 1040
+          },
+          {
+            "end": 48,
+            "path": "render/reader.go",
+            "ref_id": "gin:v6:render/reader.go:b25c0bf1da9474",
+            "sha256": "23b6cf3d3a1057f8939b00c350c7abd6d7213693d8343095f994174a9daa9f09",
+            "start": 1
+          },
+          {
+            "end": 29,
+            "path": "render/redirect.go",
+            "ref_id": "gin:v6:render/redirect.go:38bba389d8af11",
+            "sha256": "6bfbf902ca36c1bdacd6c8c46941ce38d31c2b47430482e01ecd0b79457e5afb",
+            "start": 1
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 90,
+            "path": "response_writer.go",
+            "ref_id": "gin:v6:response_writer.go:9ffe5f17c67cd2",
+            "sha256": "49478f344cf8059745b16cf8b3e713b929f636ddd697885284ffe901b7fb0bf3",
+            "start": 1
+          },
+          {
+            "end": 1108,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:67fb1217d35697",
+            "sha256": "dd323b2b5292952a889aa502ba3da4f905ff3baaa9a55ae259afc08169526fe6",
+            "start": 1040
+          },
+          {
+            "end": 1175,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:75447bfb2fda15",
+            "sha256": "71e3b59051e1241674fe0e380dd7f0ae5a2b8f8837aceb27881f8cfbe9da4e8f",
+            "start": 1109
+          },
+          {
+            "end": 141,
+            "path": "response_writer.go",
+            "ref_id": "gin:v6:response_writer.go:450ebd60fb7550",
+            "sha256": "6e02595214fd0272c631f2f1500c259fcf1065781b73cab57fb473b313d22e50",
+            "start": 91
+          },
+          {
+            "end": 1220,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c1c286dfa2faa9",
+            "sha256": "6f0ad0f06c0022a4f89c23dd2c9442627e6ea180793dd309f863881bddf7f24b",
+            "start": 1176
+          }
+        ],
+        "wide_ranked": [
+          {
+            "end": 90,
+            "path": "response_writer.go",
+            "ref_id": "gin:v6:response_writer.go:9ffe5f17c67cd2",
+            "sha256": "49478f344cf8059745b16cf8b3e713b929f636ddd697885284ffe901b7fb0bf3",
+            "start": 1
+          },
+          {
+            "end": 1108,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:67fb1217d35697",
+            "sha256": "dd323b2b5292952a889aa502ba3da4f905ff3baaa9a55ae259afc08169526fe6",
+            "start": 1040
+          },
+          {
+            "end": 1175,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:75447bfb2fda15",
+            "sha256": "71e3b59051e1241674fe0e380dd7f0ae5a2b8f8837aceb27881f8cfbe9da4e8f",
+            "start": 1109
+          },
+          {
+            "end": 141,
+            "path": "response_writer.go",
+            "ref_id": "gin:v6:response_writer.go:450ebd60fb7550",
+            "sha256": "6e02595214fd0272c631f2f1500c259fcf1065781b73cab57fb473b313d22e50",
+            "start": 91
+          },
+          {
+            "end": 1220,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c1c286dfa2faa9",
+            "sha256": "6f0ad0f06c0022a4f89c23dd2c9442627e6ea180793dd309f863881bddf7f24b",
+            "start": 1176
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "053a3099aeaaae82b0fabf863d8645444656ad837e1588e0b3e59a1524e42ab6",
+          "line": 1157,
+          "path": "context.go",
+          "positions": {
+            "anchored": 4,
+            "baseline": 4,
+            "multipart": 4,
+            "pool": 3,
+            "text": 3,
+            "vector": null,
+            "wide_head": 3,
+            "wide_ranked": 3
+          },
+          "symbol": "Render"
+        },
+        {
+          "anchor_sha256": "d149dc4bb55ccbbc27345ff596c5715902de0aa230c41716ebd9d7782d3b08be",
+          "line": 80,
+          "path": "response_writer.go",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": 2,
+            "vector": 1,
+            "wide_head": 1,
+            "wide_ranked": 1
+          },
+          "symbol": "WriteHeaderNow"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "id": "gin-12",
+      "pool_sha256": "5f3ca9e8a01fee7dabc005207ea5e6846d001fd596be1b04e8551c7561ae62e3",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 173,
+            "path": "errors.go",
+            "ref_id": "gin:v6:errors.go:e9e5e8489c03d3",
+            "sha256": "da0453b68aec27c4742b6726b162831dd12d7cef8d1125d84979e07410077e8c",
+            "start": 91
+          },
+          {
+            "end": 244,
+            "path": "logger.go",
+            "ref_id": "gin:v6:logger.go:71b7a67426b027",
+            "sha256": "5950aefa0c138719fefb460eafb5bc485637d476b727f8b4adc38449e8e8a339",
+            "start": 207
+          },
+          {
+            "end": 90,
+            "path": "errors.go",
+            "ref_id": "gin:v6:errors.go:a784bb91200469",
+            "sha256": "094a9f9102a3e186677cf666d241099e8dab33e4a40c89a5a63c6adbd0c09c1e",
+            "start": 1
+          },
+          {
+            "end": 200,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:83210e8a9bdbbf",
+            "sha256": "395887ea2ac30f588ad0cb00ccbc74c2e4e1a8a7563edb3d07e17085a49da64d",
+            "start": 145
+          },
+          {
+            "end": 206,
+            "path": "logger.go",
+            "ref_id": "gin:v6:logger.go:9a97e320aead9b",
+            "sha256": "4c9151fb077c8b7c385813a482b5178c764a2f1ca710431a553890a702900d9e",
+            "start": 133
+          }
+        ],
+        "baseline": [
+          {
+            "end": 173,
+            "path": "errors.go",
+            "ref_id": "gin:v6:errors.go:e9e5e8489c03d3",
+            "sha256": "da0453b68aec27c4742b6726b162831dd12d7cef8d1125d84979e07410077e8c",
+            "start": 91
+          },
+          {
+            "end": 244,
+            "path": "logger.go",
+            "ref_id": "gin:v6:logger.go:71b7a67426b027",
+            "sha256": "5950aefa0c138719fefb460eafb5bc485637d476b727f8b4adc38449e8e8a339",
+            "start": 207
+          },
+          {
+            "end": 90,
+            "path": "errors.go",
+            "ref_id": "gin:v6:errors.go:a784bb91200469",
+            "sha256": "094a9f9102a3e186677cf666d241099e8dab33e4a40c89a5a63c6adbd0c09c1e",
+            "start": 1
+          },
+          {
+            "end": 200,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:83210e8a9bdbbf",
+            "sha256": "395887ea2ac30f588ad0cb00ccbc74c2e4e1a8a7563edb3d07e17085a49da64d",
+            "start": 145
+          },
+          {
+            "end": 206,
+            "path": "logger.go",
+            "ref_id": "gin:v6:logger.go:9a97e320aead9b",
+            "sha256": "4c9151fb077c8b7c385813a482b5178c764a2f1ca710431a553890a702900d9e",
+            "start": 133
+          }
+        ],
+        "multipart": [
+          {
+            "end": 173,
+            "path": "errors.go",
+            "ref_id": "gin:v6:errors.go:e9e5e8489c03d3",
+            "sha256": "da0453b68aec27c4742b6726b162831dd12d7cef8d1125d84979e07410077e8c",
+            "start": 91
+          },
+          {
+            "end": 244,
+            "path": "logger.go",
+            "ref_id": "gin:v6:logger.go:71b7a67426b027",
+            "sha256": "5950aefa0c138719fefb460eafb5bc485637d476b727f8b4adc38449e8e8a339",
+            "start": 207
+          },
+          {
+            "end": 90,
+            "path": "errors.go",
+            "ref_id": "gin:v6:errors.go:a784bb91200469",
+            "sha256": "094a9f9102a3e186677cf666d241099e8dab33e4a40c89a5a63c6adbd0c09c1e",
+            "start": 1
+          },
+          {
+            "end": 200,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:83210e8a9bdbbf",
+            "sha256": "395887ea2ac30f588ad0cb00ccbc74c2e4e1a8a7563edb3d07e17085a49da64d",
+            "start": 145
+          },
+          {
+            "end": 206,
+            "path": "logger.go",
+            "ref_id": "gin:v6:logger.go:9a97e320aead9b",
+            "sha256": "4c9151fb077c8b7c385813a482b5178c764a2f1ca710431a553890a702900d9e",
+            "start": 133
+          }
+        ],
+        "text": [
+          {
+            "end": 173,
+            "path": "errors.go",
+            "ref_id": "gin:v6:errors.go:e9e5e8489c03d3",
+            "sha256": "da0453b68aec27c4742b6726b162831dd12d7cef8d1125d84979e07410077e8c",
+            "start": 91
+          },
+          {
+            "end": 244,
+            "path": "logger.go",
+            "ref_id": "gin:v6:logger.go:71b7a67426b027",
+            "sha256": "5950aefa0c138719fefb460eafb5bc485637d476b727f8b4adc38449e8e8a339",
+            "start": 207
+          },
+          {
+            "end": 200,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:83210e8a9bdbbf",
+            "sha256": "395887ea2ac30f588ad0cb00ccbc74c2e4e1a8a7563edb3d07e17085a49da64d",
+            "start": 145
+          },
+          {
+            "end": 872,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:f24d542b082013",
+            "sha256": "a50a0bef1a05f6537dda2cf79defbd81ad4154137f202929cb977abe76cacae1",
+            "start": 810
+          },
+          {
+            "end": 468,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:fb8692f37acada",
+            "sha256": "2ac17fac23945064be4f10099170bb4d25e6c8ffea867120db39125b26006d9f",
+            "start": 414
+          }
+        ],
+        "vector": [
+          {
+            "end": 173,
+            "path": "errors.go",
+            "ref_id": "gin:v6:errors.go:e9e5e8489c03d3",
+            "sha256": "da0453b68aec27c4742b6726b162831dd12d7cef8d1125d84979e07410077e8c",
+            "start": 91
+          },
+          {
+            "end": 244,
+            "path": "logger.go",
+            "ref_id": "gin:v6:logger.go:71b7a67426b027",
+            "sha256": "5950aefa0c138719fefb460eafb5bc485637d476b727f8b4adc38449e8e8a339",
+            "start": 207
+          },
+          {
+            "end": 90,
+            "path": "errors.go",
+            "ref_id": "gin:v6:errors.go:a784bb91200469",
+            "sha256": "094a9f9102a3e186677cf666d241099e8dab33e4a40c89a5a63c6adbd0c09c1e",
+            "start": 1
+          },
+          {
+            "end": 206,
+            "path": "logger.go",
+            "ref_id": "gin:v6:logger.go:9a97e320aead9b",
+            "sha256": "4c9151fb077c8b7c385813a482b5178c764a2f1ca710431a553890a702900d9e",
+            "start": 133
+          },
+          {
+            "end": 132,
+            "path": "logger.go",
+            "ref_id": "gin:v6:logger.go:3fd419252e2e99",
+            "sha256": "7584546e52f835ad4af2413976d6e04a2d79cbe163cc4df799f99bdff074f694",
+            "start": 68
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 173,
+            "path": "errors.go",
+            "ref_id": "gin:v6:errors.go:e9e5e8489c03d3",
+            "sha256": "da0453b68aec27c4742b6726b162831dd12d7cef8d1125d84979e07410077e8c",
+            "start": 91
+          },
+          {
+            "end": 244,
+            "path": "logger.go",
+            "ref_id": "gin:v6:logger.go:71b7a67426b027",
+            "sha256": "5950aefa0c138719fefb460eafb5bc485637d476b727f8b4adc38449e8e8a339",
+            "start": 207
+          },
+          {
+            "end": 206,
+            "path": "logger.go",
+            "ref_id": "gin:v6:logger.go:9a97e320aead9b",
+            "sha256": "4c9151fb077c8b7c385813a482b5178c764a2f1ca710431a553890a702900d9e",
+            "start": 133
+          },
+          {
+            "end": 325,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:05c386d985a37f",
+            "sha256": "87316d6d551a99f17ebe77d31f57ee2933b5bcbf98d54a3ea5cfdfb1f899c0d0",
+            "start": 249
+          },
+          {
+            "end": 132,
+            "path": "logger.go",
+            "ref_id": "gin:v6:logger.go:3fd419252e2e99",
+            "sha256": "7584546e52f835ad4af2413976d6e04a2d79cbe163cc4df799f99bdff074f694",
+            "start": 68
+          }
+        ],
+        "wide_ranked": [
+          {
+            "end": 173,
+            "path": "errors.go",
+            "ref_id": "gin:v6:errors.go:e9e5e8489c03d3",
+            "sha256": "da0453b68aec27c4742b6726b162831dd12d7cef8d1125d84979e07410077e8c",
+            "start": 91
+          },
+          {
+            "end": 244,
+            "path": "logger.go",
+            "ref_id": "gin:v6:logger.go:71b7a67426b027",
+            "sha256": "5950aefa0c138719fefb460eafb5bc485637d476b727f8b4adc38449e8e8a339",
+            "start": 207
+          },
+          {
+            "end": 206,
+            "path": "logger.go",
+            "ref_id": "gin:v6:logger.go:9a97e320aead9b",
+            "sha256": "4c9151fb077c8b7c385813a482b5178c764a2f1ca710431a553890a702900d9e",
+            "start": 133
+          },
+          {
+            "end": 325,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:05c386d985a37f",
+            "sha256": "87316d6d551a99f17ebe77d31f57ee2933b5bcbf98d54a3ea5cfdfb1f899c0d0",
+            "start": 249
+          },
+          {
+            "end": 132,
+            "path": "logger.go",
+            "ref_id": "gin:v6:logger.go:3fd419252e2e99",
+            "sha256": "7584546e52f835ad4af2413976d6e04a2d79cbe163cc4df799f99bdff074f694",
+            "start": 68
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "49af63a077ce0c83580a3228b570d05c92ced4b7f091043d1e51b6a35dab067b",
+          "line": 208,
+          "path": "logger.go",
+          "positions": {
+            "anchored": 2,
+            "baseline": 2,
+            "multipart": 2,
+            "pool": 2,
+            "text": 2,
+            "vector": 2,
+            "wide_head": 2,
+            "wide_ranked": 2
+          },
+          "symbol": "ErrorLogger"
+        },
+        {
+          "anchor_sha256": "7add14e104c75d7e7f62bc8a6338202628b583d769a58f6e2a109ffc6316a9f3",
+          "line": 107,
+          "path": "errors.go",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": 1,
+            "vector": 1,
+            "wide_head": 1,
+            "wide_ranked": 1
+          },
+          "symbol": "ByType"
+        }
+      ]
+    },
+    {
+      "active": false,
+      "id": "gin-control-01",
+      "pool_sha256": "7a5bca9aa12abc3929bc1a8c37a2150849549ded069f4a6d97deacf75eb76e6e",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 580,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:00dd2a009bd559",
+            "sha256": "78ddfedc6d6bd49c01656151aa2d589df6ecd68974818fe9899ff5a60b627b79",
+            "start": 540
+          },
+          {
+            "end": 22,
+            "path": "doc.go",
+            "ref_id": "gin:v6:doc.go:4eea773bd861b5",
+            "sha256": "f200e52b0e4f014a30f5414623e8820013b419650c3af21dc74b5e3ff9c90287",
+            "start": 1
+          },
+          {
+            "end": 181,
+            "path": "utils.go",
+            "ref_id": "gin:v6:utils.go:1b65bea0e356d5",
+            "sha256": "b2dfd92ca46aaf065832f0dc21da42d03a17bfcbb466367410f4a062af717e93",
+            "start": 91
+          },
+          {
+            "end": 114,
+            "path": "debug.go",
+            "ref_id": "gin:v6:debug.go:4409605e258b26",
+            "sha256": "3a53914fad2d79666701bc7da47ffefe1c147c7093eed43fc572851bfb9c6063",
+            "start": 72
+          },
+          {
+            "end": 468,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:fb8692f37acada",
+            "sha256": "2ac17fac23945064be4f10099170bb4d25e6c8ffea867120db39125b26006d9f",
+            "start": 414
+          }
+        ],
+        "baseline": [
+          {
+            "end": 580,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:00dd2a009bd559",
+            "sha256": "78ddfedc6d6bd49c01656151aa2d589df6ecd68974818fe9899ff5a60b627b79",
+            "start": 540
+          },
+          {
+            "end": 22,
+            "path": "doc.go",
+            "ref_id": "gin:v6:doc.go:4eea773bd861b5",
+            "sha256": "f200e52b0e4f014a30f5414623e8820013b419650c3af21dc74b5e3ff9c90287",
+            "start": 1
+          },
+          {
+            "end": 181,
+            "path": "utils.go",
+            "ref_id": "gin:v6:utils.go:1b65bea0e356d5",
+            "sha256": "b2dfd92ca46aaf065832f0dc21da42d03a17bfcbb466367410f4a062af717e93",
+            "start": 91
+          },
+          {
+            "end": 114,
+            "path": "debug.go",
+            "ref_id": "gin:v6:debug.go:4409605e258b26",
+            "sha256": "3a53914fad2d79666701bc7da47ffefe1c147c7093eed43fc572851bfb9c6063",
+            "start": 72
+          },
+          {
+            "end": 468,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:fb8692f37acada",
+            "sha256": "2ac17fac23945064be4f10099170bb4d25e6c8ffea867120db39125b26006d9f",
+            "start": 414
+          }
+        ],
+        "multipart": [
+          {
+            "end": 580,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:00dd2a009bd559",
+            "sha256": "78ddfedc6d6bd49c01656151aa2d589df6ecd68974818fe9899ff5a60b627b79",
+            "start": 540
+          },
+          {
+            "end": 22,
+            "path": "doc.go",
+            "ref_id": "gin:v6:doc.go:4eea773bd861b5",
+            "sha256": "f200e52b0e4f014a30f5414623e8820013b419650c3af21dc74b5e3ff9c90287",
+            "start": 1
+          },
+          {
+            "end": 181,
+            "path": "utils.go",
+            "ref_id": "gin:v6:utils.go:1b65bea0e356d5",
+            "sha256": "b2dfd92ca46aaf065832f0dc21da42d03a17bfcbb466367410f4a062af717e93",
+            "start": 91
+          },
+          {
+            "end": 114,
+            "path": "debug.go",
+            "ref_id": "gin:v6:debug.go:4409605e258b26",
+            "sha256": "3a53914fad2d79666701bc7da47ffefe1c147c7093eed43fc572851bfb9c6063",
+            "start": 72
+          },
+          {
+            "end": 468,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:fb8692f37acada",
+            "sha256": "2ac17fac23945064be4f10099170bb4d25e6c8ffea867120db39125b26006d9f",
+            "start": 414
+          }
+        ],
+        "text": [
+          {
+            "end": 181,
+            "path": "utils.go",
+            "ref_id": "gin:v6:utils.go:1b65bea0e356d5",
+            "sha256": "b2dfd92ca46aaf065832f0dc21da42d03a17bfcbb466367410f4a062af717e93",
+            "start": 91
+          },
+          {
+            "end": 468,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:fb8692f37acada",
+            "sha256": "2ac17fac23945064be4f10099170bb4d25e6c8ffea867120db39125b26006d9f",
+            "start": 414
+          },
+          {
+            "end": 580,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:00dd2a009bd559",
+            "sha256": "78ddfedc6d6bd49c01656151aa2d589df6ecd68974818fe9899ff5a60b627b79",
+            "start": 540
+          },
+          {
+            "end": 90,
+            "path": "utils.go",
+            "ref_id": "gin:v6:utils.go:be0dc9136468d2",
+            "sha256": "e454519b168d0be110a90e55b19a9673d897862e3890d4fd9f3e66798bee2a2d",
+            "start": 1
+          },
+          {
+            "end": 200,
+            "path": "binding/form_mapping.go",
+            "ref_id": "gin:v6:binding/form_mapping.go:83210e8a9bdbbf",
+            "sha256": "395887ea2ac30f588ad0cb00ccbc74c2e4e1a8a7563edb3d07e17085a49da64d",
+            "start": 145
+          }
+        ],
+        "vector": [
+          {
+            "end": 22,
+            "path": "doc.go",
+            "ref_id": "gin:v6:doc.go:4eea773bd861b5",
+            "sha256": "f200e52b0e4f014a30f5414623e8820013b419650c3af21dc74b5e3ff9c90287",
+            "start": 1
+          },
+          {
+            "end": 114,
+            "path": "debug.go",
+            "ref_id": "gin:v6:debug.go:4409605e258b26",
+            "sha256": "3a53914fad2d79666701bc7da47ffefe1c147c7093eed43fc572851bfb9c6063",
+            "start": 72
+          },
+          {
+            "end": 580,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:00dd2a009bd559",
+            "sha256": "78ddfedc6d6bd49c01656151aa2d589df6ecd68974818fe9899ff5a60b627b79",
+            "start": 540
+          },
+          {
+            "end": 91,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:df44da7128f684",
+            "sha256": "bba2400b4e7edbdba9d3755caa7e50cb3e7ec169ace2f42fd3b4a2c1c1388262",
+            "start": 79
+          },
+          {
+            "end": 1039,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:f12f4b9c65ed86",
+            "sha256": "c643cab4f0b03ea95064a772edb37fac83fa0b5964e55d91920011201a45600d",
+            "start": 975
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 580,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:00dd2a009bd559",
+            "sha256": "78ddfedc6d6bd49c01656151aa2d589df6ecd68974818fe9899ff5a60b627b79",
+            "start": 540
+          },
+          {
+            "end": 539,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:1dc18003fb4f63",
+            "sha256": "3c9e8aa28315b47869da4573a930b8ab93d2e23592a1949717e821191a09cdfc",
+            "start": 469
+          },
+          {
+            "end": 86,
+            "path": "mode.go",
+            "ref_id": "gin:v6:mode.go:ae6c7e50efde12",
+            "sha256": "65d57357bf06af00edb8dcfa49642d10fb93e4569c663baf6883aa1e6c824c22",
+            "start": 1
+          },
+          {
+            "end": 181,
+            "path": "utils.go",
+            "ref_id": "gin:v6:utils.go:1b65bea0e356d5",
+            "sha256": "b2dfd92ca46aaf065832f0dc21da42d03a17bfcbb466367410f4a062af717e93",
+            "start": 91
+          },
+          {
+            "end": 1039,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:f12f4b9c65ed86",
+            "sha256": "c643cab4f0b03ea95064a772edb37fac83fa0b5964e55d91920011201a45600d",
+            "start": 975
+          }
+        ],
+        "wide_ranked": [
+          {
+            "end": 580,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:00dd2a009bd559",
+            "sha256": "78ddfedc6d6bd49c01656151aa2d589df6ecd68974818fe9899ff5a60b627b79",
+            "start": 540
+          },
+          {
+            "end": 22,
+            "path": "doc.go",
+            "ref_id": "gin:v6:doc.go:4eea773bd861b5",
+            "sha256": "f200e52b0e4f014a30f5414623e8820013b419650c3af21dc74b5e3ff9c90287",
+            "start": 1
+          },
+          {
+            "end": 181,
+            "path": "utils.go",
+            "ref_id": "gin:v6:utils.go:1b65bea0e356d5",
+            "sha256": "b2dfd92ca46aaf065832f0dc21da42d03a17bfcbb466367410f4a062af717e93",
+            "start": 91
+          },
+          {
+            "end": 114,
+            "path": "debug.go",
+            "ref_id": "gin:v6:debug.go:4409605e258b26",
+            "sha256": "3a53914fad2d79666701bc7da47ffefe1c147c7093eed43fc572851bfb9c6063",
+            "start": 72
+          },
+          {
+            "end": 468,
+            "path": "gin.go",
+            "ref_id": "gin:v6:gin.go:fb8692f37acada",
+            "sha256": "2ac17fac23945064be4f10099170bb4d25e6c8ffea867120db39125b26006d9f",
+            "start": 414
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "c847001ecdf3198e1690f96590ef32edfe1b31be31e3f8862e97de78bcaf0054",
+          "line": 155,
+          "path": "utils.go",
+          "positions": {
+            "anchored": 3,
+            "baseline": 3,
+            "multipart": 3,
+            "pool": 4,
+            "text": 1,
+            "vector": null,
+            "wide_head": 4,
+            "wide_ranked": 3
+          },
+          "symbol": "resolveAddress"
+        }
+      ]
+    },
+    {
+      "active": false,
+      "id": "gin-control-02",
+      "pool_sha256": "f1f146cdec31b02fcfcefd4b5bfe37a6e5da98d314956e1e813ff9b1d20cff0a",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 754,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:8fddfe47198cfd",
+            "sha256": "a48e636818e0ff7a38563da415c5f6d2a6e78dc07c2ac6392b877eb6ed6a47b6",
+            "start": 674
+          },
+          {
+            "end": 22,
+            "path": "path.go",
+            "ref_id": "gin:v6:path.go:195d04a26b09c8",
+            "sha256": "819f57092ffe157b9d27581fa451c47cad57997362effae72d30d6cee4547731",
+            "start": 1
+          },
+          {
+            "end": 50,
+            "path": "fs.go",
+            "ref_id": "gin:v6:fs.go:fe2c780abe9fe3",
+            "sha256": "f5fb7cdc5d62fd7ba223319a03bd25c18aa0c4bedc40fe2f3dc084d1ab0bb8b9",
+            "start": 1
+          },
+          {
+            "end": 23,
+            "path": "path.go",
+            "ref_id": "gin:v6:path.go:1cb3d7f2ad3486",
+            "sha256": "01190539e2aa70e42ea762b1920fa86603cb881184cc52ea42ad7f3a8abd64b0",
+            "start": 23
+          },
+          {
+            "end": 56,
+            "path": "binding/json.go",
+            "ref_id": "gin:v6:binding/json.go:48798da9bb0a25",
+            "sha256": "991c8cb4e440580dab7f9680e446e22dfea1db8a7119077c0e30e3ba6d8792e8",
+            "start": 1
+          }
+        ],
+        "baseline": [
+          {
+            "end": 754,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:8fddfe47198cfd",
+            "sha256": "a48e636818e0ff7a38563da415c5f6d2a6e78dc07c2ac6392b877eb6ed6a47b6",
+            "start": 674
+          },
+          {
+            "end": 22,
+            "path": "path.go",
+            "ref_id": "gin:v6:path.go:195d04a26b09c8",
+            "sha256": "819f57092ffe157b9d27581fa451c47cad57997362effae72d30d6cee4547731",
+            "start": 1
+          },
+          {
+            "end": 50,
+            "path": "fs.go",
+            "ref_id": "gin:v6:fs.go:fe2c780abe9fe3",
+            "sha256": "f5fb7cdc5d62fd7ba223319a03bd25c18aa0c4bedc40fe2f3dc084d1ab0bb8b9",
+            "start": 1
+          },
+          {
+            "end": 23,
+            "path": "path.go",
+            "ref_id": "gin:v6:path.go:1cb3d7f2ad3486",
+            "sha256": "01190539e2aa70e42ea762b1920fa86603cb881184cc52ea42ad7f3a8abd64b0",
+            "start": 23
+          },
+          {
+            "end": 56,
+            "path": "binding/json.go",
+            "ref_id": "gin:v6:binding/json.go:48798da9bb0a25",
+            "sha256": "991c8cb4e440580dab7f9680e446e22dfea1db8a7119077c0e30e3ba6d8792e8",
+            "start": 1
+          }
+        ],
+        "multipart": [
+          {
+            "end": 754,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:8fddfe47198cfd",
+            "sha256": "a48e636818e0ff7a38563da415c5f6d2a6e78dc07c2ac6392b877eb6ed6a47b6",
+            "start": 674
+          },
+          {
+            "end": 22,
+            "path": "path.go",
+            "ref_id": "gin:v6:path.go:195d04a26b09c8",
+            "sha256": "819f57092ffe157b9d27581fa451c47cad57997362effae72d30d6cee4547731",
+            "start": 1
+          },
+          {
+            "end": 50,
+            "path": "fs.go",
+            "ref_id": "gin:v6:fs.go:fe2c780abe9fe3",
+            "sha256": "f5fb7cdc5d62fd7ba223319a03bd25c18aa0c4bedc40fe2f3dc084d1ab0bb8b9",
+            "start": 1
+          },
+          {
+            "end": 23,
+            "path": "path.go",
+            "ref_id": "gin:v6:path.go:1cb3d7f2ad3486",
+            "sha256": "01190539e2aa70e42ea762b1920fa86603cb881184cc52ea42ad7f3a8abd64b0",
+            "start": 23
+          },
+          {
+            "end": 56,
+            "path": "binding/json.go",
+            "ref_id": "gin:v6:binding/json.go:48798da9bb0a25",
+            "sha256": "991c8cb4e440580dab7f9680e446e22dfea1db8a7119077c0e30e3ba6d8792e8",
+            "start": 1
+          }
+        ],
+        "text": [
+          {
+            "end": 754,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:8fddfe47198cfd",
+            "sha256": "a48e636818e0ff7a38563da415c5f6d2a6e78dc07c2ac6392b877eb6ed6a47b6",
+            "start": 674
+          },
+          {
+            "end": 22,
+            "path": "path.go",
+            "ref_id": "gin:v6:path.go:195d04a26b09c8",
+            "sha256": "819f57092ffe157b9d27581fa451c47cad57997362effae72d30d6cee4547731",
+            "start": 1
+          },
+          {
+            "end": 50,
+            "path": "fs.go",
+            "ref_id": "gin:v6:fs.go:fe2c780abe9fe3",
+            "sha256": "f5fb7cdc5d62fd7ba223319a03bd25c18aa0c4bedc40fe2f3dc084d1ab0bb8b9",
+            "start": 1
+          },
+          {
+            "end": 56,
+            "path": "binding/json.go",
+            "ref_id": "gin:v6:binding/json.go:48798da9bb0a25",
+            "sha256": "991c8cb4e440580dab7f9680e446e22dfea1db8a7119077c0e30e3ba6d8792e8",
+            "start": 1
+          },
+          {
+            "end": 57,
+            "path": "codec/json/api.go",
+            "ref_id": "gin:v6:codec/json/api.go:a39bc57542d725",
+            "sha256": "baa61f9f72f10bb7e8de6944abb4983b45b52bdb2822e30edd9156e7345f3622",
+            "start": 1
+          }
+        ],
+        "vector": [
+          {
+            "end": 23,
+            "path": "path.go",
+            "ref_id": "gin:v6:path.go:1cb3d7f2ad3486",
+            "sha256": "01190539e2aa70e42ea762b1920fa86603cb881184cc52ea42ad7f3a8abd64b0",
+            "start": 23
+          },
+          {
+            "end": 22,
+            "path": "path.go",
+            "ref_id": "gin:v6:path.go:195d04a26b09c8",
+            "sha256": "819f57092ffe157b9d27581fa451c47cad57997362effae72d30d6cee4547731",
+            "start": 1
+          },
+          {
+            "end": 754,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:8fddfe47198cfd",
+            "sha256": "a48e636818e0ff7a38563da415c5f6d2a6e78dc07c2ac6392b877eb6ed6a47b6",
+            "start": 674
+          },
+          {
+            "end": 50,
+            "path": "fs.go",
+            "ref_id": "gin:v6:fs.go:fe2c780abe9fe3",
+            "sha256": "f5fb7cdc5d62fd7ba223319a03bd25c18aa0c4bedc40fe2f3dc084d1ab0bb8b9",
+            "start": 1
+          },
+          {
+            "end": 949,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:f7c0eaaa71e775",
+            "sha256": "27af9f0ad23e1ac1e8644979ee80adac439d10f7a60f5cff8109b5e3505314a1",
+            "start": 938
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 754,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:8fddfe47198cfd",
+            "sha256": "a48e636818e0ff7a38563da415c5f6d2a6e78dc07c2ac6392b877eb6ed6a47b6",
+            "start": 674
+          },
+          {
+            "end": 22,
+            "path": "path.go",
+            "ref_id": "gin:v6:path.go:195d04a26b09c8",
+            "sha256": "819f57092ffe157b9d27581fa451c47cad57997362effae72d30d6cee4547731",
+            "start": 1
+          },
+          {
+            "end": 50,
+            "path": "fs.go",
+            "ref_id": "gin:v6:fs.go:fe2c780abe9fe3",
+            "sha256": "f5fb7cdc5d62fd7ba223319a03bd25c18aa0c4bedc40fe2f3dc084d1ab0bb8b9",
+            "start": 1
+          },
+          {
+            "end": 646,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:6a6a994bb68706",
+            "sha256": "f54be47a996619ce550fdcbdecbac71ba95c972206d42f589d2971c6eab409a1",
+            "start": 587
+          },
+          {
+            "end": 740,
+            "path": "tree.go",
+            "ref_id": "gin:v6:tree.go:96e4963e616656",
+            "sha256": "8ce54176e75cf1bf1d5b85aab6daa0fd536783386d79026a49c17bb1b577b95a",
+            "start": 709
+          }
+        ],
+        "wide_ranked": [
+          {
+            "end": 754,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:8fddfe47198cfd",
+            "sha256": "a48e636818e0ff7a38563da415c5f6d2a6e78dc07c2ac6392b877eb6ed6a47b6",
+            "start": 674
+          },
+          {
+            "end": 22,
+            "path": "path.go",
+            "ref_id": "gin:v6:path.go:195d04a26b09c8",
+            "sha256": "819f57092ffe157b9d27581fa451c47cad57997362effae72d30d6cee4547731",
+            "start": 1
+          },
+          {
+            "end": 50,
+            "path": "fs.go",
+            "ref_id": "gin:v6:fs.go:fe2c780abe9fe3",
+            "sha256": "f5fb7cdc5d62fd7ba223319a03bd25c18aa0c4bedc40fe2f3dc084d1ab0bb8b9",
+            "start": 1
+          },
+          {
+            "end": 23,
+            "path": "path.go",
+            "ref_id": "gin:v6:path.go:1cb3d7f2ad3486",
+            "sha256": "01190539e2aa70e42ea762b1920fa86603cb881184cc52ea42ad7f3a8abd64b0",
+            "start": 23
+          },
+          {
+            "end": 56,
+            "path": "binding/json.go",
+            "ref_id": "gin:v6:binding/json.go:48798da9bb0a25",
+            "sha256": "991c8cb4e440580dab7f9680e446e22dfea1db8a7119077c0e30e3ba6d8792e8",
+            "start": 1
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "9337e62e2d50276bda31727e61d0925f8f188724407bfb768c01b3343ae54e96",
+          "line": 731,
+          "path": "context.go",
+          "positions": {
+            "anchored": 1,
+            "baseline": 1,
+            "multipart": 1,
+            "pool": 1,
+            "text": 1,
+            "vector": 3,
+            "wide_head": 1,
+            "wide_ranked": 1
+          },
+          "symbol": "SaveUploadedFile"
+        }
+      ]
+    },
+    {
+      "active": false,
+      "id": "gin-control-03",
+      "pool_sha256": "554e68cfa707c0c47a604ee154b7b7d2771edacead516158625f12182ef370f9",
+      "pool_size": 50,
+      "results": {
+        "anchored": [
+          {
+            "end": 1344,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c8b9d0dd4d26aa",
+            "sha256": "e2e2b0d06c7d7fe31bf320dc6c518b86d67a28e6805a46a1b6b392aec2905b07",
+            "start": 1276
+          },
+          {
+            "end": 48,
+            "path": "render/reader.go",
+            "ref_id": "gin:v6:render/reader.go:b25c0bf1da9474",
+            "sha256": "23b6cf3d3a1057f8939b00c350c7abd6d7213693d8343095f994174a9daa9f09",
+            "start": 1
+          },
+          {
+            "end": 1275,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:f78bbe53b6a92c",
+            "sha256": "46b2bac8c2521044e4f7f26cc88402e78b7fc08772962e6140b58d499f6502ce",
+            "start": 1221
+          },
+          {
+            "end": 31,
+            "path": "render/data.go",
+            "ref_id": "gin:v6:render/data.go:1d037d0238f169",
+            "sha256": "517e557b0c4dc03395bbe682e7605141dc8f6902372f8435a2c7519538e3a0b8",
+            "start": 1
+          },
+          {
+            "end": 90,
+            "path": "response_writer.go",
+            "ref_id": "gin:v6:response_writer.go:9ffe5f17c67cd2",
+            "sha256": "49478f344cf8059745b16cf8b3e713b929f636ddd697885284ffe901b7fb0bf3",
+            "start": 1
+          }
+        ],
+        "baseline": [
+          {
+            "end": 1344,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c8b9d0dd4d26aa",
+            "sha256": "e2e2b0d06c7d7fe31bf320dc6c518b86d67a28e6805a46a1b6b392aec2905b07",
+            "start": 1276
+          },
+          {
+            "end": 48,
+            "path": "render/reader.go",
+            "ref_id": "gin:v6:render/reader.go:b25c0bf1da9474",
+            "sha256": "23b6cf3d3a1057f8939b00c350c7abd6d7213693d8343095f994174a9daa9f09",
+            "start": 1
+          },
+          {
+            "end": 1275,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:f78bbe53b6a92c",
+            "sha256": "46b2bac8c2521044e4f7f26cc88402e78b7fc08772962e6140b58d499f6502ce",
+            "start": 1221
+          },
+          {
+            "end": 31,
+            "path": "render/data.go",
+            "ref_id": "gin:v6:render/data.go:1d037d0238f169",
+            "sha256": "517e557b0c4dc03395bbe682e7605141dc8f6902372f8435a2c7519538e3a0b8",
+            "start": 1
+          },
+          {
+            "end": 90,
+            "path": "response_writer.go",
+            "ref_id": "gin:v6:response_writer.go:9ffe5f17c67cd2",
+            "sha256": "49478f344cf8059745b16cf8b3e713b929f636ddd697885284ffe901b7fb0bf3",
+            "start": 1
+          }
+        ],
+        "multipart": [
+          {
+            "end": 1344,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c8b9d0dd4d26aa",
+            "sha256": "e2e2b0d06c7d7fe31bf320dc6c518b86d67a28e6805a46a1b6b392aec2905b07",
+            "start": 1276
+          },
+          {
+            "end": 48,
+            "path": "render/reader.go",
+            "ref_id": "gin:v6:render/reader.go:b25c0bf1da9474",
+            "sha256": "23b6cf3d3a1057f8939b00c350c7abd6d7213693d8343095f994174a9daa9f09",
+            "start": 1
+          },
+          {
+            "end": 1275,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:f78bbe53b6a92c",
+            "sha256": "46b2bac8c2521044e4f7f26cc88402e78b7fc08772962e6140b58d499f6502ce",
+            "start": 1221
+          },
+          {
+            "end": 31,
+            "path": "render/data.go",
+            "ref_id": "gin:v6:render/data.go:1d037d0238f169",
+            "sha256": "517e557b0c4dc03395bbe682e7605141dc8f6902372f8435a2c7519538e3a0b8",
+            "start": 1
+          },
+          {
+            "end": 90,
+            "path": "response_writer.go",
+            "ref_id": "gin:v6:response_writer.go:9ffe5f17c67cd2",
+            "sha256": "49478f344cf8059745b16cf8b3e713b929f636ddd697885284ffe901b7fb0bf3",
+            "start": 1
+          }
+        ],
+        "text": [
+          {
+            "end": 1344,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c8b9d0dd4d26aa",
+            "sha256": "e2e2b0d06c7d7fe31bf320dc6c518b86d67a28e6805a46a1b6b392aec2905b07",
+            "start": 1276
+          },
+          {
+            "end": 1275,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:f78bbe53b6a92c",
+            "sha256": "46b2bac8c2521044e4f7f26cc88402e78b7fc08772962e6140b58d499f6502ce",
+            "start": 1221
+          },
+          {
+            "end": 48,
+            "path": "render/reader.go",
+            "ref_id": "gin:v6:render/reader.go:b25c0bf1da9474",
+            "sha256": "23b6cf3d3a1057f8939b00c350c7abd6d7213693d8343095f994174a9daa9f09",
+            "start": 1
+          },
+          {
+            "end": 1108,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:67fb1217d35697",
+            "sha256": "dd323b2b5292952a889aa502ba3da4f905ff3baaa9a55ae259afc08169526fe6",
+            "start": 1040
+          },
+          {
+            "end": 1220,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c1c286dfa2faa9",
+            "sha256": "6f0ad0f06c0022a4f89c23dd2c9442627e6ea180793dd309f863881bddf7f24b",
+            "start": 1176
+          }
+        ],
+        "vector": [
+          {
+            "end": 48,
+            "path": "render/reader.go",
+            "ref_id": "gin:v6:render/reader.go:b25c0bf1da9474",
+            "sha256": "23b6cf3d3a1057f8939b00c350c7abd6d7213693d8343095f994174a9daa9f09",
+            "start": 1
+          },
+          {
+            "end": 1344,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c8b9d0dd4d26aa",
+            "sha256": "e2e2b0d06c7d7fe31bf320dc6c518b86d67a28e6805a46a1b6b392aec2905b07",
+            "start": 1276
+          },
+          {
+            "end": 31,
+            "path": "render/data.go",
+            "ref_id": "gin:v6:render/data.go:1d037d0238f169",
+            "sha256": "517e557b0c4dc03395bbe682e7605141dc8f6902372f8435a2c7519538e3a0b8",
+            "start": 1
+          },
+          {
+            "end": 90,
+            "path": "response_writer.go",
+            "ref_id": "gin:v6:response_writer.go:9ffe5f17c67cd2",
+            "sha256": "49478f344cf8059745b16cf8b3e713b929f636ddd697885284ffe901b7fb0bf3",
+            "start": 1
+          },
+          {
+            "end": 141,
+            "path": "response_writer.go",
+            "ref_id": "gin:v6:response_writer.go:450ebd60fb7550",
+            "sha256": "6e02595214fd0272c631f2f1500c259fcf1065781b73cab57fb473b313d22e50",
+            "start": 91
+          }
+        ],
+        "wide_head": [
+          {
+            "end": 1344,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c8b9d0dd4d26aa",
+            "sha256": "e2e2b0d06c7d7fe31bf320dc6c518b86d67a28e6805a46a1b6b392aec2905b07",
+            "start": 1276
+          },
+          {
+            "end": 48,
+            "path": "render/reader.go",
+            "ref_id": "gin:v6:render/reader.go:b25c0bf1da9474",
+            "sha256": "23b6cf3d3a1057f8939b00c350c7abd6d7213693d8343095f994174a9daa9f09",
+            "start": 1
+          },
+          {
+            "end": 1275,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:f78bbe53b6a92c",
+            "sha256": "46b2bac8c2521044e4f7f26cc88402e78b7fc08772962e6140b58d499f6502ce",
+            "start": 1221
+          },
+          {
+            "end": 1108,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:67fb1217d35697",
+            "sha256": "dd323b2b5292952a889aa502ba3da4f905ff3baaa9a55ae259afc08169526fe6",
+            "start": 1040
+          },
+          {
+            "end": 90,
+            "path": "response_writer.go",
+            "ref_id": "gin:v6:response_writer.go:9ffe5f17c67cd2",
+            "sha256": "49478f344cf8059745b16cf8b3e713b929f636ddd697885284ffe901b7fb0bf3",
+            "start": 1
+          }
+        ],
+        "wide_ranked": [
+          {
+            "end": 1344,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:c8b9d0dd4d26aa",
+            "sha256": "e2e2b0d06c7d7fe31bf320dc6c518b86d67a28e6805a46a1b6b392aec2905b07",
+            "start": 1276
+          },
+          {
+            "end": 48,
+            "path": "render/reader.go",
+            "ref_id": "gin:v6:render/reader.go:b25c0bf1da9474",
+            "sha256": "23b6cf3d3a1057f8939b00c350c7abd6d7213693d8343095f994174a9daa9f09",
+            "start": 1
+          },
+          {
+            "end": 1275,
+            "path": "context.go",
+            "ref_id": "gin:v6:context.go:f78bbe53b6a92c",
+            "sha256": "46b2bac8c2521044e4f7f26cc88402e78b7fc08772962e6140b58d499f6502ce",
+            "start": 1221
+          },
+          {
+            "end": 31,
+            "path": "render/data.go",
+            "ref_id": "gin:v6:render/data.go:1d037d0238f169",
+            "sha256": "517e557b0c4dc03395bbe682e7605141dc8f6902372f8435a2c7519538e3a0b8",
+            "start": 1
+          },
+          {
+            "end": 90,
+            "path": "response_writer.go",
+            "ref_id": "gin:v6:response_writer.go:9ffe5f17c67cd2",
+            "sha256": "49478f344cf8059745b16cf8b3e713b929f636ddd697885284ffe901b7fb0bf3",
+            "start": 1
+          }
+        ]
+      },
+      "targets": [
+        {
+          "anchor_sha256": "c06642d2e7f6c04e9b118f2bba688d90daf5a2d228b49335ddf6934c1b8421ac",
+          "line": 31,
+          "path": "render/reader.go",
+          "positions": {
+            "anchored": 2,
+            "baseline": 2,
+            "multipart": 2,
+            "pool": 2,
+            "text": 3,
+            "vector": 1,
+            "wide_head": 2,
+            "wide_ranked": 2
+          },
+          "symbol": "Render"
+        }
+      ]
+    }
+  ],
+  "chunks": 195,
+  "corpus_sha256": "c23059a1e87914a308ce4f27d0c84612676a4d00a938f7c6d21445bcaba6caa1",
+  "embedding_requests": 86,
+  "encoder_id": "lmstudio-sha256:913e2f5bb8df30c3754bff1742c5e0f44606355ccc0300eef6c6599962c819c3",
+  "files": 57,
+  "fixture_sha256": {
+    "hybrid_gin.json": "46811241c34d054c748dd867da27a83608b166304ce096e33a0ea0f6d6dbb140"
+  },
+  "language": "go",
+  "limit": 5,
+  "model": {
+    "artifact_binding": "local-file-fingerprint-not-attested-against-resident-weights",
+    "artifact_sha256": "ca9829b369c715e486e9fdf7ec9bee3f91ad91028d867220bb686732947b65a5",
+    "context_length": 8192,
+    "dimension": 768,
+    "document_prefix": "",
+    "estimated_chars_per_token": 3,
+    "input_policy": "reject-if-provider-normalization-changes-text-v1",
+    "input_token_margin": 0.9,
+    "loaded_config": {
+      "context_length": 8192
+    },
+    "model": "text-embedding-jina-embeddings-v2-base-code",
+    "output_normalization": "cosine-unit-v1",
+    "provider": "lmstudio",
+    "query_prefix": "",
+    "runtime_version": "not-attested",
+    "tokenizer_pooling": "model-artifact-and-serving-runtime-defined"
+  },
+  "pool_limit": 50,
+  "project": "gin",
+  "revision": "d3ffc9985281dcf4d3bef604cce4e662b1a327a6",
+  "summary": {
+    "controls": {
+      "active": 0,
+      "anchored": {
+        "complete": 3,
+        "hits": 3
+      },
+      "anchored_effect": {
+        "gained": [],
+        "leader_changed": [],
+        "lost": [],
+        "order_changed": []
+      },
+      "anchoring": {
+        "gained": [],
+        "leader_changed": [],
+        "lost": [],
+        "order_changed": []
+      },
+      "baseline": {
+        "complete": 3,
+        "hits": 3
+      },
+      "depth": {
+        "gained": [],
+        "leader_changed": [],
+        "lost": [],
+        "order_changed": []
+      },
+      "multipart": {
+        "complete": 3,
+        "hits": 3
+      },
+      "overall": {
+        "gained": [],
+        "leader_changed": [],
+        "lost": [],
+        "order_changed": []
+      },
+      "pool": {
+        "complete": 3,
+        "hits": 3
+      },
+      "protection": {
+        "gained": [],
+        "leader_changed": [],
+        "lost": [],
+        "order_changed": []
+      },
+      "questions": 3,
+      "ranking": {
+        "gained": [],
+        "leader_changed": [],
+        "lost": [],
+        "order_changed": []
+      },
+      "targets": 3,
+      "text": {
+        "complete": 3,
+        "hits": 3
+      },
+      "vector": {
+        "complete": 2,
+        "hits": 2
+      },
+      "wide_head": {
+        "complete": 3,
+        "hits": 3
+      },
+      "wide_ranked": {
+        "complete": 3,
+        "hits": 3
+      }
+    },
+    "multipart": {
+      "active": 12,
+      "anchored": {
+        "complete": 10,
+        "hits": 22
+      },
+      "anchored_effect": {
+        "gained": [
+          {
+            "id": "gin-03",
+            "line": 192,
+            "path": "context.go"
+          },
+          {
+            "id": "gin-10",
+            "line": 82,
+            "path": "mode.go"
+          }
+        ],
+        "leader_changed": [],
+        "lost": [
+          {
+            "id": "gin-03",
+            "line": 246,
+            "path": "routergroup.go"
+          }
+        ],
+        "order_changed": [
+          "gin-03",
+          "gin-07",
+          "gin-10"
+        ]
+      },
+      "anchoring": {
+        "gained": [],
+        "leader_changed": [],
+        "lost": [],
+        "order_changed": [
+          "gin-01",
+          "gin-02",
+          "gin-03",
+          "gin-04",
+          "gin-05",
+          "gin-06",
+          "gin-07",
+          "gin-08",
+          "gin-09",
+          "gin-10",
+          "gin-11",
+          "gin-12"
+        ]
+      },
+      "baseline": {
+        "complete": 9,
+        "hits": 21
+      },
+      "depth": {
+        "gained": [],
+        "leader_changed": [],
+        "lost": [
+          {
+            "id": "gin-03",
+            "line": 246,
+            "path": "routergroup.go"
+          }
+        ],
+        "order_changed": [
+          "gin-01",
+          "gin-02",
+          "gin-03",
+          "gin-04",
+          "gin-05",
+          "gin-06",
+          "gin-07",
+          "gin-08",
+          "gin-09",
+          "gin-10",
+          "gin-11",
+          "gin-12"
+        ]
+      },
+      "multipart": {
+        "complete": 11,
+        "hits": 23
+      },
+      "overall": {
+        "gained": [
+          {
+            "id": "gin-03",
+            "line": 192,
+            "path": "context.go"
+          },
+          {
+            "id": "gin-10",
+            "line": 82,
+            "path": "mode.go"
+          }
+        ],
+        "leader_changed": [],
+        "lost": [],
+        "order_changed": [
+          "gin-03",
+          "gin-07",
+          "gin-10"
+        ]
+      },
+      "pool": {
+        "complete": 11,
+        "hits": 23
+      },
+      "protection": {
+        "gained": [
+          {
+            "id": "gin-03",
+            "line": 246,
+            "path": "routergroup.go"
+          }
+        ],
+        "leader_changed": [],
+        "lost": [],
+        "order_changed": [
+          "gin-03"
+        ]
+      },
+      "questions": 12,
+      "ranking": {
+        "gained": [
+          {
+            "id": "gin-03",
+            "line": 192,
+            "path": "context.go"
+          },
+          {
+            "id": "gin-10",
+            "line": 82,
+            "path": "mode.go"
+          }
+        ],
+        "leader_changed": [],
+        "lost": [],
+        "order_changed": [
+          "gin-03",
+          "gin-07",
+          "gin-10"
+        ]
+      },
+      "targets": 24,
+      "text": {
+        "complete": 7,
+        "hits": 17
+      },
+      "vector": {
+        "complete": 8,
+        "hits": 20
+      },
+      "wide_head": {
+        "complete": 9,
+        "hits": 20
+      },
+      "wide_ranked": {
+        "complete": 10,
+        "hits": 22
+      }
+    }
+  },
+  "verified_vectors": 256,
+  "versions": {
+    "ladybug": "0.21.2",
+    "lancedb": "0.39.0",
+    "tree-sitter-language-pack": "1.20.0"
+  }
+}

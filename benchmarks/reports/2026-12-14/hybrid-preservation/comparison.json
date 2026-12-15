@@ -1,0 +1,580 @@
+{
+    "combined": {
+        "controls": {
+            "active": 0,
+            "modes": {
+                "anchored": {
+                    "complete": 21,
+                    "hits": 21
+                },
+                "baseline": {
+                    "complete": 21,
+                    "hits": 21
+                },
+                "multipart": {
+                    "complete": 21,
+                    "hits": 21
+                },
+                "pool": {
+                    "complete": 22,
+                    "hits": 22
+                },
+                "text": {
+                    "complete": 19,
+                    "hits": 19
+                },
+                "vector": {
+                    "complete": 17,
+                    "hits": 17
+                },
+                "wide_head": {
+                    "complete": 21,
+                    "hits": 21
+                },
+                "wide_ranked": {
+                    "complete": 21,
+                    "hits": 21
+                }
+            },
+            "questions": 22,
+            "targets": 22,
+            "vs_baseline": {
+                "leader_changed": [],
+                "order_changed": [],
+                "questions_gained": [],
+                "questions_lost": [],
+                "targets_gained": [],
+                "targets_lost": []
+            }
+        },
+        "multipart": {
+            "active": 97,
+            "modes": {
+                "anchored": {
+                    "complete": 74,
+                    "hits": 170
+                },
+                "baseline": {
+                    "complete": 62,
+                    "hits": 158
+                },
+                "multipart": {
+                    "complete": 75,
+                    "hits": 172
+                },
+                "pool": {
+                    "complete": 95,
+                    "hits": 193
+                },
+                "text": {
+                    "complete": 59,
+                    "hits": 150
+                },
+                "vector": {
+                    "complete": 54,
+                    "hits": 139
+                },
+                "wide_head": {
+                    "complete": 65,
+                    "hits": 156
+                },
+                "wide_ranked": {
+                    "complete": 73,
+                    "hits": 167
+                }
+            },
+            "questions": 97,
+            "targets": 195,
+            "vs_baseline": {
+                "leader_changed": [],
+                "order_changed": [
+                    "axum/axum-01",
+                    "axum/axum-05",
+                    "axum/axum-07",
+                    "axum/axum-12",
+                    "gin/gin-03",
+                    "gin/gin-07",
+                    "gin/gin-10",
+                    "petclinic/petclinic-01",
+                    "petclinic/petclinic-06",
+                    "petclinic/petclinic-11",
+                    "proxy/code-04",
+                    "proxy/code-05",
+                    "proxy/code-10",
+                    "proxy/code-12",
+                    "proxy/code-13",
+                    "proxy/holdout-01",
+                    "proxy/holdout-03",
+                    "proxy/holdout-04",
+                    "proxy/holdout-05",
+                    "proxy/holdout-06",
+                    "proxy/holdout-12",
+                    "pydantic/pydantic-02",
+                    "pydantic/pydantic-03",
+                    "pydantic/pydantic-11",
+                    "pydantic/pydantic-12",
+                    "pydantic_models/models-11",
+                    "pydantic_models/models-12"
+                ],
+                "questions_gained": [
+                    "axum/axum-01",
+                    "gin/gin-03",
+                    "gin/gin-10",
+                    "petclinic/petclinic-01",
+                    "proxy/code-04",
+                    "proxy/code-05",
+                    "proxy/code-10",
+                    "proxy/code-12",
+                    "proxy/holdout-04",
+                    "proxy/holdout-12",
+                    "pydantic/pydantic-02",
+                    "pydantic/pydantic-03",
+                    "pydantic_models/models-11"
+                ],
+                "questions_lost": [],
+                "targets_gained": [
+                    "axum/axum-01@axum/src/json.rs:145",
+                    "axum/axum-12@axum/src/middleware/from_fn.rs:345",
+                    "gin/gin-03@context.go:192",
+                    "gin/gin-10@mode.go:82",
+                    "petclinic/petclinic-01@src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java:48",
+                    "proxy/code-04@graphrag_core/indexing/manifest.py:257",
+                    "proxy/code-05@graphrag_core/indexing/embedded_symbols.py:41",
+                    "proxy/code-10@tools/brain/code_intel/file_describe.py:124",
+                    "proxy/code-12@graphrag_core/indexing/shadow_admin.py:23",
+                    "proxy/holdout-04@memory/task_dispatch.py:54",
+                    "proxy/holdout-12@tools/brain/search/duplication_helpers.py:283",
+                    "pydantic/pydantic-02@pydantic_ai_slim/pydantic_ai/_run_context.py:110",
+                    "pydantic/pydantic-03@pydantic_ai_slim/pydantic_ai/_template.py:87",
+                    "pydantic_models/models-11@pydantic_ai_slim/pydantic_ai/models/mistral.py:342"
+                ],
+                "targets_lost": []
+            }
+        }
+    },
+    "fresh": {
+        "controls": {
+            "active": 0,
+            "modes": {
+                "anchored": {
+                    "complete": 6,
+                    "hits": 6
+                },
+                "baseline": {
+                    "complete": 6,
+                    "hits": 6
+                },
+                "multipart": {
+                    "complete": 6,
+                    "hits": 6
+                },
+                "pool": {
+                    "complete": 6,
+                    "hits": 6
+                },
+                "text": {
+                    "complete": 5,
+                    "hits": 5
+                },
+                "vector": {
+                    "complete": 6,
+                    "hits": 6
+                },
+                "wide_head": {
+                    "complete": 6,
+                    "hits": 6
+                },
+                "wide_ranked": {
+                    "complete": 6,
+                    "hits": 6
+                }
+            },
+            "questions": 6,
+            "targets": 6,
+            "vs_baseline": {
+                "leader_changed": [],
+                "order_changed": [],
+                "questions_gained": [],
+                "questions_lost": [],
+                "targets_gained": [],
+                "targets_lost": []
+            }
+        },
+        "multipart": {
+            "active": 24,
+            "modes": {
+                "anchored": {
+                    "complete": 23,
+                    "hits": 47
+                },
+                "baseline": {
+                    "complete": 22,
+                    "hits": 46
+                },
+                "multipart": {
+                    "complete": 23,
+                    "hits": 47
+                },
+                "pool": {
+                    "complete": 24,
+                    "hits": 48
+                },
+                "text": {
+                    "complete": 18,
+                    "hits": 41
+                },
+                "vector": {
+                    "complete": 20,
+                    "hits": 44
+                },
+                "wide_head": {
+                    "complete": 23,
+                    "hits": 46
+                },
+                "wide_ranked": {
+                    "complete": 23,
+                    "hits": 46
+                }
+            },
+            "questions": 24,
+            "targets": 48,
+            "vs_baseline": {
+                "leader_changed": [],
+                "order_changed": [
+                    "pydantic_models/models-11",
+                    "pydantic_models/models-12"
+                ],
+                "questions_gained": [
+                    "pydantic_models/models-11"
+                ],
+                "questions_lost": [],
+                "targets_gained": [
+                    "pydantic_models/models-11@pydantic_ai_slim/pydantic_ai/models/mistral.py:342"
+                ],
+                "targets_lost": []
+            }
+        }
+    },
+    "original": {
+        "controls": {
+            "active": 0,
+            "modes": {
+                "anchored": {
+                    "complete": 15,
+                    "hits": 15
+                },
+                "baseline": {
+                    "complete": 15,
+                    "hits": 15
+                },
+                "multipart": {
+                    "complete": 15,
+                    "hits": 15
+                },
+                "pool": {
+                    "complete": 16,
+                    "hits": 16
+                },
+                "text": {
+                    "complete": 14,
+                    "hits": 14
+                },
+                "vector": {
+                    "complete": 11,
+                    "hits": 11
+                },
+                "wide_head": {
+                    "complete": 15,
+                    "hits": 15
+                },
+                "wide_ranked": {
+                    "complete": 15,
+                    "hits": 15
+                }
+            },
+            "previous_modes": {
+                "anchored": {
+                    "complete": 15,
+                    "hits": 15
+                },
+                "baseline": {
+                    "complete": 15,
+                    "hits": 15
+                },
+                "multipart": {
+                    "complete": 15,
+                    "hits": 15
+                },
+                "pool": {
+                    "complete": 16,
+                    "hits": 16
+                },
+                "text": {
+                    "complete": 14,
+                    "hits": 14
+                },
+                "vector": {
+                    "complete": 11,
+                    "hits": 11
+                },
+                "wide_head": {
+                    "complete": 15,
+                    "hits": 15
+                }
+            },
+            "questions": 16,
+            "targets": 16,
+            "vs_baseline": {
+                "leader_changed": [],
+                "order_changed": [],
+                "questions_gained": [],
+                "questions_lost": [],
+                "targets_gained": [],
+                "targets_lost": []
+            },
+            "vs_previous": {
+                "leader_changed": [],
+                "order_changed": [],
+                "questions_gained": [],
+                "questions_lost": [],
+                "targets_gained": [],
+                "targets_lost": []
+            }
+        },
+        "multipart": {
+            "active": 73,
+            "modes": {
+                "anchored": {
+                    "complete": 51,
+                    "hits": 123
+                },
+                "baseline": {
+                    "complete": 40,
+                    "hits": 112
+                },
+                "multipart": {
+                    "complete": 52,
+                    "hits": 125
+                },
+                "pool": {
+                    "complete": 71,
+                    "hits": 145
+                },
+                "text": {
+                    "complete": 41,
+                    "hits": 109
+                },
+                "vector": {
+                    "complete": 34,
+                    "hits": 95
+                },
+                "wide_head": {
+                    "complete": 42,
+                    "hits": 110
+                },
+                "wide_ranked": {
+                    "complete": 50,
+                    "hits": 121
+                }
+            },
+            "previous_modes": {
+                "anchored": {
+                    "complete": 51,
+                    "hits": 122
+                },
+                "baseline": {
+                    "complete": 40,
+                    "hits": 112
+                },
+                "multipart": {
+                    "complete": 50,
+                    "hits": 120
+                },
+                "pool": {
+                    "complete": 71,
+                    "hits": 145
+                },
+                "text": {
+                    "complete": 41,
+                    "hits": 109
+                },
+                "vector": {
+                    "complete": 34,
+                    "hits": 95
+                },
+                "wide_head": {
+                    "complete": 42,
+                    "hits": 110
+                }
+            },
+            "questions": 73,
+            "targets": 147,
+            "vs_baseline": {
+                "leader_changed": [],
+                "order_changed": [
+                    "axum/axum-01",
+                    "axum/axum-05",
+                    "axum/axum-07",
+                    "axum/axum-12",
+                    "gin/gin-03",
+                    "gin/gin-07",
+                    "gin/gin-10",
+                    "petclinic/petclinic-01",
+                    "petclinic/petclinic-06",
+                    "petclinic/petclinic-11",
+                    "proxy/code-04",
+                    "proxy/code-05",
+                    "proxy/code-10",
+                    "proxy/code-12",
+                    "proxy/code-13",
+                    "proxy/holdout-01",
+                    "proxy/holdout-03",
+                    "proxy/holdout-04",
+                    "proxy/holdout-05",
+                    "proxy/holdout-06",
+                    "proxy/holdout-12",
+                    "pydantic/pydantic-02",
+                    "pydantic/pydantic-03",
+                    "pydantic/pydantic-11",
+                    "pydantic/pydantic-12"
+                ],
+                "questions_gained": [
+                    "axum/axum-01",
+                    "gin/gin-03",
+                    "gin/gin-10",
+                    "petclinic/petclinic-01",
+                    "proxy/code-04",
+                    "proxy/code-05",
+                    "proxy/code-10",
+                    "proxy/code-12",
+                    "proxy/holdout-04",
+                    "proxy/holdout-12",
+                    "pydantic/pydantic-02",
+                    "pydantic/pydantic-03"
+                ],
+                "questions_lost": [],
+                "targets_gained": [
+                    "axum/axum-01@axum/src/json.rs:145",
+                    "axum/axum-12@axum/src/middleware/from_fn.rs:345",
+                    "gin/gin-03@context.go:192",
+                    "gin/gin-10@mode.go:82",
+                    "petclinic/petclinic-01@src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java:48",
+                    "proxy/code-04@graphrag_core/indexing/manifest.py:257",
+                    "proxy/code-05@graphrag_core/indexing/embedded_symbols.py:41",
+                    "proxy/code-10@tools/brain/code_intel/file_describe.py:124",
+                    "proxy/code-12@graphrag_core/indexing/shadow_admin.py:23",
+                    "proxy/holdout-04@memory/task_dispatch.py:54",
+                    "proxy/holdout-12@tools/brain/search/duplication_helpers.py:283",
+                    "pydantic/pydantic-02@pydantic_ai_slim/pydantic_ai/_run_context.py:110",
+                    "pydantic/pydantic-03@pydantic_ai_slim/pydantic_ai/_template.py:87"
+                ],
+                "targets_lost": []
+            },
+            "vs_previous": {
+                "leader_changed": [
+                    "axum/axum-07",
+                    "proxy/code-05",
+                    "proxy/code-07",
+                    "proxy/code-13",
+                    "pydantic/pydantic-02"
+                ],
+                "order_changed": [
+                    "axum/axum-01",
+                    "axum/axum-02",
+                    "axum/axum-04",
+                    "axum/axum-05",
+                    "axum/axum-06",
+                    "axum/axum-07",
+                    "axum/axum-08",
+                    "axum/axum-11",
+                    "axum/axum-12",
+                    "gin/gin-01",
+                    "gin/gin-02",
+                    "gin/gin-03",
+                    "gin/gin-04",
+                    "gin/gin-05",
+                    "gin/gin-06",
+                    "gin/gin-07",
+                    "gin/gin-08",
+                    "gin/gin-09",
+                    "gin/gin-10",
+                    "gin/gin-11",
+                    "gin/gin-12",
+                    "petclinic/petclinic-01",
+                    "petclinic/petclinic-02",
+                    "petclinic/petclinic-03",
+                    "petclinic/petclinic-04",
+                    "petclinic/petclinic-06",
+                    "petclinic/petclinic-08",
+                    "petclinic/petclinic-12",
+                    "proxy/code-01",
+                    "proxy/code-02",
+                    "proxy/code-03",
+                    "proxy/code-04",
+                    "proxy/code-05",
+                    "proxy/code-06",
+                    "proxy/code-07",
+                    "proxy/code-08",
+                    "proxy/code-09",
+                    "proxy/code-10",
+                    "proxy/code-11",
+                    "proxy/code-13",
+                    "proxy/holdout-01",
+                    "proxy/holdout-02",
+                    "proxy/holdout-03",
+                    "proxy/holdout-04",
+                    "proxy/holdout-05",
+                    "proxy/holdout-07",
+                    "proxy/holdout-08",
+                    "proxy/holdout-09",
+                    "proxy/holdout-10",
+                    "proxy/holdout-11",
+                    "proxy/holdout-12",
+                    "pydantic/pydantic-01",
+                    "pydantic/pydantic-02",
+                    "pydantic/pydantic-03",
+                    "pydantic/pydantic-04",
+                    "pydantic/pydantic-05",
+                    "pydantic/pydantic-06",
+                    "pydantic/pydantic-07",
+                    "pydantic/pydantic-08",
+                    "pydantic/pydantic-09",
+                    "pydantic/pydantic-10",
+                    "pydantic/pydantic-11",
+                    "pydantic/pydantic-12"
+                ],
+                "questions_gained": [
+                    "gin/gin-03",
+                    "proxy/code-08",
+                    "proxy/holdout-10",
+                    "pydantic/pydantic-05"
+                ],
+                "questions_lost": [
+                    "proxy/code-03",
+                    "proxy/code-09"
+                ],
+                "targets_gained": [
+                    "axum/axum-07@axum/src/routing/route.rs:174",
+                    "axum/axum-12@axum/src/middleware/from_fn.rs:345",
+                    "gin/gin-03@routergroup.go:246",
+                    "proxy/code-08@tools/brain/docs/pipeline.py:20",
+                    "proxy/holdout-10@tools/brain/search/summaries.py:418",
+                    "proxy/holdout-10@tools/brain/search/summaries.py:429",
+                    "pydantic/pydantic-05@pydantic_ai_slim/pydantic_ai/_system_prompt.py:21"
+                ],
+                "targets_lost": [
+                    "proxy/code-03@graphrag_core/indexing/watcher.py:152",
+                    "proxy/code-09@tools/brain/docs/research_evidence.py:42"
+                ]
+            }
+        }
+    },
+    "stability": {
+        "baseline_changed": [],
+        "pool_sha256_changed": [],
+        "questions": 89,
+        "text_changed": [],
+        "vector_changed": [],
+        "wide_head_changed": []
+    }
+}
