@@ -85,6 +85,93 @@ class CodeCoverageTests(unittest.TestCase):
         rows[-1]["run_id"] = "other"
         self.assertIs(rerank_code(rows, QUESTION, 5, wide_ranks=ranks), rows)
 
+    def test_context_cannot_lock_an_irrelevant_tail_in_a_single_file(self):
+        # A declaration, test or matching file name alone is insufficient.
+        rows = [
+            row("a", "def build_invoice(): return invoice"),
+            row("b", "def clear_expired_cache_entries(): ..."),
+            row("c", "pending = None"),
+            row("d", "metadata = 0"),
+            row("e", ""),
+            row("f", "if cache.is_expired():\n    cache.clear_expired_cache_entries()"),
+        ]
+        ranks = {item["ref_id"]: i for i, item in enumerate(rows, 1)}
+        for text in (
+            "operations = []",
+            "class Unrelated:",
+            "def calculate_total():",
+            "def test_unrelated():\n    assert 1",
+            "async def test_unrelated():\n    assert 1",
+            "// File: invoice_cache.py\nclass Unrelated:",
+        ):
+            for destination in ("invoice_cache.py", "other.py"):
+                with self.subTest(tail=text, destination=destination):
+                    for item in rows:
+                        item["file_path"] = "invoice_cache.py"
+                    rows[-2]["content"] = text
+                    rows[-1]["file_path"] = destination
+                    result = rerank_code(rows, QUESTION, 5, wide_ranks=ranks)
+                    self.assertEqual([item["ref_id"] for item in result[:5]], list("abcdf"))
+
+    def test_context_uses_retained_neighbors_and_question_terms(self):
+        from graphrag_core.code_evidence import _body_terms, _implementation, _preserve_context
+
+        wanted = _body_terms(QUESTION)
+        keyed = {name: row(name, "value = 1") for name in "abcdef"}
+        keyed["a"]["content"] = "return build_invoice()"
+
+        def protect(drop, add, destination="same.py"):
+            keyed["e"]["content"] = drop
+            keyed["f"].update(content=add, file_path=destination)
+            data = {key: _implementation(item, wanted) for key, item in keyed.items()}
+            return _preserve_context(QUESTION, wanted, keyed, data, list("abcde"), "e", "f")
+
+        self.assertTrue(protect("class InvoiceCache:", "return other.clear()"))
+        for prefix in ("def", "async def"):
+            example = f"{prefix} test_cache_expired():\n    assert cache.expired()"
+            self.assertTrue(protect(example, "return other.clear()"))
+            self.assertFalse(protect(example, "return build_invoice()"))
+        # A direct link and a new action can leave a cluster of matching files.
+        self.assertFalse(protect("def invoice_cache(): pass", "return build_invoice(cache)", "worker.py"))
+        self.assertTrue(protect("def invoice_cache(): pass", "return build_invoice()", "worker.py"))
+
+    def test_context_respects_explicit_names_and_two_subject_comparisons(self):
+        from graphrag_core.code_evidence import _body_terms, _implementation, _preserve_context
+
+        query = "How does InvoiceCache build an invoice and what clears expired receipts?"
+        wanted = _body_terms(query)
+        keyed = {key: row(key, "return clear_receipts()") for key in "abcdef"}
+        for key in keyed:
+            keyed[key]["file_path"] = "invoice.py" if key in "ae" else "receipts.py"
+
+        def veto():
+            data = {key: _implementation(item, wanted) for key, item in keyed.items()}
+            return _preserve_context(query, wanted, keyed, data, list("abcde"), "e", "f")
+
+        keyed["e"]["content"] = "return build_invoice()"
+        keyed["f"]["content"] = "return clear_receipts(expired)"
+        self.assertTrue(veto())
+        keyed["b"]["file_path"] = "other.py"
+        self.assertFalse(veto())
+        keyed["e"]["content"] = "return InvoiceCache()"
+        self.assertTrue(veto())
+        keyed["f"]["content"] = "return InvoiceCache().clear_receipts(expired)"
+        self.assertFalse(veto())
+
+    def test_veto_keeps_the_whole_prior_order_instead_of_trying_another_drop(self):
+        rows = [
+            row("a", "def build_invoice(): return invoice"),
+            row("b", "def clear_expired_cache_entries(): ..."),
+            *[row(ref, "value = 1") for ref in "cde"],
+            row("f", "if cache.is_expired():\n    cache.clear_expired_entries()"),
+        ]
+        ranks = {item["ref_id"]: i for i, item in enumerate(rows, 1)}
+        with patch("graphrag_core.code_evidence._preserve_context", return_value=True) as veto:
+            self.assertIs(rerank_code(rows, QUESTION, 5, wide_ranks=ranks), rows)
+            veto.assert_called_once()
+            args = veto.call_args.args
+            self.assertEqual([args[2][key]["ref_id"] for key in args[-2:]], ["e", "f"])
+
     def test_recovery_ignores_mentions_and_does_not_touch_short_queries(self):
         rows = [
             row("a", "def build_invoice(): return invoice"),

@@ -358,6 +358,77 @@ def _support(item, part, pairs, references, weights):
     return score * (0.55 if item.test else 1), len(union | symbols | path) >= 2 and top > 1.5
 
 
+def _preserve_context(
+    query: str,
+    wanted: set[str],
+    keyed: Mapping[str, dict],
+    data: Mapping[str, _Implementation],
+    selected: Sequence[str],
+    drop: str,
+    add: str,
+) -> bool:
+    """Veto a late swap when it would break useful context around the retained citations."""
+    old, new = data[drop], data[add]
+    # Shape and file locality alone cannot make an unrelated row useful.
+    if len(old.words | old.symbols) < 2 or not (old.symbols or old.words - old.path):
+        return False
+    kept = [key for key in selected if key != drop]
+    paths = Counter(keyed[key].get("file_path") for key in kept if keyed[key].get("file_path"))
+    src, dst = keyed[drop].get("file_path"), keyed[add].get("file_path")
+
+    # A parser may put a declaration in its own chunk, separate from its body.
+    if paths[src] and len(old.lines) == 1 and old.identifiers and old.content.endswith((":", "{")):
+        return True
+
+    def names(text: str) -> set[str]:
+        return {w for w in _IDENTIFIER.findall(text) if len(w) >= 6 and ("_" in w or _CAMEL.search(w))}
+
+    def anchors(item: _Implementation) -> set[str]:
+        return names(item.content) | set(item.identifiers)
+
+    # A shared name like get_user_id is stronger than another mention of "user".
+    shared = anchors(new) & set().union(*(anchors(data[key]) for key in kept))
+    linked = any(len(_body_terms(name) & wanted) >= 2 for name in shared)
+
+    def example(item: _Implementation) -> bool:
+        return item.test or any(line.startswith("async def test_") for line in item.content.splitlines())
+
+    if example(old) and not example(new) and not linked:
+        return True
+    if not src or not dst or src == dst:
+        return False
+
+    def explicit(key: str) -> set[str]:
+        text = (keyed[key].get("content") or "")[:_MAX_CHARS]
+        if text.startswith("// File:"):
+            text = text.partition("\n")[2]
+        return names(text)
+
+    # Include documentation references, but allow a linked implementation to
+    # replace an incidental mention outside executable code or a definition.
+    missing = (names(query) & explicit(drop)) - explicit(add)
+    if missing and (not linked or old.identifiers or missing & anchors(old)):
+        return True
+
+    # Avoid concentrating the results on one subject of a comparison or
+    # leaving a coherent group of excerpts for an isolated match elsewhere.
+    majority = len(kept) // 2
+    if paths[src] and paths[dst] > majority and old.path - new.path:
+        return True
+
+    def actions(item: _Implementation) -> set[str]:
+        return set().union(*(hits for hits, action in item.lines if action))
+
+    novel = actions(new) - set().union(*(actions(data[key]) for key in kept))
+    if not paths[dst] and paths[src] > majority and not novel:
+        return True
+    if linked:
+        return False
+    if old.identifiers and not paths[dst]:
+        return True
+    return not novel and (bool(actions(old)) or paths[src] > paths[dst])
+
+
 def _recover(query, clauses, keyed, visible, selected, protected, wide_ranks):
     """Fill weak slots from the same verified pool. No extra queries or expanded spans."""
     promoted = set(selected) - set(visible)
@@ -412,5 +483,8 @@ def _recover(query, clauses, keyed, visible, selected, protected, wide_ranks):
                 continue
             # A leading wide hit needs a stronger case for removal than an ordinary tail hit.
             if strength > 1.25 or support[key] < 0.5 or (ranks[key] > 3 and strength > support[key]):
+                # A veto ends the pass. Never displace another citation instead.
+                if _preserve_context(query, wanted, keyed, data, selected, key, additional):
+                    return selected
                 return [prior for prior in selected if prior != key] + [additional]
     return selected
