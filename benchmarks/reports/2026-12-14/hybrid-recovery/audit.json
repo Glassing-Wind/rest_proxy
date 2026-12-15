@@ -1,0 +1,1959 @@
+{
+  "changes": [
+    {
+      "added": {
+        "end": 295,
+        "path": "axum/src/extract/multipart.rs",
+        "ref_id": "axum:v6:axum/src/extract/multipart.rs:a95b008302812b",
+        "sha256": "e10d98cfb004c303690c164966dcf35547b39e470f71852e889d576acdc16a95",
+        "start": 233
+      },
+      "case": "axum/axum-01",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 459,
+        "path": "axum/src/extract/multipart.rs",
+        "ref_id": "axum:v6:axum/src/extract/multipart.rs:3735f6e4d88747",
+        "sha256": "5d68dab9ee1c724a2af6344fd484d6e73eb6801ff453e497bc9bd366da66bd60",
+        "start": 409
+      }
+    },
+    {
+      "added": {
+        "end": 191,
+        "path": "axum/src/extract/path/mod.rs",
+        "ref_id": "axum:v6:axum/src/extract/path/mod.rs:d54725bee2868b",
+        "sha256": "f4e16989f3927ba06f458db0176a53cdf2ababf87911f40d2f34b631e190e45c",
+        "start": 151
+      },
+      "case": "axum/axum-02",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 66,
+        "path": "axum/src/form.rs",
+        "ref_id": "axum:v6:axum/src/form.rs:5eeb85518fc4cb",
+        "sha256": "43c7273768f910d5993619fa3d47ca34e9ebcaecf89db7fadc373b565bde57b6",
+        "start": 1
+      }
+    },
+    {
+      "added": {
+        "end": 153,
+        "path": "axum/src/middleware/from_extractor.rs",
+        "ref_id": "axum:v6:axum/src/middleware/from_extractor.rs:87925530ec7840",
+        "sha256": "c5594042523e3e41456423a0ac0432ff870385e0510726473b32bdf200de5cc8",
+        "start": 72
+      },
+      "case": "axum/axum-04",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 160,
+        "path": "axum/src/middleware/from_fn.rs",
+        "ref_id": "axum:v6:axum/src/middleware/from_fn.rs:2c08867d6b0be3",
+        "sha256": "f334a4bb3f10c3f1cf653619f229c9a6c547603d934061f6c18e6e6674d60af3",
+        "start": 83
+      }
+    },
+    {
+      "added": {
+        "end": 374,
+        "path": "axum/src/routing/path_router.rs",
+        "ref_id": "axum:v6:axum/src/routing/path_router.rs:061a5738adbef8",
+        "sha256": "be204fdb770c63b6bfa6860c738404cc25fd5b0e44ad634c4e54c3971737440c",
+        "start": 325
+      },
+      "case": "axum/axum-05",
+      "newly_covered": [
+        336
+      ],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 63,
+        "path": "axum/src/routing/strip_prefix.rs",
+        "ref_id": "axum:v6:axum/src/routing/strip_prefix.rs:2729d1da075bf8",
+        "sha256": "a9aaa5f60793a91ba45460a5e47afc25fb922ced3e6ac5886221caf9bd972ed1",
+        "start": 47
+      }
+    },
+    {
+      "added": {
+        "end": 47,
+        "path": "axum/src/routing/url_params.rs",
+        "ref_id": "axum:v6:axum/src/routing/url_params.rs:f9a54a59fc69cb",
+        "sha256": "0561121b03e41c741e824f45775ccfe4ac5c4e7c5f840238ceb46d4781e71a83",
+        "start": 1
+      },
+      "case": "axum/axum-06",
+      "newly_covered": [
+        38
+      ],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 173,
+        "path": "axum/src/extract/rejection.rs",
+        "ref_id": "axum:v6:axum/src/extract/rejection.rs:006a9dc6992bc9",
+        "sha256": "db4e8296f4a37c29a571bfd4ef31c7f61b2d29eb192e50d06fe5b536d3a1b189",
+        "start": 102
+      }
+    },
+    {
+      "added": {
+        "end": 214,
+        "path": "axum/src/serve/listener.rs",
+        "ref_id": "axum:v6:axum/src/serve/listener.rs:dcaf6ccde417b7",
+        "sha256": "f4ca84dc2215c617ce5bfbf386cffa0ba890ead920fcb963c848d7a88805abdb",
+        "start": 138
+      },
+      "case": "axum/axum-08",
+      "newly_covered": [
+        143
+      ],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 137,
+        "path": "axum/src/serve/listener.rs",
+        "ref_id": "axum:v6:axum/src/serve/listener.rs:eac026de64f847",
+        "sha256": "16c0d398dbc5e4a8d4e4e7d9ba364ee2e2e4c0b0a9e56978f54815fb3be12a94",
+        "start": 75
+      }
+    },
+    {
+      "added": {
+        "end": 86,
+        "path": "axum/src/response/mod.rs",
+        "ref_id": "axum:v6:axum/src/response/mod.rs:0368ba90bc752f",
+        "sha256": "0623aa4780ca0fa09b2b9fde06082d694d89d19fde27c7701ee8d5eabe1b2423",
+        "start": 1
+      },
+      "case": "axum/axum-09",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 27,
+        "path": "axum/src/response/redirect.rs",
+        "ref_id": "axum:v6:axum/src/response/redirect.rs:da185eb8d3ca15",
+        "sha256": "b5bbfa2df3dd5ecfc0b0af25364be4dd69a358bde3fac07f81cdf2c51d55ddb4",
+        "start": 27
+      }
+    },
+    {
+      "added": {
+        "end": 144,
+        "path": "axum/src/extract/ws.rs",
+        "ref_id": "axum:v6:axum/src/extract/ws.rs:880d62703b23ae",
+        "sha256": "1506b3f24200e80fd8c2d40c58cbf51a98818a0f32d52aa35b9c19c992e5d3d8",
+        "start": 82
+      },
+      "case": "axum/axum-11",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 156,
+        "path": "axum/src/extract/ws.rs",
+        "ref_id": "axum:v6:axum/src/extract/ws.rs:5d3f2f1dd32c05",
+        "sha256": "c1247e09989ee2217c63f32fa064ec2ddefa285419f2509bbb7c4c84dc416520",
+        "start": 156
+      }
+    },
+    {
+      "added": {
+        "end": 317,
+        "path": "axum/src/middleware/from_fn.rs",
+        "ref_id": "axum:v6:axum/src/middleware/from_fn.rs:68749c83774253",
+        "sha256": "03f357dc57b920ddb67eaf2bab263e00fbbe2117e6622c90d221cf9693c62940",
+        "start": 274
+      },
+      "case": "axum/axum-12",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 74,
+        "path": "axum/src/middleware/map_request.rs",
+        "ref_id": "axum:v6:axum/src/middleware/map_request.rs:2a2832e91bc64a",
+        "sha256": "d14581e9db0166e6f8c9a8561ae4ae22584547aab7df692a549e93d21d1da15f",
+        "start": 1
+      }
+    },
+    {
+      "added": {
+        "end": 133,
+        "path": "axum-extra/src/json_lines.rs",
+        "ref_id": "axum_siblings:v6:axum-extra/src/json_lines.rs:7fcbecca95084a",
+        "sha256": "e26e5497b05082982394e48148c05e21df939239744d80b908891e4d44397dbd",
+        "start": 68
+      },
+      "case": "axum_siblings/siblings-01",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 112,
+        "path": "axum-core/src/body.rs",
+        "ref_id": "axum_siblings:v6:axum-core/src/body.rs:68c82be0242ca4",
+        "sha256": "f3caf48970db4847b223b1bdcb3f36fcb573a93214a71b5a0ff55643097cde23",
+        "start": 41
+      }
+    },
+    {
+      "added": {
+        "end": 229,
+        "path": "axum-core/src/extract/default_body_limit.rs",
+        "ref_id": "axum_siblings:v6:axum-core/src/extract/default_body_limit.rs:e095c68941bc72",
+        "sha256": "64afef89950775baa5d650269ea9d47d076b610ef6591428be10be4b5ede8586",
+        "start": 187
+      },
+      "case": "axum_siblings/siblings-02",
+      "newly_covered": [
+        225
+      ],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 186,
+        "path": "axum-core/src/extract/default_body_limit.rs",
+        "ref_id": "axum_siblings:v6:axum-core/src/extract/default_body_limit.rs:c0142e3c09b2ae",
+        "sha256": "8ff3d29a12c5fdd9e421682efefa01e8d89a8c10f48b0882a56f3c64a508a75b",
+        "start": 148
+      }
+    },
+    {
+      "added": {
+        "end": 301,
+        "path": "axum-extra/src/response/file_stream.rs",
+        "ref_id": "axum_siblings:v6:axum-extra/src/response/file_stream.rs:8474c791283fdf",
+        "sha256": "80d86b98532283aa16975d7d903d26c1d641fec64cf8a502efa32eae959ae40b",
+        "start": 267
+      },
+      "case": "axum_siblings/siblings-07",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 635,
+        "path": "axum-extra/src/response/file_stream.rs",
+        "ref_id": "axum_siblings:v6:axum-extra/src/response/file_stream.rs:806cfa7bd1a944",
+        "sha256": "c784570d67e562ae16fc0c9c040b87ab7353438fa558bc294eadf28ca3832fa4",
+        "start": 593
+      }
+    },
+    {
+      "added": {
+        "end": 105,
+        "path": "axum-extra/src/extract/json_deserializer.rs",
+        "ref_id": "axum_siblings:v6:axum-extra/src/extract/json_deserializer.rs:245c2ab94824ab",
+        "sha256": "3160616a9174e4c157fa9c99012d9512c1e03fd45867f3cc7c31f8cc97e56daa",
+        "start": 47
+      },
+      "case": "axum_siblings/siblings-10",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 231,
+        "path": "axum-extra/src/json_lines.rs",
+        "ref_id": "axum_siblings:v6:axum-extra/src/json_lines.rs:265ef0daf1195c",
+        "sha256": "99a86ff9886796c7869ba3e3aeea7b1867c18473a9fea497530913a7d6933e18",
+        "start": 176
+      }
+    },
+    {
+      "added": {
+        "end": 204,
+        "path": "axum-extra/src/extract/cookie/signed.rs",
+        "ref_id": "axum_siblings:v6:axum-extra/src/extract/cookie/signed.rs:49bc41c69c002b",
+        "sha256": "763207892c877c1c1f6db56d9e0b6dbe2c86c2208a6246354d16cd51734140b7",
+        "start": 165
+      },
+      "case": "axum_siblings/siblings-11",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 60,
+        "path": "axum-extra/src/extract/cookie/signed.rs",
+        "ref_id": "axum_siblings:v6:axum-extra/src/extract/cookie/signed.rs:f547ccaaf3fe10",
+        "sha256": "de8fc3b15a6f1caf68ab7bdf2f86e239faa7bd4347dc21fd856962940b3f96b8",
+        "start": 1
+      }
+    },
+    {
+      "added": {
+        "end": 114,
+        "path": "debug.go",
+        "ref_id": "gin:v6:debug.go:4409605e258b26",
+        "sha256": "3a53914fad2d79666701bc7da47ffefe1c147c7093eed43fc572851bfb9c6063",
+        "start": 72
+      },
+      "case": "gin/gin-01",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 244,
+        "path": "logger.go",
+        "ref_id": "gin:v6:logger.go:71b7a67426b027",
+        "sha256": "5950aefa0c138719fefb460eafb5bc485637d476b727f8b4adc38449e8e8a339",
+        "start": 207
+      }
+    },
+    {
+      "added": {
+        "end": 539,
+        "path": "gin.go",
+        "ref_id": "gin:v6:gin.go:1dc18003fb4f63",
+        "sha256": "3c9e8aa28315b47869da4573a930b8ab93d2e23592a1949717e821191a09cdfc",
+        "start": 469
+      },
+      "case": "gin/gin-02",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 584,
+        "path": "tree.go",
+        "ref_id": "gin:v6:tree.go:707b3dd13922c6",
+        "sha256": "d142cb2ffc2f7f8e258ecc6306d3a91fdb6d4eb8ba14585bffba3a8125de0bb2",
+        "start": 549
+      }
+    },
+    {
+      "added": {
+        "end": 100,
+        "path": "mode.go",
+        "ref_id": "gin:v6:mode.go:89f9846ccd3743",
+        "sha256": "97d25aa3f55c5971c2b53b9e351731f913717d9c2c027ae9578ea30518356137",
+        "start": 87
+      },
+      "case": "gin/gin-04",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 200,
+        "path": "binding/form_mapping.go",
+        "ref_id": "gin:v6:binding/form_mapping.go:83210e8a9bdbbf",
+        "sha256": "395887ea2ac30f588ad0cb00ccbc74c2e4e1a8a7563edb3d07e17085a49da64d",
+        "start": 145
+      }
+    },
+    {
+      "added": {
+        "end": 248,
+        "path": "context.go",
+        "ref_id": "gin:v6:context.go:3e6efef46c87e9",
+        "sha256": "46a4966eb90965a5756b5b90a62addebab76f1858b2dd413dbcfc53e250aed87",
+        "start": 203
+      },
+      "case": "gin/gin-05",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 154,
+        "path": "render/json.go",
+        "ref_id": "gin:v6:render/json.go:efa8f29678ea92",
+        "sha256": "28d2030727d2180b0a4dee8c22200a370430acbce26520cef49ff8e5f80024c8",
+        "start": 88
+      }
+    },
+    {
+      "added": {
+        "end": 112,
+        "path": "recovery.go",
+        "ref_id": "gin:v6:recovery.go:d48c504b24fb01",
+        "sha256": "aad2ea31b791aa20714d894df66b69923f43b7939f2b7c696f5f2e2df872f1a5",
+        "start": 53
+      },
+      "case": "gin/gin-06",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 159,
+        "path": "ginS/gins.go",
+        "ref_id": "gin:v6:ginS/gins.go:a85a7ae2c8125e",
+        "sha256": "9b79c6ccc01839b3142c16ce721aab6395897a0c82e5e34c4d6ace80426e263b",
+        "start": 121
+      }
+    },
+    {
+      "added": {
+        "end": 259,
+        "path": "routergroup.go",
+        "ref_id": "gin:v6:routergroup.go:64b18fc8ffbe67",
+        "sha256": "3aa317c2d8f37097fd8ad2970f5c5926cdf8206aabdd1e53d48ed0341bb386a4",
+        "start": 216
+      },
+      "case": "gin/gin-08",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 740,
+        "path": "tree.go",
+        "ref_id": "gin:v6:tree.go:96e4963e616656",
+        "sha256": "8ce54176e75cf1bf1d5b85aab6daa0fd536783386d79026a49c17bb1b577b95a",
+        "start": 709
+      }
+    },
+    {
+      "added": {
+        "end": 314,
+        "path": "logger.go",
+        "ref_id": "gin:v6:logger.go:25069de4e130dd",
+        "sha256": "a4293a1aa80f1f2b5bc5b177bf3fb66eefd6e5732fd59da84fd50162d0f6ad08",
+        "start": 245
+      },
+      "case": "gin/gin-12",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 200,
+        "path": "binding/form_mapping.go",
+        "ref_id": "gin:v6:binding/form_mapping.go:83210e8a9bdbbf",
+        "sha256": "395887ea2ac30f588ad0cb00ccbc74c2e4e1a8a7563edb3d07e17085a49da64d",
+        "start": 145
+      }
+    },
+    {
+      "added": {
+        "end": 62,
+        "path": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java",
+        "ref_id": "petclinic:v6:src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java:1027172d548b09",
+        "sha256": "ad156d18864ba620bb046710e425bd3a7050e14eeb849be55d4c6a7442ad5d82",
+        "start": 1
+      },
+      "case": "petclinic/petclinic-06",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 40,
+        "path": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+        "ref_id": "petclinic:v6:src/main/java/org/springframework/samples/petclinic/owner/VisitController.java:99244bf16df0a0",
+        "sha256": "8ff77b1d543abd5ce961ad7baff5b969e139d3c3d091b7e6146c0c5485fa29d7",
+        "start": 1
+      }
+    },
+    {
+      "added": {
+        "end": 314,
+        "path": "memory/embedded_runtime.py",
+        "ref_id": "proxy:v6:memory/embedded_runtime.py:30f285b3e8e7f4",
+        "sha256": "cfe2c1bc7fc6e1bcdd72c972abdcff48ae46eb21a06eb9b11cfe63257fcd5f4d",
+        "start": 287
+      },
+      "case": "proxy/code-02",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 57,
+        "path": "graphrag_core/indexing/shadow_admin.py",
+        "ref_id": "proxy:v6:graphrag_core/indexing/shadow_admin.py:5a2fa2c7862d93",
+        "sha256": "d125a3c7c3cf678f857a58fc599ce8ddcfde23010dbe20de4b077da62a1df790",
+        "start": 28
+      }
+    },
+    {
+      "added": {
+        "end": 163,
+        "path": "graphrag_core/indexing/watcher.py",
+        "ref_id": "proxy:v6:graphrag_core/indexing/watcher.py:fff57a6402c42d",
+        "sha256": "d0fbff794b93ff42dcfeddad22ef7b45541823d7abc253c30b23e5c33fa8cacc",
+        "start": 83
+      },
+      "case": "proxy/code-03",
+      "newly_covered": [
+        152
+      ],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 1846,
+        "path": "tools/brain/graph/overview.py",
+        "ref_id": "proxy:v6:tools/brain/graph/overview.py:47f64711a381e9",
+        "sha256": "d6fec312c28b0789e172d86432c662bde23b2eaa106f44c656bb6c5750be6045",
+        "start": 1811
+      }
+    },
+    {
+      "added": {
+        "end": 550,
+        "path": "tools/brain/docs/crawl.py",
+        "ref_id": "proxy:v6:tools/brain/docs/crawl.py:e315c8e60a133b",
+        "sha256": "5a607f4ec785329ab665c8e65132d0d40213d25ee3c4a483938747e448bd12bf",
+        "start": 505
+      },
+      "case": "proxy/code-07",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 46,
+        "path": "tools/brain/docs/indexer.py",
+        "ref_id": "proxy:v6:tools/brain/docs/indexer.py:0c74a6e9d0556a",
+        "sha256": "0af01b42f598a856ed1ec822e041d005ad60864f530cb24f71a7c51337d90ff4",
+        "start": 1
+      }
+    },
+    {
+      "added": {
+        "end": 103,
+        "path": "tools/brain/docs/admin.py",
+        "ref_id": "proxy:v6:tools/brain/docs/admin.py:f210b07de440c5",
+        "sha256": "6ea5ad40a31c1a0f691890bb97505b257902a57d74fdd73c9d4b35b214e8d4a4",
+        "start": 70
+      },
+      "case": "proxy/code-08",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 196,
+        "path": "tools/brain/docs/pipeline.py",
+        "ref_id": "proxy:v6:tools/brain/docs/pipeline.py:2bee25db09582d",
+        "sha256": "0813a23f7b8a0b5757e789a981be2bc97402c09b1507e451260fc8c16ab4fd47",
+        "start": 182
+      }
+    },
+    {
+      "added": {
+        "end": 49,
+        "path": "tools/brain/docs/research_evidence.py",
+        "ref_id": "proxy:v6:tools/brain/docs/research_evidence.py:1de61af57878e5",
+        "sha256": "1dcb4e09e0f1accfc391eadd384997547b122951e93a545204df67af447ccc6c",
+        "start": 1
+      },
+      "case": "proxy/code-09",
+      "newly_covered": [
+        42
+      ],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 364,
+        "path": "memory/retrieval_enrichment.py",
+        "ref_id": "proxy:v6:memory/retrieval_enrichment.py:f46bc273840b89",
+        "sha256": "159ab05c39de270dbdca4f5d763bc82f747dec1edccd95ded72cc62a1a469aa5",
+        "start": 352
+      }
+    },
+    {
+      "added": {
+        "end": 14,
+        "path": "memory/storage_config.py",
+        "ref_id": "proxy:v6:memory/storage_config.py:5e02d156260392",
+        "sha256": "b04a675966698bb53f18c62d6300c85222acc1ba545ba30810d80c28ff99c48f",
+        "start": 1
+      },
+      "case": "proxy/holdout-01",
+      "newly_covered": [
+        13
+      ],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 72,
+        "path": "graphrag_core/config.py",
+        "ref_id": "proxy:v6:graphrag_core/config.py:d02e9b29d954e8",
+        "sha256": "a04f0864b7bc970e65b2298c9a8c36b410e8ce4bc3e52ffd7354e751409a8b0d",
+        "start": 24
+      }
+    },
+    {
+      "added": {
+        "end": 352,
+        "path": "memory/embedded_runtime.py",
+        "ref_id": "proxy:v6:memory/embedded_runtime.py:6e9e8aef0c742a",
+        "sha256": "8d307b872aaf0be089a289856d084c89a7933bc5f2046d91220d558b2f9dd200",
+        "start": 314
+      },
+      "case": "proxy/holdout-02",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 163,
+        "path": "graphrag_core/indexing/watcher.py",
+        "ref_id": "proxy:v6:graphrag_core/indexing/watcher.py:fff57a6402c42d",
+        "sha256": "d0fbff794b93ff42dcfeddad22ef7b45541823d7abc253c30b23e5c33fa8cacc",
+        "start": 83
+      }
+    },
+    {
+      "added": {
+        "end": 101,
+        "path": "memory/task_provider.py",
+        "ref_id": "proxy:v6:memory/task_provider.py:8767303ba16c06",
+        "sha256": "464c42c6d32a69fc13115d24d1c2eccad2f03ffc2bcf4709a605b2eab6d01688",
+        "start": 69
+      },
+      "case": "proxy/holdout-05",
+      "newly_covered": [
+        76
+      ],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 271,
+        "path": "memory/task_registry.py",
+        "ref_id": "proxy:v6:memory/task_registry.py:00623456b1af31",
+        "sha256": "80108d1b6055a28baa72abbfda7a64fe7a1eff65ccc25024bf31c9806cdb04b2",
+        "start": 250
+      }
+    },
+    {
+      "added": {
+        "end": 187,
+        "path": "tools/brain/search/graph_query.py",
+        "ref_id": "proxy:v6:tools/brain/search/graph_query.py:7806178f18e7e0",
+        "sha256": "e9e6230ba69afc684548d32259a6ab0083e06a507bea58ba52387fc6ab0e140b",
+        "start": 160
+      },
+      "case": "proxy/holdout-09",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 3186,
+        "path": "tools/brain/code_intel/core.py",
+        "ref_id": "proxy:v6:tools/brain/code_intel/core.py:36449a91ecafa8",
+        "sha256": "c4d2477bf455f1173f11d94e2ad3d1970ace8ef7f075e4bce6e10593fda91b5f",
+        "start": 3165
+      }
+    },
+    {
+      "added": {
+        "end": 126,
+        "path": "tools/brain/search/summaries.py",
+        "ref_id": "proxy:v6:tools/brain/search/summaries.py:4184d0dbef25d6",
+        "sha256": "41624f0680e25d7800ee3fa25f36edfeada24fd62ee1760f1ddbad98140a6f2a",
+        "start": 63
+      },
+      "case": "proxy/holdout-10",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 374,
+        "path": "graphrag_core/indexing/embedded_relationships.py",
+        "ref_id": "proxy:v6:graphrag_core/indexing/embedded_relationships.py:c4f59705fc5450",
+        "sha256": "c80514782017d5ff8c71b17b6b8326e01ed580f22a54dde6c5b20c9d47acb6e3",
+        "start": 349
+      }
+    },
+    {
+      "added": {
+        "end": 169,
+        "path": "tools/brain/search/semantic.py",
+        "ref_id": "proxy:v6:tools/brain/search/semantic.py:17ee678ca8ecc9",
+        "sha256": "d86c436aa2cc993f3a230d2d0f33cf7b7f4b21dca6653f2813f5f50f3c10002f",
+        "start": 165
+      },
+      "case": "proxy/holdout-11",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 356,
+        "path": "graphrag_core/indexing/manifest.py",
+        "ref_id": "proxy:v6:graphrag_core/indexing/manifest.py:d7ec01fa4b45f0",
+        "sha256": "775adebc41f1627addcc7f05ff32297ccdb1c60c164be10887704db718ba942d",
+        "start": 312
+      }
+    },
+    {
+      "added": {
+        "end": 542,
+        "path": "pydantic_ai_slim/pydantic_ai/mcp.py",
+        "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/mcp.py:18b7329e9f12a3",
+        "sha256": "439b680fb5946d8f1399db7e980bfbc27c8bb8394a0d8270f1ead163b496d3cf",
+        "start": 499
+      },
+      "case": "pydantic/pydantic-03",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 289,
+        "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+        "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:0f6f5efe08c65b",
+        "sha256": "c9bc540a1086df3d68190c49c0ad041c2ae3e526518999e6d1fe2d8126e691bb",
+        "start": 283
+      }
+    },
+    {
+      "added": {
+        "end": 175,
+        "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+        "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/messages.py:d86dbfd9dcb39a",
+        "sha256": "6442ec825de7fa40104a3a864fb321bc060f4981443b8b15f95a2c7da2ab48a2",
+        "start": 133
+      },
+      "case": "pydantic/pydantic-05",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 173,
+        "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+        "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:02977838d9257f",
+        "sha256": "64757ed7e53604a2046dc6dc9515bf46a58dacd384d7472fe98bb7a1ffc80113",
+        "start": 172
+      }
+    },
+    {
+      "added": {
+        "end": 184,
+        "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+        "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/tool_manager.py:ee7a4135bca2f2",
+        "sha256": "4adeb7809e8d1eb9a0458b1e004dd9e13b34b1ea3a8568698a98d7226a713da4",
+        "start": 143
+      },
+      "case": "pydantic/pydantic-06",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 42,
+        "path": "pydantic_ai_slim/pydantic_ai/_function_schema.py",
+        "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_function_schema.py:f900b96ba1ce8d",
+        "sha256": "9b019b985aa2015db86aa78dea60f4746b980e882b7a158b11f35bc2d4030212",
+        "start": 1
+      }
+    },
+    {
+      "added": {
+        "end": 512,
+        "path": "pydantic_ai_slim/pydantic_ai/run.py",
+        "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/run.py:1670cb4e20c2f1",
+        "sha256": "e8a73ba8717fadb6e76b5e7c903d3c04383916069536bbec7d29353798ae7a13",
+        "start": 480
+      },
+      "case": "pydantic/pydantic-09",
+      "newly_covered": [
+        494
+      ],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 223,
+        "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+        "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_agent_graph.py:56fa88fc18b720",
+        "sha256": "434620b7e86790ef155cd2e942dca77d7ea239ab563930c0513b0de4dd41112d",
+        "start": 222
+      }
+    },
+    {
+      "added": {
+        "end": 687,
+        "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+        "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_output.py:c51f5550191c98",
+        "sha256": "65d74ea3755624220cc39d8d2f5ce1d0dd3515bb6ff864e37f2e49dd09695ebd",
+        "start": 633
+      },
+      "case": "pydantic/pydantic-12",
+      "newly_covered": [
+        677
+      ],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 633,
+        "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+        "ref_id": "pydantic:v6:pydantic_ai_slim/pydantic_ai/_output.py:519c5558c50bf1",
+        "sha256": "94637f202d34c2153509a7ec7c142e28442f336a9b6da6bf3549875a8d3f1296",
+        "start": 615
+      }
+    },
+    {
+      "added": {
+        "end": 162,
+        "path": "pydantic_graph/pydantic_graph/persistence/in_mem.py",
+        "ref_id": "pydantic_graph:v6:pydantic_graph/pydantic_graph/persistence/in_mem.py:e36b5ee78fe673",
+        "sha256": "f1a971aaf2af3330f99a856323c64d61fc2e4cc185aaeb5fbb6255894621794b",
+        "start": 121
+      },
+      "case": "pydantic_graph/graph-03",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 197,
+        "path": "pydantic_graph/pydantic_graph/persistence/__init__.py",
+        "ref_id": "pydantic_graph:v6:pydantic_graph/pydantic_graph/persistence/__init__.py:957ed32565d4c2",
+        "sha256": "831452c1e305b7226eca9260d39219baeeb46a58ef4cc423bab1493bf8381356",
+        "start": 152
+      }
+    },
+    {
+      "added": {
+        "end": 162,
+        "path": "pydantic_graph/pydantic_graph/persistence/in_mem.py",
+        "ref_id": "pydantic_graph:v6:pydantic_graph/pydantic_graph/persistence/in_mem.py:e36b5ee78fe673",
+        "sha256": "f1a971aaf2af3330f99a856323c64d61fc2e4cc185aaeb5fbb6255894621794b",
+        "start": 121
+      },
+      "case": "pydantic_graph/graph-06",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 87,
+        "path": "pydantic_graph/pydantic_graph/persistence/in_mem.py",
+        "ref_id": "pydantic_graph:v6:pydantic_graph/pydantic_graph/persistence/in_mem.py:d000fd7702d899",
+        "sha256": "952740e57be1028f44899c181f9d6da0c351ba2e8ae1ce74d4b7c898773d0652",
+        "start": 86
+      }
+    },
+    {
+      "added": {
+        "end": 234,
+        "path": "pydantic_graph/pydantic_graph/beta/decision.py",
+        "ref_id": "pydantic_graph:v6:pydantic_graph/pydantic_graph/beta/decision.py:dbe6eef517a572",
+        "sha256": "8fecfd883c4923e0d4e94ba531c1372ed5a733bc3a199169f4b1bd2c4c7c3368",
+        "start": 196
+      },
+      "case": "pydantic_graph/graph-10",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 39,
+        "path": "pydantic_graph/pydantic_graph/beta/decision.py",
+        "ref_id": "pydantic_graph:v6:pydantic_graph/pydantic_graph/beta/decision.py:c5194e089449f3",
+        "sha256": "45ccb89ce9118967c1beb120ecf51042d0246df34be855143b3bd9a9855ba1f0",
+        "start": 1
+      }
+    },
+    {
+      "added": {
+        "end": 693,
+        "path": "pydantic_ai_slim/pydantic_ai/models/bedrock.py",
+        "ref_id": "pydantic_models:v6:pydantic_ai_slim/pydantic_ai/models/bedrock.py:18d947309e1200",
+        "sha256": "ecc239de07a83a769b3246f1e7e2db4516bd7d43e74d646230c966b4681ee00d",
+        "start": 658
+      },
+      "case": "pydantic_models/models-03",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 1172,
+        "path": "pydantic_ai_slim/pydantic_ai/models/anthropic.py",
+        "ref_id": "pydantic_models:v6:pydantic_ai_slim/pydantic_ai/models/anthropic.py:1268ae36431fb1",
+        "sha256": "91391de0ead9573ffeb5b5ea454644adbacb6cd3e7c71415f9bf82f91b229507",
+        "start": 1130
+      }
+    },
+    {
+      "added": {
+        "end": 734,
+        "path": "pydantic_ai_slim/pydantic_ai/models/openai.py",
+        "ref_id": "pydantic_models:v6:pydantic_ai_slim/pydantic_ai/models/openai.py:9c298cc2e94eb3",
+        "sha256": "0ab4e56e1886405db368ab0aac5535555950130b435a2c278aa4c8a54a9a8b55",
+        "start": 699
+      },
+      "case": "pydantic_models/models-05",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 501,
+        "path": "pydantic_ai_slim/pydantic_ai/models/openai.py",
+        "ref_id": "pydantic_models:v6:pydantic_ai_slim/pydantic_ai/models/openai.py:0ffd840ea5ce26",
+        "sha256": "b9e8dacf4364c86d7b98e62f2b6d834598bd26b84f3acaf6ebcdeb16befcfed4",
+        "start": 467
+      }
+    },
+    {
+      "added": {
+        "end": 1947,
+        "path": "pydantic_ai_slim/pydantic_ai/models/openai.py",
+        "ref_id": "pydantic_models:v6:pydantic_ai_slim/pydantic_ai/models/openai.py:ef86fae77d1992",
+        "sha256": "abaf936955d9a443d9e9537d36ab9470c0649c3f8ea8f0494885d038abdd1c92",
+        "start": 1932
+      },
+      "case": "pydantic_models/models-06",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 888,
+        "path": "pydantic_ai_slim/pydantic_ai/models/openai.py",
+        "ref_id": "pydantic_models:v6:pydantic_ai_slim/pydantic_ai/models/openai.py:b98148cf0cb794",
+        "sha256": "a4456dac27f253e49b92bb0d4fdeff303bb775d864422cb94440137ee69a95da",
+        "start": 862
+      }
+    },
+    {
+      "added": {
+        "end": 786,
+        "path": "pydantic_ai_slim/pydantic_ai/models/xai.py",
+        "ref_id": "pydantic_models:v6:pydantic_ai_slim/pydantic_ai/models/xai.py:1aedf7dcf7c909",
+        "sha256": "d0c4dbb97146ed591c96b7f7eb441d048460a1da8447e7ca3dfdfb948052ac2a",
+        "start": 749
+      },
+      "case": "pydantic_models/models-07",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 28,
+        "path": "pydantic_ai_slim/pydantic_ai/models/mcp_sampling.py",
+        "ref_id": "pydantic_models:v6:pydantic_ai_slim/pydantic_ai/models/mcp_sampling.py:e07ef108270676",
+        "sha256": "3ad32ab9f7c1f09d63a88253b7bc59e8cc2668c235a287681abeb57ae2b8ed52",
+        "start": 28
+      }
+    },
+    {
+      "added": {
+        "end": 129,
+        "path": "pydantic_ai_slim/pydantic_ai/models/test.py",
+        "ref_id": "pydantic_models:v6:pydantic_ai_slim/pydantic_ai/models/test.py:a8c7d33962a8b2",
+        "sha256": "46e372c4e58a92055f6dbd8b48ecb15f4ab7dc323cf8eb9c678c83546fbd6ff4",
+        "start": 93
+      },
+      "case": "pydantic_models/models-08",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 489,
+        "path": "pydantic_ai_slim/pydantic_ai/models/bedrock.py",
+        "ref_id": "pydantic_models:v6:pydantic_ai_slim/pydantic_ai/models/bedrock.py:418d6b98185907",
+        "sha256": "3a62314d66d02c617a3eba00287910db44c97f56c6bafeb902c0a4f01ef9a241",
+        "start": 463
+      }
+    },
+    {
+      "added": {
+        "end": 1203,
+        "path": "pydantic_ai_slim/pydantic_ai/models/bedrock.py",
+        "ref_id": "pydantic_models:v6:pydantic_ai_slim/pydantic_ai/models/bedrock.py:bead2497321876",
+        "sha256": "5293fc85f75773b59cb490df9c8c4ea444624887fc2358a92c96c70c58803df7",
+        "start": 1186
+      },
+      "case": "pydantic_models/models-10",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 194,
+        "path": "pydantic_ai_slim/pydantic_ai/models/fallback.py",
+        "ref_id": "pydantic_models:v6:pydantic_ai_slim/pydantic_ai/models/fallback.py:0212f4850caf85",
+        "sha256": "f3c80eb109f7793220fa42a97bf0ac9e8294736244364981b49207c604364668",
+        "start": 145
+      }
+    },
+    {
+      "added": {
+        "end": 721,
+        "path": "crates/uv-client/src/cached_client.rs",
+        "ref_id": "uv_client:v6:crates/uv-client/src/cached_client.rs:f786c32a3f4e3e",
+        "sha256": "7e73a3c43237f08de3ed0fc8e1639d98acfa27f512a15789bd77e76afb99790e",
+        "start": 682
+      },
+      "case": "uv_client/uv-02",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 1270,
+        "path": "crates/uv-client/src/base_client.rs",
+        "ref_id": "uv_client:v6:crates/uv-client/src/base_client.rs:d938dacafe0490",
+        "sha256": "b2d5f55c5833f52f16e29e12e32e5ff7c12c9a8cdc935cd20c05296f2a4c65e5",
+        "start": 1240
+      }
+    },
+    {
+      "added": {
+        "end": 959,
+        "path": "crates/uv-client/src/registry_client.rs",
+        "ref_id": "uv_client:v6:crates/uv-client/src/registry_client.rs:44d19a1ee0a0b8",
+        "sha256": "7697f3b7b9c2f4bcf5bd184cb3e3427cdee85a714d5f2cfd6f18efa1bf23bd09",
+        "start": 912
+      },
+      "case": "uv_client/uv-03",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 1082,
+        "path": "crates/uv-client/src/registry_client.rs",
+        "ref_id": "uv_client:v6:crates/uv-client/src/registry_client.rs:d914dccfb6291d",
+        "sha256": "9618876c17b53041cddc2b77371c3638abb85a0758a686dd0eceb423c118839a",
+        "start": 1081
+      }
+    },
+    {
+      "added": {
+        "end": 575,
+        "path": "crates/uv-client/src/base_client.rs",
+        "ref_id": "uv_client:v6:crates/uv-client/src/base_client.rs:1c78bf1498715d",
+        "sha256": "4e0b8a1f179266d86357baa903c98b1cbfb3ece53f3c637d10486643898da411",
+        "start": 521
+      },
+      "case": "uv_client/uv-04",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 152,
+        "path": "crates/uv-client/src/linehaul.rs",
+        "ref_id": "uv_client:v6:crates/uv-client/src/linehaul.rs:2adc523e148b78",
+        "sha256": "59aa9bb0175a9414ef41045567b7d66c70c7d158a638450323637e37469b576b",
+        "start": 127
+      }
+    },
+    {
+      "added": {
+        "end": 175,
+        "path": "crates/uv-client/src/html.rs",
+        "ref_id": "uv_client:v6:crates/uv-client/src/html.rs:e13e131a47ffb8",
+        "sha256": "86774ea3ceb30f0392115248e1175def59601f8e604963f6f58eaf6270c80d33",
+        "start": 161
+      },
+      "case": "uv_client/uv-06",
+      "newly_covered": [],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 56,
+        "path": "crates/uv-client/src/flat_index.rs",
+        "ref_id": "uv_client:v6:crates/uv-client/src/flat_index.rs:870097f3c57458",
+        "sha256": "06cffa27d65391ef0c31f58b6a3a0838cb5ff0f622e3f127cf46a3a81a6f3937",
+        "start": 1
+      }
+    },
+    {
+      "added": {
+        "end": 658,
+        "path": "crates/uv-client/src/cached_client.rs",
+        "ref_id": "uv_client:v6:crates/uv-client/src/cached_client.rs:2f4cc7b365accb",
+        "sha256": "7f205a0b754676aee04c38b7c7f8aeae9cc8564f218e2fe5ec48296d8c514038",
+        "start": 605
+      },
+      "case": "uv_client/uv-12",
+      "newly_covered": [
+        639
+      ],
+      "no_longer_covered": [],
+      "removed": {
+        "end": 677,
+        "path": "crates/uv-client/src/error.rs",
+        "ref_id": "uv_client:v6:crates/uv-client/src/error.rs:b56877bbc3f9a2",
+        "sha256": "3cb0489f1275adb28beafd7aa125586be043e5057cc495a5dafcb3945527d893",
+        "start": 617
+      }
+    }
+  ],
+  "combined": {
+    "controls": {
+      "active": 0,
+      "modes": {
+        "anchored": {
+          "complete": 27,
+          "hits": 27
+        },
+        "baseline": {
+          "complete": 27,
+          "hits": 27
+        },
+        "multipart": {
+          "complete": 27,
+          "hits": 27
+        },
+        "pool": {
+          "complete": 28,
+          "hits": 28
+        },
+        "previous": {
+          "complete": 27,
+          "hits": 27
+        },
+        "text": {
+          "complete": 25,
+          "hits": 25
+        },
+        "vector": {
+          "complete": 20,
+          "hits": 20
+        },
+        "wide_head": {
+          "complete": 26,
+          "hits": 26
+        },
+        "wide_ranked": {
+          "complete": 27,
+          "hits": 27
+        }
+      },
+      "questions": 28,
+      "targets": 28,
+      "vs_baseline": {
+        "churn": {
+          "added": 0,
+          "removed": 0,
+          "retained": 140,
+          "retained_slots_by_question": {
+            "5": 28
+          }
+        },
+        "leader_changed": [],
+        "order_changed": [],
+        "questions_gained": [],
+        "questions_lost": [],
+        "targets_gained": [],
+        "targets_lost": []
+      },
+      "vs_previous": {
+        "churn": {
+          "added": 0,
+          "removed": 0,
+          "retained": 140,
+          "retained_slots_by_question": {
+            "5": 28
+          }
+        },
+        "leader_changed": [],
+        "order_changed": [],
+        "questions_gained": [],
+        "questions_lost": [],
+        "targets_gained": [],
+        "targets_lost": []
+      }
+    },
+    "multipart": {
+      "active": 121,
+      "modes": {
+        "anchored": {
+          "complete": 88,
+          "hits": 208
+        },
+        "baseline": {
+          "complete": 72,
+          "hits": 191
+        },
+        "multipart": {
+          "complete": 100,
+          "hits": 221
+        },
+        "pool": {
+          "complete": 119,
+          "hits": 241
+        },
+        "previous": {
+          "complete": 89,
+          "hits": 210
+        },
+        "text": {
+          "complete": 72,
+          "hits": 186
+        },
+        "vector": {
+          "complete": 60,
+          "hits": 166
+        },
+        "wide_head": {
+          "complete": 77,
+          "hits": 192
+        },
+        "wide_ranked": {
+          "complete": 87,
+          "hits": 205
+        }
+      },
+      "questions": 121,
+      "targets": 243,
+      "vs_baseline": {
+        "churn": {
+          "added": 94,
+          "removed": 94,
+          "retained": 511,
+          "retained_slots_by_question": {
+            "3": 10,
+            "4": 74,
+            "5": 37
+          }
+        },
+        "leader_changed": [],
+        "order_changed": [
+          "axum/axum-01",
+          "axum/axum-02",
+          "axum/axum-04",
+          "axum/axum-05",
+          "axum/axum-06",
+          "axum/axum-07",
+          "axum/axum-08",
+          "axum/axum-09",
+          "axum/axum-11",
+          "axum/axum-12",
+          "axum_siblings/siblings-01",
+          "axum_siblings/siblings-02",
+          "axum_siblings/siblings-07",
+          "axum_siblings/siblings-10",
+          "axum_siblings/siblings-11",
+          "gin/gin-01",
+          "gin/gin-02",
+          "gin/gin-03",
+          "gin/gin-04",
+          "gin/gin-05",
+          "gin/gin-06",
+          "gin/gin-07",
+          "gin/gin-08",
+          "gin/gin-10",
+          "gin/gin-12",
+          "petclinic/petclinic-01",
+          "petclinic/petclinic-06",
+          "petclinic/petclinic-11",
+          "proxy/code-02",
+          "proxy/code-03",
+          "proxy/code-04",
+          "proxy/code-05",
+          "proxy/code-07",
+          "proxy/code-08",
+          "proxy/code-09",
+          "proxy/code-10",
+          "proxy/code-12",
+          "proxy/code-13",
+          "proxy/holdout-01",
+          "proxy/holdout-02",
+          "proxy/holdout-03",
+          "proxy/holdout-04",
+          "proxy/holdout-05",
+          "proxy/holdout-06",
+          "proxy/holdout-09",
+          "proxy/holdout-10",
+          "proxy/holdout-11",
+          "proxy/holdout-12",
+          "pydantic/pydantic-02",
+          "pydantic/pydantic-03",
+          "pydantic/pydantic-05",
+          "pydantic/pydantic-06",
+          "pydantic/pydantic-09",
+          "pydantic/pydantic-11",
+          "pydantic/pydantic-12",
+          "pydantic_graph/graph-02",
+          "pydantic_graph/graph-03",
+          "pydantic_graph/graph-04",
+          "pydantic_graph/graph-05",
+          "pydantic_graph/graph-06",
+          "pydantic_graph/graph-07",
+          "pydantic_graph/graph-08",
+          "pydantic_graph/graph-09",
+          "pydantic_graph/graph-10",
+          "pydantic_graph/graph-11",
+          "pydantic_graph/graph-12",
+          "pydantic_models/models-03",
+          "pydantic_models/models-05",
+          "pydantic_models/models-06",
+          "pydantic_models/models-07",
+          "pydantic_models/models-08",
+          "pydantic_models/models-10",
+          "pydantic_models/models-11",
+          "pydantic_models/models-12",
+          "uv_client/uv-02",
+          "uv_client/uv-03",
+          "uv_client/uv-04",
+          "uv_client/uv-05",
+          "uv_client/uv-06",
+          "uv_client/uv-07",
+          "uv_client/uv-08",
+          "uv_client/uv-09",
+          "uv_client/uv-10",
+          "uv_client/uv-12"
+        ],
+        "questions_gained": [
+          "axum/axum-01",
+          "axum/axum-05",
+          "axum/axum-06",
+          "axum/axum-08",
+          "axum_siblings/siblings-02",
+          "gin/gin-03",
+          "gin/gin-10",
+          "petclinic/petclinic-01",
+          "proxy/code-03",
+          "proxy/code-04",
+          "proxy/code-05",
+          "proxy/code-09",
+          "proxy/code-10",
+          "proxy/code-12",
+          "proxy/holdout-01",
+          "proxy/holdout-04",
+          "proxy/holdout-05",
+          "proxy/holdout-12",
+          "pydantic/pydantic-02",
+          "pydantic/pydantic-03",
+          "pydantic/pydantic-09",
+          "pydantic/pydantic-12",
+          "pydantic_graph/graph-05",
+          "pydantic_graph/graph-08",
+          "pydantic_graph/graph-12",
+          "pydantic_models/models-11",
+          "uv_client/uv-07",
+          "uv_client/uv-12"
+        ],
+        "questions_lost": [],
+        "targets_gained": [
+          "axum/axum-01@axum/src/json.rs:145",
+          "axum/axum-05@axum/src/routing/path_router.rs:336",
+          "axum/axum-06@axum/src/routing/url_params.rs:38",
+          "axum/axum-08@axum/src/serve/listener.rs:143",
+          "axum/axum-12@axum/src/middleware/from_fn.rs:345",
+          "axum_siblings/siblings-02@axum-core/src/extract/default_body_limit.rs:225",
+          "gin/gin-03@context.go:192",
+          "gin/gin-10@mode.go:82",
+          "petclinic/petclinic-01@src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java:48",
+          "proxy/code-03@graphrag_core/indexing/watcher.py:152",
+          "proxy/code-04@graphrag_core/indexing/manifest.py:257",
+          "proxy/code-05@graphrag_core/indexing/embedded_symbols.py:41",
+          "proxy/code-09@tools/brain/docs/research_evidence.py:42",
+          "proxy/code-10@tools/brain/code_intel/file_describe.py:124",
+          "proxy/code-12@graphrag_core/indexing/shadow_admin.py:23",
+          "proxy/holdout-01@memory/storage_config.py:13",
+          "proxy/holdout-04@memory/task_dispatch.py:54",
+          "proxy/holdout-05@memory/task_provider.py:76",
+          "proxy/holdout-12@tools/brain/search/duplication_helpers.py:283",
+          "pydantic/pydantic-02@pydantic_ai_slim/pydantic_ai/_run_context.py:110",
+          "pydantic/pydantic-03@pydantic_ai_slim/pydantic_ai/_template.py:87",
+          "pydantic/pydantic-09@pydantic_ai_slim/pydantic_ai/run.py:494",
+          "pydantic/pydantic-12@pydantic_ai_slim/pydantic_ai/_output.py:677",
+          "pydantic_graph/graph-02@pydantic_graph/pydantic_graph/graph.py:515",
+          "pydantic_graph/graph-05@pydantic_graph/pydantic_graph/persistence/__init__.py:205",
+          "pydantic_graph/graph-08@pydantic_graph/pydantic_graph/beta/join.py:146",
+          "pydantic_graph/graph-12@pydantic_graph/pydantic_graph/beta/graph_builder.py:1015",
+          "pydantic_models/models-11@pydantic_ai_slim/pydantic_ai/models/mistral.py:342",
+          "uv_client/uv-07@crates/uv-client/src/flat_index.rs:149",
+          "uv_client/uv-12@crates/uv-client/src/cached_client.rs:639"
+        ],
+        "targets_lost": []
+      },
+      "vs_previous": {
+        "churn": {
+          "added": 52,
+          "removed": 52,
+          "retained": 553,
+          "retained_slots_by_question": {
+            "4": 52,
+            "5": 69
+          }
+        },
+        "leader_changed": [],
+        "order_changed": [
+          "axum/axum-01",
+          "axum/axum-02",
+          "axum/axum-04",
+          "axum/axum-05",
+          "axum/axum-06",
+          "axum/axum-08",
+          "axum/axum-09",
+          "axum/axum-11",
+          "axum/axum-12",
+          "axum_siblings/siblings-01",
+          "axum_siblings/siblings-02",
+          "axum_siblings/siblings-07",
+          "axum_siblings/siblings-10",
+          "axum_siblings/siblings-11",
+          "gin/gin-01",
+          "gin/gin-02",
+          "gin/gin-04",
+          "gin/gin-05",
+          "gin/gin-06",
+          "gin/gin-08",
+          "gin/gin-12",
+          "petclinic/petclinic-06",
+          "proxy/code-02",
+          "proxy/code-03",
+          "proxy/code-07",
+          "proxy/code-08",
+          "proxy/code-09",
+          "proxy/holdout-01",
+          "proxy/holdout-02",
+          "proxy/holdout-05",
+          "proxy/holdout-09",
+          "proxy/holdout-10",
+          "proxy/holdout-11",
+          "pydantic/pydantic-03",
+          "pydantic/pydantic-05",
+          "pydantic/pydantic-06",
+          "pydantic/pydantic-09",
+          "pydantic/pydantic-12",
+          "pydantic_graph/graph-03",
+          "pydantic_graph/graph-06",
+          "pydantic_graph/graph-10",
+          "pydantic_models/models-03",
+          "pydantic_models/models-05",
+          "pydantic_models/models-06",
+          "pydantic_models/models-07",
+          "pydantic_models/models-08",
+          "pydantic_models/models-10",
+          "uv_client/uv-02",
+          "uv_client/uv-03",
+          "uv_client/uv-04",
+          "uv_client/uv-06",
+          "uv_client/uv-12"
+        ],
+        "questions_gained": [
+          "axum/axum-05",
+          "axum/axum-06",
+          "axum/axum-08",
+          "axum_siblings/siblings-02",
+          "proxy/code-03",
+          "proxy/code-09",
+          "proxy/holdout-01",
+          "proxy/holdout-05",
+          "pydantic/pydantic-09",
+          "pydantic/pydantic-12",
+          "uv_client/uv-12"
+        ],
+        "questions_lost": [],
+        "targets_gained": [
+          "axum/axum-05@axum/src/routing/path_router.rs:336",
+          "axum/axum-06@axum/src/routing/url_params.rs:38",
+          "axum/axum-08@axum/src/serve/listener.rs:143",
+          "axum_siblings/siblings-02@axum-core/src/extract/default_body_limit.rs:225",
+          "proxy/code-03@graphrag_core/indexing/watcher.py:152",
+          "proxy/code-09@tools/brain/docs/research_evidence.py:42",
+          "proxy/holdout-01@memory/storage_config.py:13",
+          "proxy/holdout-05@memory/task_provider.py:76",
+          "pydantic/pydantic-09@pydantic_ai_slim/pydantic_ai/run.py:494",
+          "pydantic/pydantic-12@pydantic_ai_slim/pydantic_ai/_output.py:677",
+          "uv_client/uv-12@crates/uv-client/src/cached_client.rs:639"
+        ],
+        "targets_lost": []
+      }
+    }
+  },
+  "fresh": {
+    "controls": {
+      "active": 0,
+      "modes": {
+        "anchored": {
+          "complete": 6,
+          "hits": 6
+        },
+        "baseline": {
+          "complete": 6,
+          "hits": 6
+        },
+        "multipart": {
+          "complete": 6,
+          "hits": 6
+        },
+        "pool": {
+          "complete": 6,
+          "hits": 6
+        },
+        "previous": {
+          "complete": 6,
+          "hits": 6
+        },
+        "text": {
+          "complete": 6,
+          "hits": 6
+        },
+        "vector": {
+          "complete": 3,
+          "hits": 3
+        },
+        "wide_head": {
+          "complete": 5,
+          "hits": 5
+        },
+        "wide_ranked": {
+          "complete": 6,
+          "hits": 6
+        }
+      },
+      "questions": 6,
+      "targets": 6,
+      "vs_baseline": {
+        "churn": {
+          "added": 0,
+          "removed": 0,
+          "retained": 30,
+          "retained_slots_by_question": {
+            "5": 6
+          }
+        },
+        "leader_changed": [],
+        "order_changed": [],
+        "questions_gained": [],
+        "questions_lost": [],
+        "targets_gained": [],
+        "targets_lost": []
+      },
+      "vs_previous": {
+        "churn": {
+          "added": 0,
+          "removed": 0,
+          "retained": 30,
+          "retained_slots_by_question": {
+            "5": 6
+          }
+        },
+        "leader_changed": [],
+        "order_changed": [],
+        "questions_gained": [],
+        "questions_lost": [],
+        "targets_gained": [],
+        "targets_lost": []
+      }
+    },
+    "multipart": {
+      "active": 24,
+      "modes": {
+        "anchored": {
+          "complete": 14,
+          "hits": 38
+        },
+        "baseline": {
+          "complete": 10,
+          "hits": 33
+        },
+        "multipart": {
+          "complete": 15,
+          "hits": 39
+        },
+        "pool": {
+          "complete": 24,
+          "hits": 48
+        },
+        "previous": {
+          "complete": 14,
+          "hits": 38
+        },
+        "text": {
+          "complete": 13,
+          "hits": 36
+        },
+        "vector": {
+          "complete": 6,
+          "hits": 27
+        },
+        "wide_head": {
+          "complete": 12,
+          "hits": 36
+        },
+        "wide_ranked": {
+          "complete": 14,
+          "hits": 38
+        }
+      },
+      "questions": 24,
+      "targets": 48,
+      "vs_baseline": {
+        "churn": {
+          "added": 23,
+          "removed": 23,
+          "retained": 97,
+          "retained_slots_by_question": {
+            "3": 2,
+            "4": 19,
+            "5": 3
+          }
+        },
+        "leader_changed": [],
+        "order_changed": [
+          "pydantic_graph/graph-02",
+          "pydantic_graph/graph-03",
+          "pydantic_graph/graph-04",
+          "pydantic_graph/graph-05",
+          "pydantic_graph/graph-06",
+          "pydantic_graph/graph-07",
+          "pydantic_graph/graph-08",
+          "pydantic_graph/graph-09",
+          "pydantic_graph/graph-10",
+          "pydantic_graph/graph-11",
+          "pydantic_graph/graph-12",
+          "uv_client/uv-02",
+          "uv_client/uv-03",
+          "uv_client/uv-04",
+          "uv_client/uv-05",
+          "uv_client/uv-06",
+          "uv_client/uv-07",
+          "uv_client/uv-08",
+          "uv_client/uv-09",
+          "uv_client/uv-10",
+          "uv_client/uv-12"
+        ],
+        "questions_gained": [
+          "pydantic_graph/graph-05",
+          "pydantic_graph/graph-08",
+          "pydantic_graph/graph-12",
+          "uv_client/uv-07",
+          "uv_client/uv-12"
+        ],
+        "questions_lost": [],
+        "targets_gained": [
+          "pydantic_graph/graph-02@pydantic_graph/pydantic_graph/graph.py:515",
+          "pydantic_graph/graph-05@pydantic_graph/pydantic_graph/persistence/__init__.py:205",
+          "pydantic_graph/graph-08@pydantic_graph/pydantic_graph/beta/join.py:146",
+          "pydantic_graph/graph-12@pydantic_graph/pydantic_graph/beta/graph_builder.py:1015",
+          "uv_client/uv-07@crates/uv-client/src/flat_index.rs:149",
+          "uv_client/uv-12@crates/uv-client/src/cached_client.rs:639"
+        ],
+        "targets_lost": []
+      },
+      "vs_previous": {
+        "churn": {
+          "added": 8,
+          "removed": 8,
+          "retained": 112,
+          "retained_slots_by_question": {
+            "4": 8,
+            "5": 16
+          }
+        },
+        "leader_changed": [],
+        "order_changed": [
+          "pydantic_graph/graph-03",
+          "pydantic_graph/graph-06",
+          "pydantic_graph/graph-10",
+          "uv_client/uv-02",
+          "uv_client/uv-03",
+          "uv_client/uv-04",
+          "uv_client/uv-06",
+          "uv_client/uv-12"
+        ],
+        "questions_gained": [
+          "uv_client/uv-12"
+        ],
+        "questions_lost": [],
+        "targets_gained": [
+          "uv_client/uv-12@crates/uv-client/src/cached_client.rs:639"
+        ],
+        "targets_lost": []
+      }
+    }
+  },
+  "original": {
+    "controls": {
+      "active": 0,
+      "modes": {
+        "anchored": {
+          "complete": 21,
+          "hits": 21
+        },
+        "baseline": {
+          "complete": 21,
+          "hits": 21
+        },
+        "multipart": {
+          "complete": 21,
+          "hits": 21
+        },
+        "pool": {
+          "complete": 22,
+          "hits": 22
+        },
+        "previous": {
+          "complete": 21,
+          "hits": 21
+        },
+        "text": {
+          "complete": 19,
+          "hits": 19
+        },
+        "vector": {
+          "complete": 17,
+          "hits": 17
+        },
+        "wide_head": {
+          "complete": 21,
+          "hits": 21
+        },
+        "wide_ranked": {
+          "complete": 21,
+          "hits": 21
+        }
+      },
+      "questions": 22,
+      "targets": 22,
+      "vs_baseline": {
+        "churn": {
+          "added": 0,
+          "removed": 0,
+          "retained": 110,
+          "retained_slots_by_question": {
+            "5": 22
+          }
+        },
+        "leader_changed": [],
+        "order_changed": [],
+        "questions_gained": [],
+        "questions_lost": [],
+        "targets_gained": [],
+        "targets_lost": []
+      },
+      "vs_previous": {
+        "churn": {
+          "added": 0,
+          "removed": 0,
+          "retained": 110,
+          "retained_slots_by_question": {
+            "5": 22
+          }
+        },
+        "leader_changed": [],
+        "order_changed": [],
+        "questions_gained": [],
+        "questions_lost": [],
+        "targets_gained": [],
+        "targets_lost": []
+      }
+    },
+    "multipart": {
+      "active": 97,
+      "modes": {
+        "anchored": {
+          "complete": 74,
+          "hits": 170
+        },
+        "baseline": {
+          "complete": 62,
+          "hits": 158
+        },
+        "multipart": {
+          "complete": 85,
+          "hits": 182
+        },
+        "pool": {
+          "complete": 95,
+          "hits": 193
+        },
+        "previous": {
+          "complete": 75,
+          "hits": 172
+        },
+        "text": {
+          "complete": 59,
+          "hits": 150
+        },
+        "vector": {
+          "complete": 54,
+          "hits": 139
+        },
+        "wide_head": {
+          "complete": 65,
+          "hits": 156
+        },
+        "wide_ranked": {
+          "complete": 73,
+          "hits": 167
+        }
+      },
+      "questions": 97,
+      "targets": 195,
+      "vs_baseline": {
+        "churn": {
+          "added": 71,
+          "removed": 71,
+          "retained": 414,
+          "retained_slots_by_question": {
+            "3": 8,
+            "4": 55,
+            "5": 34
+          }
+        },
+        "leader_changed": [],
+        "order_changed": [
+          "axum/axum-01",
+          "axum/axum-02",
+          "axum/axum-04",
+          "axum/axum-05",
+          "axum/axum-06",
+          "axum/axum-07",
+          "axum/axum-08",
+          "axum/axum-09",
+          "axum/axum-11",
+          "axum/axum-12",
+          "axum_siblings/siblings-01",
+          "axum_siblings/siblings-02",
+          "axum_siblings/siblings-07",
+          "axum_siblings/siblings-10",
+          "axum_siblings/siblings-11",
+          "gin/gin-01",
+          "gin/gin-02",
+          "gin/gin-03",
+          "gin/gin-04",
+          "gin/gin-05",
+          "gin/gin-06",
+          "gin/gin-07",
+          "gin/gin-08",
+          "gin/gin-10",
+          "gin/gin-12",
+          "petclinic/petclinic-01",
+          "petclinic/petclinic-06",
+          "petclinic/petclinic-11",
+          "proxy/code-02",
+          "proxy/code-03",
+          "proxy/code-04",
+          "proxy/code-05",
+          "proxy/code-07",
+          "proxy/code-08",
+          "proxy/code-09",
+          "proxy/code-10",
+          "proxy/code-12",
+          "proxy/code-13",
+          "proxy/holdout-01",
+          "proxy/holdout-02",
+          "proxy/holdout-03",
+          "proxy/holdout-04",
+          "proxy/holdout-05",
+          "proxy/holdout-06",
+          "proxy/holdout-09",
+          "proxy/holdout-10",
+          "proxy/holdout-11",
+          "proxy/holdout-12",
+          "pydantic/pydantic-02",
+          "pydantic/pydantic-03",
+          "pydantic/pydantic-05",
+          "pydantic/pydantic-06",
+          "pydantic/pydantic-09",
+          "pydantic/pydantic-11",
+          "pydantic/pydantic-12",
+          "pydantic_models/models-03",
+          "pydantic_models/models-05",
+          "pydantic_models/models-06",
+          "pydantic_models/models-07",
+          "pydantic_models/models-08",
+          "pydantic_models/models-10",
+          "pydantic_models/models-11",
+          "pydantic_models/models-12"
+        ],
+        "questions_gained": [
+          "axum/axum-01",
+          "axum/axum-05",
+          "axum/axum-06",
+          "axum/axum-08",
+          "axum_siblings/siblings-02",
+          "gin/gin-03",
+          "gin/gin-10",
+          "petclinic/petclinic-01",
+          "proxy/code-03",
+          "proxy/code-04",
+          "proxy/code-05",
+          "proxy/code-09",
+          "proxy/code-10",
+          "proxy/code-12",
+          "proxy/holdout-01",
+          "proxy/holdout-04",
+          "proxy/holdout-05",
+          "proxy/holdout-12",
+          "pydantic/pydantic-02",
+          "pydantic/pydantic-03",
+          "pydantic/pydantic-09",
+          "pydantic/pydantic-12",
+          "pydantic_models/models-11"
+        ],
+        "questions_lost": [],
+        "targets_gained": [
+          "axum/axum-01@axum/src/json.rs:145",
+          "axum/axum-05@axum/src/routing/path_router.rs:336",
+          "axum/axum-06@axum/src/routing/url_params.rs:38",
+          "axum/axum-08@axum/src/serve/listener.rs:143",
+          "axum/axum-12@axum/src/middleware/from_fn.rs:345",
+          "axum_siblings/siblings-02@axum-core/src/extract/default_body_limit.rs:225",
+          "gin/gin-03@context.go:192",
+          "gin/gin-10@mode.go:82",
+          "petclinic/petclinic-01@src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java:48",
+          "proxy/code-03@graphrag_core/indexing/watcher.py:152",
+          "proxy/code-04@graphrag_core/indexing/manifest.py:257",
+          "proxy/code-05@graphrag_core/indexing/embedded_symbols.py:41",
+          "proxy/code-09@tools/brain/docs/research_evidence.py:42",
+          "proxy/code-10@tools/brain/code_intel/file_describe.py:124",
+          "proxy/code-12@graphrag_core/indexing/shadow_admin.py:23",
+          "proxy/holdout-01@memory/storage_config.py:13",
+          "proxy/holdout-04@memory/task_dispatch.py:54",
+          "proxy/holdout-05@memory/task_provider.py:76",
+          "proxy/holdout-12@tools/brain/search/duplication_helpers.py:283",
+          "pydantic/pydantic-02@pydantic_ai_slim/pydantic_ai/_run_context.py:110",
+          "pydantic/pydantic-03@pydantic_ai_slim/pydantic_ai/_template.py:87",
+          "pydantic/pydantic-09@pydantic_ai_slim/pydantic_ai/run.py:494",
+          "pydantic/pydantic-12@pydantic_ai_slim/pydantic_ai/_output.py:677",
+          "pydantic_models/models-11@pydantic_ai_slim/pydantic_ai/models/mistral.py:342"
+        ],
+        "targets_lost": []
+      },
+      "vs_previous": {
+        "churn": {
+          "added": 44,
+          "removed": 44,
+          "retained": 441,
+          "retained_slots_by_question": {
+            "4": 44,
+            "5": 53
+          }
+        },
+        "leader_changed": [],
+        "order_changed": [
+          "axum/axum-01",
+          "axum/axum-02",
+          "axum/axum-04",
+          "axum/axum-05",
+          "axum/axum-06",
+          "axum/axum-08",
+          "axum/axum-09",
+          "axum/axum-11",
+          "axum/axum-12",
+          "axum_siblings/siblings-01",
+          "axum_siblings/siblings-02",
+          "axum_siblings/siblings-07",
+          "axum_siblings/siblings-10",
+          "axum_siblings/siblings-11",
+          "gin/gin-01",
+          "gin/gin-02",
+          "gin/gin-04",
+          "gin/gin-05",
+          "gin/gin-06",
+          "gin/gin-08",
+          "gin/gin-12",
+          "petclinic/petclinic-06",
+          "proxy/code-02",
+          "proxy/code-03",
+          "proxy/code-07",
+          "proxy/code-08",
+          "proxy/code-09",
+          "proxy/holdout-01",
+          "proxy/holdout-02",
+          "proxy/holdout-05",
+          "proxy/holdout-09",
+          "proxy/holdout-10",
+          "proxy/holdout-11",
+          "pydantic/pydantic-03",
+          "pydantic/pydantic-05",
+          "pydantic/pydantic-06",
+          "pydantic/pydantic-09",
+          "pydantic/pydantic-12",
+          "pydantic_models/models-03",
+          "pydantic_models/models-05",
+          "pydantic_models/models-06",
+          "pydantic_models/models-07",
+          "pydantic_models/models-08",
+          "pydantic_models/models-10"
+        ],
+        "questions_gained": [
+          "axum/axum-05",
+          "axum/axum-06",
+          "axum/axum-08",
+          "axum_siblings/siblings-02",
+          "proxy/code-03",
+          "proxy/code-09",
+          "proxy/holdout-01",
+          "proxy/holdout-05",
+          "pydantic/pydantic-09",
+          "pydantic/pydantic-12"
+        ],
+        "questions_lost": [],
+        "targets_gained": [
+          "axum/axum-05@axum/src/routing/path_router.rs:336",
+          "axum/axum-06@axum/src/routing/url_params.rs:38",
+          "axum/axum-08@axum/src/serve/listener.rs:143",
+          "axum_siblings/siblings-02@axum-core/src/extract/default_body_limit.rs:225",
+          "proxy/code-03@graphrag_core/indexing/watcher.py:152",
+          "proxy/code-09@tools/brain/docs/research_evidence.py:42",
+          "proxy/holdout-01@memory/storage_config.py:13",
+          "proxy/holdout-05@memory/task_provider.py:76",
+          "pydantic/pydantic-09@pydantic_ai_slim/pydantic_ai/run.py:494",
+          "pydantic/pydantic-12@pydantic_ai_slim/pydantic_ai/_output.py:677"
+        ],
+        "targets_lost": []
+      }
+    }
+  },
+  "recovery": {
+    "eligible_count": 21,
+    "recovered": [
+      "axum/axum-05@axum/src/routing/path_router.rs:336",
+      "axum/axum-06@axum/src/routing/url_params.rs:38",
+      "axum/axum-08@axum/src/serve/listener.rs:143",
+      "axum_siblings/siblings-02@axum-core/src/extract/default_body_limit.rs:225",
+      "proxy/code-03@graphrag_core/indexing/watcher.py:152",
+      "proxy/code-09@tools/brain/docs/research_evidence.py:42",
+      "proxy/holdout-01@memory/storage_config.py:13",
+      "proxy/holdout-05@memory/task_provider.py:76",
+      "pydantic/pydantic-09@pydantic_ai_slim/pydantic_ai/run.py:494",
+      "pydantic/pydantic-12@pydantic_ai_slim/pydantic_ai/_output.py:677"
+    ],
+    "recovered_count": 10,
+    "remaining": [
+      "axum/axum-04@axum/src/extract/state.rs:314",
+      "axum/axum-07@axum/src/routing/method_routing.rs:1205",
+      "axum/axum-11@axum/src/extract/ws.rs:406",
+      "proxy/code-07@tools/brain/docs/pipeline.py:87",
+      "proxy/code-13@graphrag_core/indexing/embedded_outlines.py:50",
+      "proxy/holdout-02@memory/embedded_watch.py:33",
+      "pydantic/pydantic-01@pydantic_ai_slim/pydantic_ai/result.py:823",
+      "pydantic/pydantic-01@pydantic_ai_slim/pydantic_ai/usage.py:74",
+      "pydantic/pydantic-06@pydantic_ai_slim/pydantic_ai/_function_schema.py:68",
+      "pydantic/pydantic-08@pydantic_ai_slim/pydantic_ai/_parts_manager.py:71",
+      "pydantic/pydantic-11@pydantic_ai_slim/pydantic_ai/tools.py:722"
+    ],
+    "remaining_count": 11
+  }
+}

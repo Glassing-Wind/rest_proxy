@@ -1,6 +1,8 @@
 # Multi-part code retrieval with five results
 
-[The latest hybrid results](hybrid-preservation/README.md) measure citation retention, Rust path handling, fresh questions and latency.
+[The latest hybrid results](hybrid-recovery/README.md) track the 21 missed lines, gains and losses on two fresh sets, and every changed citation pair.
+
+[The earlier retention study](hybrid-preservation/README.md) covers Rust path handling, channel protections and latency.
 
 [Follow-up with live hybrid retrieval](hybrid/README.md) covers four additional repositories and separates retrieval depth from reranking.
 

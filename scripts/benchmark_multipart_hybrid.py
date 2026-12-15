@@ -39,12 +39,19 @@ DIM = 768
 LANGUAGES = {"gin": "go", "petclinic": "java", "axum": "rust", "proxy": "python", "pydantic": "python"}
 ORIGINAL = tuple(LANGUAGES)
 LANGUAGES.update(axum_siblings="rust", pydantic_models="python")
+PRESERVATION = tuple(LANGUAGES)
+LANGUAGES.update(uv_client="rust", pydantic_graph="python")
 LEGACY_MODES = ("text", "vector", "baseline", "wide_head", "multipart", "anchored", "pool")
-MODES = (*LEGACY_MODES, "wide_ranked")
+PRESERVATION_MODES = (*LEGACY_MODES, "wide_ranked")
+MODES = (*PRESERVATION_MODES, "previous")
 
 
 def include(name: str, path: str) -> bool:
     parts = Path(path).parts
+    if name == "uv_client":
+        return path.startswith("crates/uv-client/src/") and path.endswith(".rs")
+    if name == "pydantic_graph":
+        return path.startswith("pydantic_graph/pydantic_graph/") and path.endswith(".py")
     if name == "gin":
         return (
             path.endswith(".go")
@@ -161,11 +168,14 @@ def ids(rows):
     return [row["ref_id"] for row in rows]
 
 
-def anchored_replay(query: str, head: list[dict], pool: list[dict], *, protected=frozenset()) -> list[dict]:
+def anchored_replay(
+    query: str, head: list[dict], pool: list[dict], *, protected=frozenset(), recover=False
+) -> list[dict]:
     """Diagnostic only. Let the ranker start with the real short query's rows."""
     seen = set(ids(head))
     combined = head + [row for row in pool if row["ref_id"] not in seen]
-    return rerank_code(combined[:POOL], query, LIMIT, protected_refs=protected)[:LIMIT]
+    wide = {key: i for i, key in enumerate(ids(pool), 1)} if recover else None
+    return rerank_code(combined[:POOL], query, LIMIT, protected_refs=protected, wide_ranks=wide)[:LIMIT]
 
 
 def check_pair(arms: dict, query: str, query_hashes: list[str]) -> bool:
@@ -181,7 +191,7 @@ def check_pair(arms: dict, query: str, query_hashes: list[str]) -> bool:
         # Validate the observed short fusion against separately retrieved channels.
         observer = HybridHead(LIMIT)
         observer.observe(ids(arms["vector"]), ids(arms["text"]))
-        expected = anchored_replay(query, expected, arms["pool"], protected=observer.protected_refs)
+        expected = anchored_replay(query, expected, arms["pool"], protected=observer.protected_refs, recover=True)
     if ids(expected) != ids(arms["multipart"]):
         raise ValueError("Live rank disagrees with the paired candidate replay")
     return active
@@ -202,6 +212,15 @@ async def evaluate(runtime, audit, name, source, case, ordinal, timings):
     arms["text"] = await runtime.search(name, query, "text", LIMIT)
     active = check_pair(arms, query, audit.query_hashes)
     audit.query_hashes = None
+    # Reconstruct the prior flag without an extra embedding. Against the seven
+    # original indexes the offline audit checks every previous citation and rank.
+    head = HybridHead(LIMIT)
+    head.observe(ids(arms["vector"]), ids(arms["text"]))
+    arms["previous"] = (
+        anchored_replay(query, arms["baseline"], arms["pool"], protected=head.protected_refs)
+        if active
+        else arms["baseline"]
+    )
     arms["anchored"] = anchored_replay(query, arms["baseline"], arms["pool"]) if active else arms["baseline"]
     arms["wide_ranked"] = rerank_code(arms["pool"], query, LIMIT)[:LIMIT] if active else arms["baseline"]
     targets = []
@@ -226,7 +245,9 @@ def summarize(cases, *, legacy=False):
         "active": sum(c["active"] for c in cases),
         "targets": len(targets),
     }
-    for mode in LEGACY_MODES if legacy else MODES:
+    recovery = bool(cases) and "previous" in cases[0]["results"]
+    modes = MODES if recovery else (LEGACY_MODES if legacy else PRESERVATION_MODES)
+    for mode in modes:
         hits = sum(bool(t["positions"][mode]) for _, t in targets)
         complete = sum(all(t["positions"][mode] for t in c["targets"]) for c in cases)
         summary[mode] = dict(hits=hits, complete=complete)
@@ -238,7 +259,12 @@ def summarize(cases, *, legacy=False):
         ("anchored_effect", "baseline", "anchored"),
     )
     if not legacy:
-        pairs += (("anchoring", "wide_ranked", "anchored"), ("protection", "anchored", "multipart"))
+        pairs += (
+            ("anchoring", "wide_ranked", "anchored"),
+            ("protection", "anchored", "previous" if recovery else "multipart"),
+        )
+    if recovery:
+        pairs += (("recovery", "previous", "multipart"),)
     for label, first, second in pairs:
         subset = [c for c in cases if label == "overall" or c["active"]]
         summary[label] = {

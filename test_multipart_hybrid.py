@@ -13,6 +13,7 @@ from scripts.benchmark_multipart_hybrid import (
     MODES,
     ORIGINAL,
     POOL,
+    PRESERVATION,
     ResponseAudit,
     anchored_replay,
     candidate_limit,
@@ -21,10 +22,12 @@ from scripts.benchmark_multipart_hybrid import (
     ids,
     summarize,
 )
+from scripts.audit_multipart_recovery import audit
 from scripts.compare_multipart_hybrid import compare
 
 REPORTS = Path(__file__).resolve().parent / "benchmarks/reports/2026-12-14/hybrid"
 CURRENT = REPORTS.with_name("hybrid-preservation")
+RECOVERY = REPORTS.with_name("hybrid-recovery")
 
 
 class BenchmarkGuards(unittest.TestCase):
@@ -80,7 +83,7 @@ class BenchmarkGuards(unittest.TestCase):
 
 class LiveReports(unittest.TestCase):
     def test_frozen_inputs_budget_and_paired_totals(self):
-        for directory, projects in ((REPORTS, ORIGINAL), (CURRENT, LANGUAGES)):
+        for directory, projects in ((REPORTS, ORIGINAL), (CURRENT, PRESERVATION), (RECOVERY, LANGUAGES)):
             for name in projects:
                 with self.subTest(name=name, directory=directory.name):
                     self.check_report(directory, name)
@@ -132,6 +135,38 @@ class LiveReports(unittest.TestCase):
             group = [c for c in cases if (len(c["targets"]) > 1) == multipart]
             self.assertEqual(summarize(group, legacy=legacy), doc["summary"][label])
         self.assertFalse(doc["summary"]["controls"]["overall"]["order_changed"])
+
+    def test_recovery_uses_frozen_denominator_and_preserves_known_evidence(self):
+        result = audit(CURRENT, RECOVERY)
+        self.assertEqual(result, json.loads((RECOVERY / "audit.json").read_text()))
+        self.assertEqual(result["recovery"]["eligible_count"], 21)
+        self.assertEqual(result["original"]["multipart"]["questions"], 97)
+        self.assertEqual(result["fresh"]["multipart"]["questions"], 24)
+        self.assertEqual(result["combined"]["controls"]["questions"], 28)
+        for group in ("original", "fresh", "combined"):
+            for comparison in ("vs_previous", "vs_baseline"):
+                delta = result[group]["multipart"][comparison]
+                self.assertFalse(delta["targets_lost"])
+                self.assertFalse(delta["questions_lost"])
+                self.assertFalse(delta["leader_changed"])
+                self.assertFalse(result[group]["controls"][comparison]["order_changed"])
+
+    def test_comparison_rejects_drift_or_a_changed_previous_answer(self):
+        from copy import deepcopy
+        from scripts.audit_multipart_recovery import _verify_replay
+
+        before = json.loads((CURRENT / "gin.json").read_text())["cases"][0]
+        after = json.loads((RECOVERY / "gin.json").read_text())["cases"][0]
+        for change in ("previous", "pool_sha256", "anchor_sha256"):
+            bad = deepcopy(after)
+            if change == "previous":
+                bad["results"]["previous"].reverse()
+            elif change == "pool_sha256":
+                bad[change] = "0" * 64
+            else:
+                bad["targets"][0][change] = "0" * 64
+            with self.assertRaises(ValueError):
+                _verify_replay("test", bad, before)
 
     def test_compare_matches_stored_summary(self):
         comparison = compare(REPORTS, CURRENT)

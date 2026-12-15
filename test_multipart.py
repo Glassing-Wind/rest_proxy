@@ -62,6 +62,44 @@ class CodeCoverageTests(unittest.TestCase):
             row("g", "cache.pop(key)", metadata={"context_path": ["clear_expired_cache_entries"]}),
         ]
 
+    def test_implementation_can_fill_only_a_weak_unprotected_slot(self):
+        rows = [
+            row("a", "def build_invoice(): return invoice"),
+            row("b", "def clear_expired_cache_entries(): ..."),
+            row("c", "pending = None"),
+            row("d", "metadata = 0"),
+            row("e", "operations = []"),
+            row("f", "if cache.is_expired():\n    cache.clear_expired_entries()"),
+            row("g", "if invoice.ready:\n    return build_invoice()"),
+        ]
+        ranks = {item["ref_id"]: i for i, item in enumerate(rows, 1)}
+        original = deepcopy(rows)
+        self.assertIs(rerank_code(rows, QUESTION, 5), rows)
+        result = rerank_code(rows, QUESTION, 5, wide_ranks=ranks)
+        self.assertEqual([item["ref_id"] for item in result[:5]], list("abcdf"))
+        self.assertEqual(set(map(id, result)), set(map(id, rows)))
+        self.assertEqual(original, rows)
+        # Even a strong implementation cannot supersede explicit evidence or a clause winner.
+        rows[4]["implementation_definition_hit"] = True
+        self.assertIs(rerank_code(rows, QUESTION, 5, protected_refs=frozenset("cd"), wide_ranks=ranks), rows)
+        rows[-1]["run_id"] = "other"
+        self.assertIs(rerank_code(rows, QUESTION, 5, wide_ranks=ranks), rows)
+
+    def test_recovery_ignores_mentions_and_does_not_touch_short_queries(self):
+        rows = [
+            row("a", "def build_invoice(): return invoice"),
+            row("b", "def clear_expired_cache_entries(): ..."),
+            *[row(ref, "value = 1") for ref in "cde"],
+            row("f", "# if cache.is_expired():\n#     cache.clear_expired_entries()"),
+            row("g", '"' * 3 + "Documentation\ncache.clear_expired_entries()\n" + '"' * 3),
+        ]
+        ranks = {item["ref_id"]: i for i, item in enumerate(rows, 1)}
+        self.assertIs(rerank_code(rows, QUESTION, 5, wide_ranks=ranks), rows)
+        with patch("graphrag_core.code_evidence._implementation", side_effect=AssertionError("unexpected scan")):
+            for query in ("Where is the cache?", "lang:python " + QUESTION):
+                self.assertIs(rerank_code(rows, query, 5, wide_ranks=ranks), rows)
+            self.assertIs(rerank_code(rows, QUESTION, 5), rows)
+
     def test_rust_paths_keep_filter_and_operator_bypass(self):
         for symbol in ("Next::run", "crate::router::Handler", "Vec::<u8>::new", "::std::io", "Self::_init"):
             self.assertEqual(candidate_limit(QUESTION.replace("invoice", symbol), 5), 50, symbol)
