@@ -12,11 +12,12 @@ from pathlib import Path
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
+from time import perf_counter_ns
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from graphrag_core.code_evidence import candidate_limit, rerank_code  # noqa: E402
+from graphrag_core.code_evidence import HybridHead, candidate_limit, rerank_code  # noqa: E402
 from local_embeddings.lmstudio import LMStudioConfig  # noqa: E402
 from local_embeddings.strict_lmstudio import StrictLMStudioEncoder  # noqa: E402
 from memory.embedded_runtime import EmbeddedRuntime  # noqa: E402
@@ -36,7 +37,10 @@ MODEL = "text-embedding-jina-embeddings-v2-base-code"
 ARTIFACT_SHA = "ca9829b369c715e486e9fdf7ec9bee3f91ad91028d867220bb686732947b65a5"
 DIM = 768
 LANGUAGES = {"gin": "go", "petclinic": "java", "axum": "rust", "proxy": "python", "pydantic": "python"}
-MODES = ("text", "vector", "baseline", "wide_head", "multipart", "anchored", "pool")
+ORIGINAL = tuple(LANGUAGES)
+LANGUAGES.update(axum_siblings="rust", pydantic_models="python")
+LEGACY_MODES = ("text", "vector", "baseline", "wide_head", "multipart", "anchored", "pool")
+MODES = (*LEGACY_MODES, "wide_ranked")
 
 
 def include(name: str, path: str) -> bool:
@@ -47,6 +51,10 @@ def include(name: str, path: str) -> bool:
             and not path.endswith("_test.go")
             and not ({"examples", "testdata"} & set(parts) or path == "test_helpers.go")
         )
+    if name == "pydantic_models":
+        return path.startswith("pydantic_ai_slim/pydantic_ai/models/") and path.endswith(".py")
+    if name == "axum_siblings":
+        return path.startswith(("axum-core/src/", "axum-extra/src/")) and path.endswith(".rs") and "tests" not in parts
     if name == "pydantic":
         return parts[:2] == ("pydantic_ai_slim", "pydantic_ai") and len(parts) == 3 and path.endswith(".py")
     if name == "petclinic":
@@ -153,11 +161,11 @@ def ids(rows):
     return [row["ref_id"] for row in rows]
 
 
-def anchored_replay(query: str, head: list[dict], pool: list[dict]) -> list[dict]:
+def anchored_replay(query: str, head: list[dict], pool: list[dict], *, protected=frozenset()) -> list[dict]:
     """Diagnostic only. Let the ranker start with the real short query's rows."""
     seen = set(ids(head))
     combined = head + [row for row in pool if row["ref_id"] not in seen]
-    return rerank_code(combined[:POOL], query, LIMIT)[:LIMIT]
+    return rerank_code(combined[:POOL], query, LIMIT, protected_refs=protected)[:LIMIT]
 
 
 def check_pair(arms: dict, query: str, query_hashes: list[str]) -> bool:
@@ -168,19 +176,26 @@ def check_pair(arms: dict, query: str, query_hashes: list[str]) -> bool:
         if not rows or len(rows) > cap or len(set(ids(rows))) != len(rows):
             raise ValueError(f"Invalid results for {mode}")
     active = candidate_limit(query, LIMIT) == POOL
-    expected = rerank_code(arms["pool"], query, LIMIT)[:LIMIT] if active else arms["baseline"]
+    expected = arms["baseline"]
+    if active:
+        # Validate the observed short fusion against separately retrieved channels.
+        observer = HybridHead(LIMIT)
+        observer.observe(ids(arms["vector"]), ids(arms["text"]))
+        expected = anchored_replay(query, expected, arms["pool"], protected=observer.protected_refs)
     if ids(expected) != ids(arms["multipart"]):
         raise ValueError("Live rank disagrees with the paired candidate replay")
     return active
 
 
-async def evaluate(runtime, audit, name, source, case, ordinal):
+async def evaluate(runtime, audit, name, source, case, ordinal, timings):
     # Send only the question and project to retrieval, never the expected source or line.
     query = case["query"]
     audit.query_hashes = []
     arms = {}
     for mode in ("baseline", "multipart") if ordinal % 2 == 0 else ("multipart", "baseline"):
+        start = perf_counter_ns()
         arms[mode] = await runtime.search(name, query, "hybrid", LIMIT, multipart=mode == "multipart")
+        timings.append({"id": case["id"], "mode": mode, "elapsed_ns": perf_counter_ns() - start})
     arms["pool"] = await runtime.search(name, query, "hybrid", POOL)
     arms["wide_head"] = arms["pool"][:LIMIT]
     arms["vector"] = await runtime.search(name, query, "vector", LIMIT)
@@ -188,6 +203,7 @@ async def evaluate(runtime, audit, name, source, case, ordinal):
     active = check_pair(arms, query, audit.query_hashes)
     audit.query_hashes = None
     arms["anchored"] = anchored_replay(query, arms["baseline"], arms["pool"]) if active else arms["baseline"]
+    arms["wide_ranked"] = rerank_code(arms["pool"], query, LIMIT)[:LIMIT] if active else arms["baseline"]
     targets = []
     for target in case["targets"]:
         anchor = anchor_line(name, source, target)
@@ -203,14 +219,14 @@ async def evaluate(runtime, audit, name, source, case, ordinal):
     }
 
 
-def summarize(cases):
+def summarize(cases, *, legacy=False):
     targets = [(c["id"], t) for c in cases for t in c["targets"]]
     summary = {
         "questions": len(cases),
         "active": sum(c["active"] for c in cases),
         "targets": len(targets),
     }
-    for mode in MODES:
+    for mode in LEGACY_MODES if legacy else MODES:
         hits = sum(bool(t["positions"][mode]) for _, t in targets)
         complete = sum(all(t["positions"][mode] for t in c["targets"]) for c in cases)
         summary[mode] = dict(hits=hits, complete=complete)
@@ -218,9 +234,11 @@ def summarize(cases):
     pairs = (
         ("overall", "baseline", "multipart"),
         ("depth", "baseline", "wide_head"),
-        ("ranking", "wide_head", "multipart"),
+        ("ranking", "wide_head", "multipart" if legacy else "wide_ranked"),
         ("anchored_effect", "baseline", "anchored"),
     )
+    if not legacy:
+        pairs += (("anchoring", "wide_ranked", "anchored"), ("protection", "anchored", "multipart"))
     for label, first, second in pairs:
         subset = [c for c in cases if label == "overall" or c["active"]]
         summary[label] = {
@@ -237,7 +255,7 @@ def summarize(cases):
     return summary
 
 
-async def benchmark(name: str, repo: Path, fingerprint: str, directory: Path) -> dict:
+async def benchmark(name: str, repo: Path, fingerprint: str, directory: Path, timings: list) -> dict:
     revision, fixture_hashes, questions = fixtures(name)
     source = directory / "src"
     hashes = corpus(name, repo, source, revision)
@@ -270,7 +288,7 @@ async def benchmark(name: str, repo: Path, fingerprint: str, directory: Path) ->
         if audit.inputs != chunks + 1:
             raise RuntimeError("Index embeddings do not match published chunk count")
         print(name, "searching", chunks, "chunks", flush=True)
-        cases = [await evaluate(runtime, audit, name, source, case, i) for i, case in enumerate(questions)]
+        cases = [await evaluate(runtime, audit, name, source, case, i, timings) for i, case in enumerate(questions)]
     finally:
         await runtime.close()
 
@@ -303,7 +321,9 @@ def main():
     parser.add_argument("--project", choices=LANGUAGES, required=True)
     parser.add_argument("--repo", type=Path, help="Local checkout of the named Git repository")
     parser.add_argument("--output", required=True, type=Path)
+    parser.add_argument("--timings", type=Path, help="Optional paired timing log, separate from deterministic results")
     args = parser.parse_args()
+    timings = []
     if args.project != "proxy" and not args.repo:
         parser.error("--repo required for external repositories")
     with args.artifact.open("rb") as file:
@@ -311,7 +331,9 @@ def main():
     if fingerprint != ARTIFACT_SHA:
         parser.error("Use the reviewed Jina v2 Base Code F16 model artifact")
     with TemporaryDirectory(prefix="multipart-hybrid-") as d:
-        report = asyncio.run(benchmark(args.project, args.repo or ROOT, fingerprint, Path(d).resolve()))
+        report = asyncio.run(benchmark(args.project, args.repo or ROOT, fingerprint, Path(d).resolve(), timings))
+    if args.timings:
+        args.timings.write_text(json.dumps(timings, indent=2) + "\n", encoding="utf-8")
     args.output.write_text(json.dumps(report, sort_keys=True, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     print(json.dumps(report["summary"]["multipart"]["multipart"]))
 

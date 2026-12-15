@@ -11,6 +11,7 @@ from scripts.benchmark_multipart_hybrid import (
     LIMIT,
     MODEL,
     MODES,
+    ORIGINAL,
     POOL,
     ResponseAudit,
     anchored_replay,
@@ -20,8 +21,10 @@ from scripts.benchmark_multipart_hybrid import (
     ids,
     summarize,
 )
+from scripts.compare_multipart_hybrid import compare
 
 REPORTS = Path(__file__).resolve().parent / "benchmarks/reports/2026-12-14/hybrid"
+CURRENT = REPORTS.with_name("hybrid-preservation")
 
 
 class BenchmarkGuards(unittest.TestCase):
@@ -54,6 +57,16 @@ class BenchmarkGuards(unittest.TestCase):
         self.assertEqual(result, list("abcdf"))
         self.assertEqual(ids(head), list("abcde"))
 
+    def test_paired_replay_checks_channel_protection_and_native_depth(self):
+        query = "Where are jobs scheduled and what clears expired cache entries?"
+        head = [{"ref_id": key, "content": "schedule jobs"} for key in "abcde"]
+        fresh = {"ref_id": "f", "content": "def clear_expired_cache_entries(): pass"}
+        arms = dict(baseline=head, pool=[fresh] + head, text=head[:3], vector=[head[4], head[0]])
+        with self.assertRaisesRegex(ValueError, "replay"):
+            check_pair(dict(arms, multipart=head[:4] + [fresh]), query, ["q"] * 4)
+        arms["multipart"] = head[:3] + [head[4], fresh]
+        self.assertTrue(check_pair(arms, query, ["q"] * 4))
+
     def test_broader_pool_and_reranking_are_isolated(self):
         target = {"path": "sample.rs", "line": 12, "positions": dict.fromkeys(MODES, 1)}
         target["positions"]["wide_head"] = None
@@ -67,45 +80,73 @@ class BenchmarkGuards(unittest.TestCase):
 
 class LiveReports(unittest.TestCase):
     def test_frozen_inputs_budget_and_paired_totals(self):
-        for name in LANGUAGES:
-            with self.subTest(name=name):
-                doc = json.loads((REPORTS / f"{name}.json").read_bytes())
-                rev, fingerprints, inputs = fixtures(name)
-                self.assertEqual((doc["revision"], doc["fixture_sha256"]), (rev, fingerprints))
-                self.assertEqual(doc["model"]["model"], MODEL)
-                self.assertEqual(doc["model"]["dimension"], DIM)
-                self.assertEqual(doc["model"]["artifact_sha256"], ARTIFACT_SHA)
-                self.assertEqual(doc["verified_vectors"], 1 + doc["chunks"] + 4 * len(inputs))
-                self.assertEqual(doc["limit"], LIMIT)
-                self.assertEqual(doc["pool_limit"], POOL)
-                cases = doc["cases"]
-                for case, expected in zip(cases, inputs, strict=True):
-                    self.assertEqual(case["id"], expected["id"])
-                    self.assertEqual(case["active"], candidate_limit(expected["query"], LIMIT) == POOL)
-                    for answer, target in zip(case["targets"], expected["targets"], strict=True):
-                        self.assertEqual({k: answer[k] for k in target}, target)
-                        for arm, pos in answer["positions"].items():
-                            if not pos:
-                                continue
-                            if arm == "pool":
-                                self.assertLessEqual(pos, case["pool_size"])
-                                continue
-                            row = case["results"][arm][pos - 1]
-                            self.assertEqual(row["path"], target["path"])
-                            self.assertTrue(row["start"] <= target["line"] <= row["end"])
-                    for rows in case["results"].values():
-                        self.assertLessEqual(len(rows), LIMIT)
-                        self.assertEqual(len(rows), len(set(ids(rows))))
-                    rows = case["results"]
-                    if case["active"]:
-                        self.assertEqual(rows["wide_head"][0], rows["multipart"][0])
-                    else:
-                        self.assertEqual(rows["baseline"], rows["multipart"])
-                    self.assertEqual(rows["anchored"][0], rows["baseline"][0])
-                for label, multipart in (("multipart", True), ("controls", False)):
-                    group = [c for c in cases if (len(c["targets"]) > 1) == multipart]
-                    self.assertEqual(summarize(group), doc["summary"][label])
-                self.assertFalse(doc["summary"]["controls"]["overall"]["order_changed"])
+        for directory, projects in ((REPORTS, ORIGINAL), (CURRENT, LANGUAGES)):
+            for name in projects:
+                with self.subTest(name=name, directory=directory.name):
+                    self.check_report(directory, name)
+
+    def check_report(self, directory, name):
+        legacy = directory == REPORTS
+        doc = json.loads((directory / f"{name}.json").read_bytes())
+        rev, fingerprints, inputs = fixtures(name)
+        self.assertEqual((doc["revision"], doc["fixture_sha256"]), (rev, fingerprints))
+        self.assertEqual(doc["model"]["model"], MODEL)
+        self.assertEqual(doc["model"]["dimension"], DIM)
+        self.assertEqual(doc["model"]["artifact_sha256"], ARTIFACT_SHA)
+        self.assertEqual(doc["verified_vectors"], 1 + doc["chunks"] + 4 * len(inputs))
+        self.assertEqual(doc["limit"], LIMIT)
+        self.assertEqual(doc["pool_limit"], POOL)
+        cases = doc["cases"]
+        for case, expected in zip(cases, inputs, strict=True):
+            self.assertEqual(case["id"], expected["id"])
+            active = candidate_limit(expected["query"], LIMIT) == POOL
+            # The archived filter mistook unquoted Rust paths for field prefixes.
+            if legacy and "::" in expected["query"]:
+                active = False
+            self.assertEqual(case["active"], active)
+            if not legacy:
+                self.assertEqual(active, len(expected["targets"]) > 1)
+            for answer, target in zip(case["targets"], expected["targets"], strict=True):
+                self.assertEqual({k: answer[k] for k in target}, target)
+                for arm, pos in answer["positions"].items():
+                    if not pos:
+                        continue
+                    if arm == "pool":
+                        self.assertLessEqual(pos, case["pool_size"])
+                        continue
+                    row = case["results"][arm][pos - 1]
+                    self.assertEqual(row["path"], target["path"])
+                    self.assertTrue(row["start"] <= target["line"] <= row["end"])
+            for rows in case["results"].values():
+                self.assertLessEqual(len(rows), LIMIT)
+                self.assertEqual(len(rows), len(set(ids(rows))))
+            rows = case["results"]
+            if case["active"]:
+                self.assertEqual(rows["wide_head" if legacy else "baseline"][0], rows["multipart"][0])
+                if not legacy:
+                    self.assertEqual(rows["wide_head"][0], rows["wide_ranked"][0])
+            else:
+                self.assertEqual(rows["baseline"], rows["multipart"])
+            self.assertEqual(rows["anchored"][0], rows["baseline"][0])
+        for label, multipart in (("multipart", True), ("controls", False)):
+            group = [c for c in cases if (len(c["targets"]) > 1) == multipart]
+            self.assertEqual(summarize(group, legacy=legacy), doc["summary"][label])
+        self.assertFalse(doc["summary"]["controls"]["overall"]["order_changed"])
+
+    def test_compare_matches_stored_summary(self):
+        comparison = compare(REPORTS, CURRENT)
+        self.assertEqual(comparison, json.loads((CURRENT / "comparison.json").read_text()))
+        self.assertEqual(comparison["combined"]["multipart"]["questions"], 97)
+        self.assertEqual(comparison["combined"]["controls"]["questions"], 22)
+        self.assertEqual(comparison["stability"]["questions"], 89)
+        for field, changed in comparison["stability"].items():
+            if field.endswith("_changed"):
+                self.assertEqual(changed, [], field)
+        for group in ("original", "fresh", "combined"):
+            self.assertFalse(comparison[group]["multipart"]["vs_baseline"]["targets_lost"])
+            self.assertFalse(comparison[group]["multipart"]["vs_baseline"]["questions_lost"])
+            self.assertFalse(comparison[group]["multipart"]["vs_baseline"]["leader_changed"])
+            self.assertFalse(comparison[group]["controls"]["vs_baseline"]["order_changed"])
 
 
 if __name__ == "__main__":
