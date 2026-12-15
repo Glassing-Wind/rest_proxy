@@ -1,0 +1,197 @@
+{
+  "revision": "e0f0a25476e55a3f7dfcef323bd8e9703b3a1c71",
+  "cases": [
+    {
+      "id": "holdout-01",
+      "query": "Which environment variables select the embedded graph backend, and what does resolve_graph_project return for an unpublished workspace?",
+      "targets": [
+        {
+          "path": "memory/storage_config.py",
+          "symbol": "embedded_graph_selected",
+          "line": 13
+        },
+        {
+          "path": "tools/brain/search/graph_query.py",
+          "symbol": "resolve_graph_project",
+          "line": 173
+        }
+      ]
+    },
+    {
+      "id": "holdout-02",
+      "query": "How does the embedded watcher tell if a file's contents changed, and where does watch_tick start a new index run?",
+      "targets": [
+        {
+          "path": "memory/embedded_watch.py",
+          "symbol": "changed_paths",
+          "line": 33
+        },
+        {
+          "path": "memory/embedded_runtime.py",
+          "symbol": "watch_tick",
+          "line": 305
+        }
+      ]
+    },
+    {
+      "id": "holdout-03",
+      "query": "Where does the database owner take an exclusive lock on Unix and how do we keep cancellation from interrupting the embedded job journal update?",
+      "targets": [
+        {
+          "path": "memory/embedded_owner.py",
+          "symbol": "__init__",
+          "line": 21
+        },
+        {
+          "path": "memory/embedded_jobs.py",
+          "symbol": "drain",
+          "line": 83
+        }
+      ]
+    },
+    {
+      "id": "holdout-04",
+      "query": "How many additional source ranges can I give run_worker, and what size limit does the dispatcher enforce on each source file?",
+      "targets": [
+        {
+          "path": "memory/task_worker.py",
+          "symbol": "run_worker",
+          "line": 30
+        },
+        {
+          "path": "memory/task_dispatch.py",
+          "symbol": "read_source",
+          "line": 54
+        }
+      ]
+    },
+    {
+      "id": "holdout-05",
+      "query": "Where is review feedback added to a worker prompt, and how does LocalTaskProvider request a structured finding from the model?",
+      "targets": [
+        {
+          "path": "memory/task_worker.py",
+          "symbol": "run_worker",
+          "line": 59
+        },
+        {
+          "path": "memory/task_provider.py",
+          "symbol": "__call__",
+          "line": 76
+        }
+      ]
+    },
+    {
+      "id": "holdout-06",
+      "query": "How does compact_tool_output label the text sent to the prompt and where does the rolling summary handle duplicates with different capitalization?",
+      "targets": [
+        {
+          "path": "memory/summary.py",
+          "symbol": "compact_tool_output",
+          "line": 164
+        },
+        {
+          "path": "memory/summary.py",
+          "symbol": "_dedupe_keep_order",
+          "line": 197
+        }
+      ]
+    },
+    {
+      "id": "holdout-07",
+      "query": "When can we use PostgreSQL COPY for embeddings, and where does the batch writer hand off row creation to ts_pack?",
+      "targets": [
+        {
+          "path": "memory/store_embeddings.py",
+          "symbol": "_can_use_pg_copy",
+          "line": 195
+        },
+        {
+          "path": "memory/store_embeddings.py",
+          "symbol": "_copy_codebase_embeddings_batch",
+          "line": 210
+        }
+      ]
+    },
+    {
+      "id": "holdout-08",
+      "query": "Where does trace_symbol_cross_project delegate to the memory layer, and how is the target workspace converted to a project ID?",
+      "targets": [
+        {
+          "path": "tools/brain/search/cross_project.py",
+          "symbol": "trace_symbol_cross_project",
+          "line": 41
+        },
+        {
+          "path": "memory/cross_project_trace.py",
+          "symbol": "trace_symbol_cross_project_core",
+          "line": 178
+        }
+      ]
+    },
+    {
+      "id": "holdout-09",
+      "query": "How does get_symbol_imports_overview pass include_implicit to the embedded runtime, and what happens when that runtime cannot resolve the workspace?",
+      "targets": [
+        {
+          "path": "tools/brain/search/tools.py",
+          "symbol": "get_symbol_imports_overview",
+          "line": 32
+        },
+        {
+          "path": "memory/embedded_runtime.py",
+          "symbol": "workspace_import_overview",
+          "line": 134
+        }
+      ]
+    },
+    {
+      "id": "holdout-10",
+      "query": "Where does the exports summary apply symbol_prefix and how does it infer whether a Python name is public?",
+      "targets": [
+        {
+          "path": "tools/brain/search/summaries.py",
+          "symbol": "_symbol_allowed",
+          "line": 418
+        },
+        {
+          "path": "tools/brain/search/summaries.py",
+          "symbol": "_heuristic_visibility_ok",
+          "line": 429
+        }
+      ]
+    },
+    {
+      "id": "holdout-11",
+      "query": "How does duplicate detection turn a directory into a recursive glob, and which filter takes precedence over include_paths when building the initial list of include patterns?",
+      "targets": [
+        {
+          "path": "tools/brain/search/duplication_helpers.py",
+          "symbol": "directory_include_pattern",
+          "line": 178
+        },
+        {
+          "path": "tools/brain/search/duplication.py",
+          "symbol": "find_code_duplication",
+          "line": 155
+        }
+      ]
+    },
+    {
+      "id": "holdout-12",
+      "query": "Where is the minimum token count for same-file duplicate pairs checked, and how does the winnowing report handle a pair with two low-signal previews?",
+      "targets": [
+        {
+          "path": "tools/brain/search/duplication_helpers.py",
+          "symbol": "same_file_allowed",
+          "line": 283
+        },
+        {
+          "path": "tools/brain/search/duplication_report.py",
+          "symbol": "append_winnow_pairs",
+          "line": 101
+        }
+      ]
+    }
+  ]
+}

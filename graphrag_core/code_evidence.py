@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from collections.abc import Mapping
+
 import re
 
 from graphrag_core.multipart import Evidence, rank_clause, select_evidence, split_question
@@ -27,6 +29,9 @@ def _terms(text: str) -> set[str]:
         if "_" in word or _CAMEL.search(word):
             terms.add(word.lower())
         for part in _CAMEL.sub("_", word).lower().split("_"):
+            if part in {"id", "ids"}:
+                terms.add("id")
+                continue
             if len(part) < 3 or part in _STOP:
                 continue
             if len(part) > 4 and part.endswith("s") and not part.endswith(("ss", "us", "is")):
@@ -52,6 +57,22 @@ def candidate_limit(query: str, k: int) -> int:
     return min(_MAX_ROWS, k * 10) if 3 <= k < _MAX_ROWS and _clauses(query) else k
 
 
+def _symbol_terms(row: dict, content: str) -> tuple[set[str], bool]:
+    """Use only chunk-local identifiers. File-wide symbol lists can leak across sibling definitions."""
+    meta = row.get("metadata") or row.get("_meta")
+    context = meta.get("context_path", ()) if isinstance(meta, Mapping) else ()
+    parent = context[-1] if isinstance(context, (list, tuple)) and context else None
+    enclosing = _terms(parent[:256]) if isinstance(parent, str) else set()
+    # Rust can emit a declaration and a body in separate chunks. A bare
+    # signature is useful for navigation but weak evidence for how code works.
+    definitions = _DEFINITION.findall(content)
+    header = len(definitions) == 1 and content.rstrip().endswith((":", "{"))
+    if not header:
+        for name in definitions:
+            enclosing.update(_terms(name))
+    return enclosing, header
+
+
 def rerank_code(rows: list[dict], query: str, k: int) -> list[dict]:
     """Reorder a bounded prefix. Preserve every row, reference, filter and hash."""
     limit = candidate_limit(query, k)
@@ -72,7 +93,8 @@ def rerank_code(rows: list[dict], query: str, k: int) -> list[dict]:
     for i, (key, row) in enumerate(keyed.items()):
         content = (row.get("content") or "")[:_MAX_CHARS]
         terms = _terms(content)
-        definitions = {name.lower() for name in _DEFINITION.findall(content)}
+        symbols, header = _symbol_terms(row, content)
+        terms.update(symbols)
         if i < k and any(
             row.get(flag)
             for flag in (
@@ -83,21 +105,28 @@ def rerank_code(rows: list[dict], query: str, k: int) -> list[dict]:
             )
         ):
             protected.add(key)
-        features.append((key, terms, definitions, 1 + 0.35 / (i + 1)))
+        features.append((key, terms, symbols, (0.6 if header else 1.0) + 0.35 / (i + 1)))
 
     def score(wanted: set[str]):
-        for key, terms, definitions, prior in features:
+        for key, terms, symbols, prior in features:
             hits = wanted & terms
             if not hits:
                 continue
-            exact = bool(hits & definitions)
-            yield Evidence(
-                key, frozenset(hits), ("definition",) if exact else (), bonus=3 if exact else 0, weight=prior
-            )
+            relevant = hits & symbols
+            exact = any("_" in name or len(name) >= 8 for name in relevant)
+            bonus = (3 if exact else 0) + min(3, len(relevant))
+            yield Evidence(key, frozenset(hits), ("symbol",) if exact else (), bonus=bonus, weight=prior)
 
+    rankings = [rank_clause(score(part)) for part in clauses]
+    # A strong new hit for one clause must not evict the best visible
+    # implementation for another. Body and signature have distinct references.
+    for ranked in rankings:
+        current = next((m for m in ranked if m.row.key in visible), None)
+        if current:
+            protected.add(current.row.key)
     selected, added = select_evidence(
         visible,
-        (rank_clause(score(part)) for part in clauses),
+        rankings,
         protected=protected,
         minimum=2.5,
         margin=1.1,
