@@ -94,7 +94,8 @@ class EmbeddedRuntime:
                                       vector=vector, mode=mode, limit=fetch, hybrid_head=head)
         if fetch > limit:
             protected = head.protected_refs if head else frozenset()
-            return rerank_code(rows, query, limit, protected_refs=protected)[:limit]
+            return rerank_code(rows, query, limit, protected_refs=protected,
+                               wide_ranks=head.wide_ranks if head else None)[:limit]
         return rows
 
     async def describe_file(self, project_id: str, file_path: str, **bounds):

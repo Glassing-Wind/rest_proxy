@@ -171,6 +171,7 @@ class EmbeddedRepositoryOwner:
                     raise RuntimeError('Retrieved chunk content hash mismatch')
             if head:
                 # Check even duplicate citations above before combining the two depths.
+                hybrid_head.wide_ranks = {row['ref_id']: i for i, row in enumerate(rows, 1)}
                 seen = {row['ref_id'] for row in head}
                 return (head + [row for row in rows if row['ref_id'] not in seen])[:limit]
             return rows

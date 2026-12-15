@@ -39,6 +39,7 @@ class PublishedRepository(unittest.IsolatedAsyncioTestCase):
             owner.vectors.search.side_effect = [native, wide]
             result = await owner.search('p', **params)
             self.assertEqual([item['ref_id'] for item in result], list('abcde'))
+            self.assertEqual(head.wide_ranks, {'d': 1, 'b': 2, 'e': 3, 'a': 4, 'f': 5})
             read.assert_awaited_once_with(owner.graph, 'p')
             self.assertEqual(owner.vectors.search.await_args_list, [
                 mock.call('p', 'r', text='method', vector=params['vector'], mode='hybrid',

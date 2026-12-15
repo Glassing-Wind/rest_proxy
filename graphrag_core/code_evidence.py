@@ -2,9 +2,11 @@
 
 from __future__ import annotations
 
+from collections import Counter
 from collections.abc import Mapping, Sequence
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 import json
+import math
 import re
 
 from graphrag_core.multipart import Evidence, rank_clause, select_evidence, split_question
@@ -90,6 +92,7 @@ class HybridHead:
 
     limit: int
     protected_refs: frozenset[str] = frozenset()
+    wide_ranks: dict[str, int] = field(default_factory=dict)
 
     def observe(self, vector: Sequence[str], text: Sequence[str]) -> None:
         # Preserve leading complementary evidence even when only one modality
@@ -145,7 +148,14 @@ def _rust_methods(parser, content: str) -> set[str]:
     return methods
 
 
-def rerank_code(rows: list[dict], query: str, k: int, *, protected_refs: frozenset[str] = frozenset()) -> list[dict]:
+def rerank_code(
+    rows: list[dict],
+    query: str,
+    k: int,
+    *,
+    protected_refs: frozenset[str] = frozenset(),
+    wide_ranks: Mapping[str, int] | None = None,
+) -> list[dict]:
     """Reorder a bounded prefix. Preserve every row, reference, filter and hash."""
     limit = candidate_limit(query, k)
     if limit <= k or len(rows) <= k:
@@ -207,7 +217,7 @@ def rerank_code(rows: list[dict], query: str, k: int, *, protected_refs: frozens
         current = next((m for m in ranked if m.row.key in visible), None)
         if current:
             protected.add(current.row.key)
-    selected, added = select_evidence(
+    selected, _ = select_evidence(
         visible,
         rankings,
         protected=protected,
@@ -215,7 +225,192 @@ def rerank_code(rows: list[dict], query: str, k: int, *, protected_refs: frozens
         margin=1.1,
         accept=lambda _, row: len(row.terms) >= 2 or bool(row.signals),
     )
-    if not added:
+    if wide_ranks:
+        selected = _recover(query, clauses, keyed, visible, selected, protected, wide_ranks)
+    if selected == visible:
         return rows
     keep = set(selected)
     return [keyed[key] for key in selected] + [row for key, row in keyed.items() if key not in keep] + rows[limit:]
+
+
+_TEST = re.compile(r"(?m)^[ \t]*(?:#\[(?:\w+::)?test\]|@Test|def test_|func Test[A-Z])")
+_IDENTIFIER = re.compile(r"\b[A-Za-z_][A-Za-z_0-9]*\b")
+_NON_BODY = (
+    "#",
+    "//",
+    "/*",
+    "* ",
+    "import ",
+    "from ",
+    "use ",
+    "package ",
+    "pub use ",
+    "pub(crate) use ",
+    "log.",
+    "logger.",
+    "trace!",
+    "debug!",
+    "info!",
+    "print(",
+    'f"',
+    "f'",
+)
+
+
+def _stem(word: str) -> str:
+    # Light inflection matching for natural-language questions. Keep identifiers intact.
+    if len(word) <= 5 or "_" in word or word.endswith(("string", "using")):
+        return word
+    if word.endswith(("ed", "ing")):
+        root = word[:-2] if word.endswith("ed") else word[:-3]
+        if len(root) > 3 and root[-1] == root[-2]:
+            root = root[:-1]
+        return root.rstrip("e")
+    return word.removesuffix("e")
+
+
+def _body_terms(text: str) -> set[str]:
+    return {_stem(w) for w in _terms(re.sub(r"(?<=[a-zA-Z])[0-9]+", " ", text))}
+
+
+def _instructions(text: str):
+    """Heuristic line filter, not a language parser. Never modify citation contents."""
+    quote = None
+    for line in text.splitlines():
+        line = line.strip()
+        if quote:
+            if quote in line:
+                quote = None
+            continue
+        if line.startswith(('"""', "'''")):
+            if line[:3] not in line[3:]:
+                quote = line[:3]
+            continue
+        if len(line) >= 3 and not line.startswith(_NON_BODY):
+            yield line
+
+
+@dataclass(slots=True)
+class _Implementation:
+    content: str
+    lines: list[tuple[set[str], bool]]
+    identifiers: list[str]
+    symbols: set[str]
+    path: set[str]
+    words: set[str]
+    test: bool
+
+
+def _implementation(row: dict, wanted: set[str]) -> _Implementation:
+    text = (row.get("content") or "")[:_MAX_CHARS]
+    metadata = row.get("metadata")
+    context = metadata.get("context_path") if isinstance(metadata, Mapping) else ()
+    parents = [s[:256] for s in context[-4:] if isinstance(s, str)] if isinstance(context, (list, tuple)) else []
+    code = list(_instructions(text))
+    content = "\n".join(code)
+    names = _DEFINITION.findall(content)
+    return _Implementation(
+        content,
+        [(_body_terms(line) & wanted, any(cue in line for cue in (" = ", "return ", "if ", "."))) for line in code],
+        names,
+        _body_terms(" ".join(parents + names)) & wanted,
+        _body_terms((row.get("file_path") or "")[:1024].rsplit(".", 1)[0]) & wanted,
+        _body_terms(text) & wanted,
+        bool(_TEST.search(text)),
+    )
+
+
+def _support(item, part, pairs, references, weights):
+    """Prefer query terms clustered in an implementation over file-wide mentions."""
+
+    def total(hits):
+        return sum(weights[w] for w in sorted(hits))
+
+    lines = [tokens & part for tokens, _ in item.lines]
+    union = set().union(*lines)
+    top = action = close = 0
+    for i, hits in enumerate(lines):
+        if not hits:
+            continue
+        strength = total(hits)
+        top = max(top, strength)
+        if item.lines[i][1]:
+            action = max(action, strength)
+        close = max(close, total(set().union(*lines[i : i + 4])))
+    symbols = item.symbols & part
+    path = item.path & part
+    exact = any("_" in w or len(w) >= 9 for w in symbols)
+    referenced = any(name in references and _body_terms(name) & part for name in item.identifiers)
+    phrase = any(
+        tuple(t for w in _CAMEL.sub("_", name).split("_") for t in sorted(_body_terms(w))) in pairs
+        for name in item.identifiers
+    )
+    score = (
+        total(union | symbols)
+        + 1.5 * action
+        + 0.3 * top
+        + 0.2 * close
+        + 0.6 * total(symbols)
+        + 0.35 * total(path)
+        + 0.15 * total(item.words & part)
+        + 3 * (exact + referenced + phrase)
+    )
+    return score * (0.55 if item.test else 1), len(union | symbols | path) >= 2 and top > 1.5
+
+
+def _recover(query, clauses, keyed, visible, selected, protected, wide_ranks):
+    """Fill weak slots from the same verified pool. No extra queries or expanded spans."""
+    promoted = set(selected) - set(visible)
+    # Keep every earlier promotion, clause winner, channel safeguard and exact hit.
+    replaceable = (set(visible) & set(selected)) - protected - {visible[0]}
+    if len(promoted) >= 2 or not replaceable:
+        return selected
+    ranks = {key: wide_ranks.get(row["ref_id"], _MAX_ROWS + 1) for key, row in keyed.items()}
+    wanted = {_stem(w) for part in clauses for w in part}
+    data = {key: _implementation(row, wanted) for key, row in keyed.items()}
+    counts = Counter(word for item in data.values() for word in item.words)
+    weights = {w: 1 + 0.35 * math.log((len(data) + 1) / (1 + counts[w])) for w in wanted}
+    references = {w for key in visible for w in _IDENTIFIER.findall(data[key].content) if len(w) >= 8}
+    support = dict.fromkeys(replaceable, 0.0)
+    proposals = {}
+    for clause, tokens in zip(split_question(query), clauses, strict=True):
+        part = {_stem(w) for w in tokens}
+        words = [w for token in re.findall("[A-Za-z]+", _CAMEL.sub("_", clause)) for w in sorted(_body_terms(token))]
+        pairs = set(zip(words, words[1:]))
+        scores = {key: _support(item, part, pairs, references, weights) for key, item in data.items()}
+        best = max(selected, key=lambda key: scores[key][0])
+        for key in replaceable:
+            support[key] = max(support[key], scores[key][0] / max(1, scores[best][0]))
+
+        def vote(key):
+            return scores[key][0] * (1 + 0.5 / (1 + ranks[key] / len(visible)))
+
+        more = [key for key in keyed if key not in visible and key not in selected and scores[key][1]]
+        if not more:
+            continue
+        more.sort(key=vote, reverse=True)
+        winner = more[0]
+        ratio = vote(winner) / max(7, vote(best))
+        if ratio < 0.55:
+            continue
+        # A clear lead over other challengers matters only with adequate absolute support.
+        runner_up = max(6, vote(more[1]) if len(more) > 1 else 0)
+        strength = ratio + min(0.3, 0.5 * (vote(winner) / runner_up - 1))
+        if best not in visible:
+            strength *= 0.75
+        if strength >= 0.75 and strength > proposals.get(winner, (0,))[0]:
+            # Require at least 50% more support for this part than the row being displaced.
+            improves = {key for key in replaceable if scores[winner][0] >= 1.5 * scores[key][0]}
+            proposals[winner] = strength, improves
+
+    drops = sorted(replaceable, key=lambda key: (support[key] + 1 / ranks[key] + 0.5 / (visible.index(key) + 1), key))
+    # At most one additional swap and never more than two across both passes.
+    for additional in sorted(proposals, key=lambda key: (proposals[key][0], key), reverse=True):
+        strength, improves = proposals[additional]
+        for key in drops:
+            if key not in improves:
+                continue
+            # A leading wide hit needs a stronger case for removal than an ordinary tail hit.
+            if strength > 1.25 or support[key] < 0.5 or (ranks[key] > 3 and strength > support[key]):
+                return [prior for prior in selected if prior != key] + [additional]
+    return selected
