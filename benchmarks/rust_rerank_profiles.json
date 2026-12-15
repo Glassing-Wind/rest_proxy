@@ -1,0 +1,10 @@
+{
+  "exact_only": {"stage": "exact_only"},
+  "stage2": {"stage": "stage2"},
+  "stage3": {"stage": "stage3"},
+  "structure": {"stage": "stage3", "threshold_struct": 0.75},
+  "lexical": {"stage": "stage3", "threshold_lexical": 0.62},
+  "distinction": {"stage": "stage3", "threshold_query_distinction": 0.34},
+  "strict": {"stage": "stage3", "threshold_struct": 0.92, "threshold_lexical": 0.82, "threshold_query_distinction": 0.10},
+  "relaxed": {"stage": "stage3", "threshold_struct": 0.75, "threshold_lexical": 0.62, "threshold_query_distinction": 0.34}
+}
