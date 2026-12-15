@@ -64,7 +64,7 @@ class EmbeddedRuntime:
             return await owner.index(source_root, project_id, paths, embed=encoder.embed_texts,
                                      encoder_id=encoder.encoder_id, encoder_metadata=encoder.descriptor)
 
-    async def search(self, project_id: str, query: str, mode: str, limit: int):
+    async def search(self, project_id: str, query: str, mode: str, limit: int, *, multipart: bool = False):
         if mode not in {'text', 'vector', 'hybrid'} or not 1 <= limit <= 100 or not 1 <= len(query) <= 8192:
             raise ValueError('Use text/vector/hybrid, limit 1..100, and query length 1..8192')
         async with self._lock:
@@ -82,8 +82,16 @@ class EmbeddedRuntime:
                 if encoder.encoder_id != encoder_id:
                     raise ValueError('Query encoder must match the published embedding identity')
                 vector = (await encoder.embed_texts([query]))[0]
-            return await owner.search(project_id, encoder_id=encoder_id, text=query,
-                                      vector=vector, mode=mode, limit=limit)
+            fetch = limit
+            if multipart:
+                from graphrag_core.code_evidence import candidate_limit, rerank_code
+
+                fetch = candidate_limit(query, limit)
+            rows = await owner.search(project_id, encoder_id=encoder_id, text=query,
+                                      vector=vector, mode=mode, limit=fetch)
+        if fetch > limit:
+            return rerank_code(rows, query, limit)[:limit]
+        return rows
 
     async def describe_file(self, project_id: str, file_path: str, **bounds):
         async with self._lock:

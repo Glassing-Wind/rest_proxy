@@ -19,9 +19,9 @@ async def index_embedded_repository(source_root: str, project_id: str, paths: li
 
 
 async def search_embedded_repository(project_id: str, query: str, mode: str = 'hybrid',
-                                     limit: int = 10) -> list[dict]:
-    """Search only published chunks with source hashes/run citations. Text needs no model."""
-    return await get_embedded_runtime().search(project_id, query, mode, limit)
+                                     limit: int = 10, multipart: bool = False) -> list[dict]:
+    """Search published chunks. Set multipart to cover explicit follow-up questions within limit."""
+    return await get_embedded_runtime().search(project_id, query, mode, limit, multipart=multipart)
 
 
 async def describe_embedded_file(project_id: str, file_path: str, start_line: int = 1,

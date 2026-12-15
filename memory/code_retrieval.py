@@ -69,6 +69,7 @@ async def search_codebase_core(
     crate_contains: str | None = None,
     include_paths: list[str] | None = None,
     exclude_paths: list[str] | None = None,
+    multipart: bool = False,
 ) -> dict[str, Any]:
     """
     Perform core hybrid semantic + full-text search on codebase_embeddings table.
@@ -639,6 +640,10 @@ async def search_codebase_core(
 
     all_results = retrieval_metadata.cap_per_file(all_results, max_per_file)
     all_results = retrieval_metadata.cap_per_dir(all_results, max_per_dir)
+    if multipart and not multi:
+        from graphrag_core.code_evidence import rerank_code
+
+        all_results = rerank_code(all_results, query, k)
     top = all_results[:k]
 
     fallback_lines: list[str] = []

@@ -132,6 +132,7 @@ def register(mcp: FastMCP) -> None:
         crate_contains: str | None = None,
         include_paths: list|None = None,
         exclude_paths: list|None = None,
+        multipart: bool = False,
     ) -> str:
         """
         Perform a hybrid semantic search over one or more codebases simultaneously.
@@ -166,6 +167,7 @@ def register(mcp: FastMCP) -> None:
             crate_contains: Optional Cargo crate filter for Rust workspace files.
             include_paths: Optional list of glob patterns to include (file_path).
             exclude_paths: Optional list of glob patterns to exclude (file_path).
+            multipart: Opt in to covering explicit question parts within one project after filters and caps.
         """
         try:
             from embedding_service import get_embedding_service
@@ -218,6 +220,7 @@ def register(mcp: FastMCP) -> None:
                 crate_contains=crate_contains,
                 include_paths=include_paths,
                 exclude_paths=exclude_paths,
+                multipart=multipart,
             )
 
             # Check if empty results were returned

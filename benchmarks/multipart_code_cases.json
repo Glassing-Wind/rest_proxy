@@ -1,0 +1,262 @@
+{
+  "revision": "e0f0a25476e55a3f7dfcef323bd8e9703b3a1c71",
+  "cases": [
+    {
+      "id": "code-01",
+      "query": "Where is content_sha256 calculated for embedded repository chunks, and how does search verify a chunk before returning it?",
+      "targets": [
+        {
+          "path": "graphrag_core/indexing/embedded_repository.py",
+          "symbol": "chunk_sources",
+          "line": 107
+        },
+        {
+          "path": "graphrag_core/indexing/embedded_repository.py",
+          "symbol": "search",
+          "line": 156
+        }
+      ]
+    },
+    {
+      "id": "code-02",
+      "query": "How does .indexignore match a bare filename in a nested directory, and where does the watcher detect deleted files when no remaining file changed?",
+      "targets": [
+        {
+          "path": "graphrag_core/indexing/manifest.py",
+          "symbol": "matches_indexignore",
+          "line": 233
+        },
+        {
+          "path": "graphrag_core/indexing/watcher.py",
+          "symbol": "_poll_watcher",
+          "line": 248
+        }
+      ]
+    },
+    {
+      "id": "code-03",
+      "query": "Where does record_indexed_project persist the local project map and which paths does the watcher try when loading an old map?",
+      "targets": [
+        {
+          "path": "graphrag_core/indexing/registry.py",
+          "symbol": "record_indexed_project",
+          "line": 33
+        },
+        {
+          "path": "graphrag_core/indexing/watcher.py",
+          "symbol": "load_indexed_projects",
+          "line": 152
+        }
+      ]
+    },
+    {
+      "id": "code-04",
+      "query": "How does the manifest distinguish a vendor parsers directory from application source, and where does the embedded outline builder reject symlinks?",
+      "targets": [
+        {
+          "path": "graphrag_core/indexing/manifest.py",
+          "symbol": "should_skip_directory",
+          "line": 257
+        },
+        {
+          "path": "graphrag_core/indexing/embedded_outlines.py",
+          "symbol": "build_outline_snapshot",
+          "line": 42
+        }
+      ]
+    },
+    {
+      "id": "code-05",
+      "query": "What does symbol_context return for ambiguous matches, and how does call_chain mark an edge that revisits an existing symbol?",
+      "targets": [
+        {
+          "path": "graphrag_core/indexing/embedded_symbols.py",
+          "symbol": "symbol_context",
+          "line": 41
+        },
+        {
+          "path": "graphrag_core/indexing/embedded_symbols.py",
+          "symbol": "call_chain",
+          "line": 110
+        }
+      ]
+    },
+    {
+      "id": "code-06",
+      "query": "What lease duration can I request for an embedded session and how often does the client refresh it by default?",
+      "targets": [
+        {
+          "path": "graphrag_core/embedded_session_client.py",
+          "symbol": "session_operation",
+          "line": 44
+        },
+        {
+          "path": "graphrag_core/embedded_session_client.py",
+          "symbol": "refresh_loop",
+          "line": 77
+        }
+      ]
+    },
+    {
+      "id": "code-07",
+      "query": "How does the documentation indexer choose between XML and Markdown for a crawled page, and what sets the overlap when chunking falls back to line windows?",
+      "targets": [
+        {
+          "path": "tools/brain/docs/pipeline.py",
+          "symbol": "index_docs",
+          "line": 87
+        },
+        {
+          "path": "tools/brain/docs/chunking.py",
+          "symbol": "chunk_content",
+          "line": 128
+        }
+      ]
+    },
+    {
+      "id": "code-08",
+      "query": "How are documentation chunk IDs hashed, and when does index_authored_document remove the previous chunks for a URL?",
+      "targets": [
+        {
+          "path": "tools/brain/docs/pipeline.py",
+          "symbol": "_chunk_id",
+          "line": 20
+        },
+        {
+          "path": "tools/brain/docs/pipeline.py",
+          "symbol": "index_authored_document",
+          "line": 171
+        }
+      ]
+    },
+    {
+      "id": "code-09",
+      "query": "Where does the research evidence adapter validate include_ai, and how does it keep database transactions read-only in the reader subprocess?",
+      "targets": [
+        {
+          "path": "tools/brain/docs/research_evidence.py",
+          "symbol": "_encode",
+          "line": 42
+        },
+        {
+          "path": "tools/brain/docs/research_evidence.py",
+          "symbol": "_invoke",
+          "line": 77
+        }
+      ]
+    },
+    {
+      "id": "code-10",
+      "query": "Where does describe_file_impl branch when I request the source, and how does the excerpt reader avoid returning a partial line at the character limit?",
+      "targets": [
+        {
+          "path": "tools/brain/code_intel/file_describe.py",
+          "symbol": "describe_file_impl",
+          "line": 124
+        },
+        {
+          "path": "tools/brain/code_intel/file_describe.py",
+          "symbol": "read_source_excerpt",
+          "line": 99
+        }
+      ]
+    },
+    {
+      "id": "code-11",
+      "query": "How do generated files affect the reference path penalty, and where are file role labels cleaned up for the purpose summary?",
+      "targets": [
+        {
+          "path": "tools/brain/code_intel/references.py",
+          "symbol": "_reference_path_penalty",
+          "line": 42
+        },
+        {
+          "path": "tools/brain/code_intel/file_describe.py",
+          "symbol": "format_file_purpose",
+          "line": 56
+        }
+      ]
+    },
+    {
+      "id": "code-12",
+      "query": "How is the shadow snapshot digest computed, and where does recovery check that staging still matches the preview?",
+      "targets": [
+        {
+          "path": "graphrag_core/indexing/shadow_admin.py",
+          "symbol": "snapshot_digest",
+          "line": 23
+        },
+        {
+          "path": "graphrag_core/indexing/shadow_recovery.py",
+          "symbol": "recover_owned_shadow",
+          "line": 65
+        }
+      ]
+    },
+    {
+      "id": "code-13",
+      "query": "Where does the embedded indexer detect the parser language, how are the semantic chunks built, and what limits the size of each embedding batch?",
+      "targets": [
+        {
+          "path": "graphrag_core/indexing/embedded_outlines.py",
+          "symbol": "build_outline_snapshot",
+          "line": 50
+        },
+        {
+          "path": "graphrag_core/indexing/embedded_repository.py",
+          "symbol": "chunk_sources",
+          "line": 102
+        },
+        {
+          "path": "graphrag_core/indexing/embedded_repository.py",
+          "symbol": "_index_attempt",
+          "line": 118
+        }
+      ]
+    },
+    {
+      "id": "control-01",
+      "query": "Where does _save_pinned_watches write the sorted watch list?",
+      "targets": [
+        {
+          "path": "graphrag_core/indexing/watcher.py",
+          "symbol": "_save_pinned_watches",
+          "line": 74
+        }
+      ]
+    },
+    {
+      "id": "control-02",
+      "query": "How does the docs crawler derive a sitemap state key from a seed URL?",
+      "targets": [
+        {
+          "path": "tools/brain/docs/discovery.py",
+          "symbol": "_persist_state_key",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "id": "control-03",
+      "query": "Where does the embedded session client decode JSON if the MCP response has no structured content?",
+      "targets": [
+        {
+          "path": "graphrag_core/embedded_session_client.py",
+          "symbol": "decode",
+          "line": 25
+        }
+      ]
+    },
+    {
+      "id": "control-04",
+      "query": "How does _semantic_snippet skip blank lines and file headers?",
+      "targets": [
+        {
+          "path": "tools/brain/code_intel/references.py",
+          "symbol": "_semantic_snippet",
+          "line": 95
+        }
+      ]
+    }
+  ]
+}
