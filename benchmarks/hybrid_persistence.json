@@ -1,0 +1,219 @@
+{
+  "revision": "b66b0c3c9be9584f75277ac704541cb6a18e2dfd",
+  "cases": [
+    {
+      "id": "persistence-01",
+      "query": "Where does LocalTrade pass its own ID to the custom data writer, and how does the wrapper serialize a dictionary for storage?",
+      "targets": [
+        {
+          "path": "freqtrade/persistence/trade_model.py",
+          "symbol": "set_custom_data",
+          "line": 1392
+        },
+        {
+          "path": "freqtrade/persistence/custom_data.py",
+          "symbol": "set_custom_data",
+          "line": 151
+        }
+      ]
+    },
+    {
+      "id": "persistence-02",
+      "query": "How does CustomDataWrapper restore a Boolean from stored text, and where does a trade return the caller's default for a missing custom key?",
+      "targets": [
+        {
+          "path": "freqtrade/persistence/custom_data.py",
+          "symbol": "_convert_custom_data",
+          "line": 97
+        },
+        {
+          "path": "freqtrade/persistence/trade_model.py",
+          "symbol": "get_custom_data",
+          "line": 1404
+        }
+      ]
+    },
+    {
+      "id": "persistence-03",
+      "query": "Where does deleting a trade remove its individual orders, and how does the custom data cleanup restrict deletion to that trade?",
+      "targets": [
+        {
+          "path": "freqtrade/persistence/trade_model.py",
+          "symbol": "delete",
+          "line": 1787
+        },
+        {
+          "path": "freqtrade/persistence/custom_data.py",
+          "symbol": "delete_custom_data",
+          "line": 116
+        }
+      ]
+    },
+    {
+      "id": "persistence-04",
+      "query": "How does PairLocks round a requested lock expiry to the next candle, and where does the stored PairLock expose its end time in UTC?",
+      "targets": [
+        {
+          "path": "freqtrade/persistence/pairlock_middleware.py",
+          "symbol": "lock_pair",
+          "line": 54
+        },
+        {
+          "path": "freqtrade/persistence/pairlock.py",
+          "symbol": "lock_end_time_utc",
+          "line": 35
+        }
+      ]
+    },
+    {
+      "id": "persistence-05",
+      "query": "Where does the pair lock middleware fetch active locks from the database, and how does the query include locks for both directions when a specific side is requested?",
+      "targets": [
+        {
+          "path": "freqtrade/persistence/pairlock_middleware.py",
+          "symbol": "get_pair_locks",
+          "line": 93
+        },
+        {
+          "path": "freqtrade/persistence/pairlock.py",
+          "symbol": "query_pair_locks",
+          "line": 62
+        }
+      ]
+    },
+    {
+      "id": "persistence-06",
+      "query": "How does entering FtNoDBContext disable database access for a given timeframe, and where does a new pair lock get saved in memory during backtesting?",
+      "targets": [
+        {
+          "path": "freqtrade/persistence/usedb_context.py",
+          "symbol": "__enter__",
+          "line": 32
+        },
+        {
+          "path": "freqtrade/persistence/pairlock_middleware.py",
+          "symbol": "lock_pair",
+          "line": 75
+        }
+      ]
+    },
+    {
+      "id": "persistence-07",
+      "query": "Where does KeyValueStore mark a new timestamp as a datetime value, and how does the dedicated datetime getter restore its UTC timezone?",
+      "targets": [
+        {
+          "path": "freqtrade/persistence/key_value_store.py",
+          "symbol": "store_value",
+          "line": 75
+        },
+        {
+          "path": "freqtrade/persistence/key_value_store.py",
+          "symbol": "get_datetime_value",
+          "line": 161
+        }
+      ]
+    },
+    {
+      "id": "persistence-08",
+      "query": "Where does an order reject a CCXT update with a mismatched ID, and how does the batch update path commit a successful change?",
+      "targets": [
+        {
+          "path": "freqtrade/persistence/trade_model.py",
+          "symbol": "update_from_ccxt_object",
+          "line": 203
+        },
+        {
+          "path": "freqtrade/persistence/trade_model.py",
+          "symbol": "update_orders",
+          "line": 336
+        }
+      ]
+    },
+    {
+      "id": "persistence-09",
+      "query": "How does LocalTrade add an open backtest trade to the per-pair list, and where is it removed from that list when the trade closes?",
+      "targets": [
+        {
+          "path": "freqtrade/persistence/trade_model.py",
+          "symbol": "add_bt_trade",
+          "line": 1523
+        },
+        {
+          "path": "freqtrade/persistence/trade_model.py",
+          "symbol": "close_bt_trade",
+          "line": 1514
+        }
+      ]
+    },
+    {
+      "id": "persistence-10",
+      "query": "Where does the database trade proxy add an opening date cutoff, and how does the offline trade proxy apply the same filter in memory?",
+      "targets": [
+        {
+          "path": "freqtrade/persistence/trade_model.py",
+          "symbol": "get_trades_proxy",
+          "line": 1827
+        },
+        {
+          "path": "freqtrade/persistence/trade_model.py",
+          "symbol": "get_trades_proxy",
+          "line": 1503
+        }
+      ]
+    },
+    {
+      "id": "persistence-11",
+      "query": "How does the trade query defer loading related orders when they are excluded, and where does get_trades execute the resulting query for scalar rows?",
+      "targets": [
+        {
+          "path": "freqtrade/persistence/trade_model.py",
+          "symbol": "get_trades_query",
+          "line": 1860
+        },
+        {
+          "path": "freqtrade/persistence/trade_model.py",
+          "symbol": "get_trades",
+          "line": 1877
+        }
+      ]
+    },
+    {
+      "id": "persistence-12",
+      "query": "Where does the trade model truncate an oversized entry tag to fit its column, and how does the entry tag performance report specify a fallback group for missing tags?",
+      "targets": [
+        {
+          "path": "freqtrade/persistence/trade_model.py",
+          "symbol": "validate_string_len",
+          "line": 1782
+        },
+        {
+          "path": "freqtrade/persistence/trade_model.py",
+          "symbol": "get_enter_tag_performance",
+          "line": 2030
+        }
+      ]
+    },
+    {
+      "id": "persistence-control-01",
+      "query": "How does the pair lock middleware sort active locks to find the latest expiry?",
+      "targets": [
+        {
+          "path": "freqtrade/persistence/pairlock_middleware.py",
+          "symbol": "get_pair_longest_lock",
+          "line": 115
+        }
+      ]
+    },
+    {
+      "id": "persistence-control-02",
+      "query": "Where does KeyValueStore delete an existing record from its session?",
+      "targets": [
+        {
+          "path": "freqtrade/persistence/key_value_store.py",
+          "symbol": "delete_value",
+          "line": 100
+        }
+      ]
+    }
+  ]
+}

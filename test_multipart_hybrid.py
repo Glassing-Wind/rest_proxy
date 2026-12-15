@@ -14,6 +14,7 @@ from scripts.benchmark_multipart_hybrid import (
     ORIGINAL,
     POOL,
     PRESERVATION,
+    RECOVERY_PROJECTS,
     ResponseAudit,
     anchored_replay,
     candidate_limit,
@@ -83,7 +84,7 @@ class BenchmarkGuards(unittest.TestCase):
 
 class LiveReports(unittest.TestCase):
     def test_frozen_inputs_budget_and_paired_totals(self):
-        for directory, projects in ((REPORTS, ORIGINAL), (CURRENT, PRESERVATION), (RECOVERY, LANGUAGES)):
+        for directory, projects in ((REPORTS, ORIGINAL), (CURRENT, PRESERVATION), (RECOVERY, RECOVERY_PROJECTS)):
             for name in projects:
                 with self.subTest(name=name, directory=directory.name):
                     self.check_report(directory, name)

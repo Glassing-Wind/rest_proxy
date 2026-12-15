@@ -41,6 +41,8 @@ ORIGINAL = tuple(LANGUAGES)
 LANGUAGES.update(axum_siblings="rust", pydantic_models="python")
 PRESERVATION = tuple(LANGUAGES)
 LANGUAGES.update(uv_client="rust", pydantic_graph="python")
+RECOVERY_PROJECTS = tuple(LANGUAGES)
+LANGUAGES.update(persistence="python")
 LEGACY_MODES = ("text", "vector", "baseline", "wide_head", "multipart", "anchored", "pool")
 PRESERVATION_MODES = (*LEGACY_MODES, "wide_ranked")
 MODES = (*PRESERVATION_MODES, "previous")
@@ -48,6 +50,8 @@ MODES = (*PRESERVATION_MODES, "previous")
 
 def include(name: str, path: str) -> bool:
     parts = Path(path).parts
+    if name == "persistence":
+        return path.startswith("freqtrade/persistence/") and path.endswith(".py")
     if name == "uv_client":
         return path.startswith("crates/uv-client/src/") and path.endswith(".rs")
     if name == "pydantic_graph":
