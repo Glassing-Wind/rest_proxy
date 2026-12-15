@@ -157,7 +157,7 @@ def main():
         raw = ((args.directory if project in FRESH else ARCHIVE) / f"{project}.json").read_bytes()
         fingerprints[project] = live.digest(raw)
         if project in FRESH:
-            (args.output / f"{project}.json").write_bytes(raw)
+            (args.output / f"corpus-{project}.json").write_bytes(raw)
     summary = summarize(cases)
     output = dict(
         summary=summary,

@@ -1,0 +1,86 @@
+{
+  "inputs": {
+    "fresh": "28af263fc33e3f9726661a5e15d563082ee12dfbe96988fe4fc1306bcad210fb",
+    "fresh_python": "e1ffb013a5c7c586a50f7e37d108a6ada293a5e2c80f86b0fcb33ac8d80546c9"
+  },
+  "native_sha256": "27281fe7902f84a5d5c50e64e69f2133b173fa073dabeb2c1ca1a4f92b2b1c25",
+  "ranker_sha256": "719e72b249f63272c8f80b4c075c8c0545e6bac129d671c8d80778b7b53cf4dd",
+  "summary": {
+    "default": {
+      "active": 32,
+      "changed": 25,
+      "complete": 20,
+      "control_hits": 5,
+      "controls": 6,
+      "gained": [],
+      "hits": 59,
+      "lost": [
+        "fresh/resolver-13@crates/uv-resolver/src/pubgrub/priority.rs:225",
+        "fresh_python/fresh-python-01@freqtrade/plugins/pairlist/RemotePairList.py:63",
+        "fresh_python/fresh-python-05@freqtrade/plugins/pairlist/IPairList.py:206",
+        "fresh_python/fresh-python-06@freqtrade/plugins/pairlist/OffsetFilter.py:69",
+        "fresh_python/fresh-python-13@freqtrade/plugins/protectionmanager.py:84"
+      ],
+      "native_calls": 0,
+      "outcomes": {},
+      "questions": 34,
+      "targets": 75,
+      "vs_rules_order_changes": 25
+    },
+    "multipart": {
+      "active": 32,
+      "changed": 0,
+      "complete": 24,
+      "control_hits": 5,
+      "controls": 6,
+      "gained": [],
+      "hits": 64,
+      "lost": [],
+      "native_calls": 0,
+      "outcomes": {},
+      "questions": 34,
+      "targets": 75,
+      "vs_rules_order_changes": 3
+    },
+    "rules": {
+      "active": 32,
+      "changed": 3,
+      "complete": 24,
+      "control_hits": 5,
+      "controls": 6,
+      "gained": [],
+      "hits": 64,
+      "lost": [],
+      "native_calls": 0,
+      "outcomes": {
+        "bypass": 2,
+        "changed": 3,
+        "no_gap": 15,
+        "protected": 14
+      },
+      "questions": 34,
+      "targets": 75,
+      "vs_rules_order_changes": 0
+    },
+    "selective": {
+      "active": 32,
+      "changed": 3,
+      "complete": 24,
+      "control_hits": 5,
+      "controls": 6,
+      "gained": [],
+      "hits": 64,
+      "lost": [],
+      "native_calls": 3,
+      "outcomes": {
+        "bypass": 2,
+        "changed": 3,
+        "no_gap": 15,
+        "protected": 14
+      },
+      "questions": 34,
+      "targets": 75,
+      "vs_rules_order_changes": 2
+    }
+  }
+}

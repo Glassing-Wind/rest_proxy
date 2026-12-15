@@ -72,3 +72,60 @@ class EvidenceTests(TestCase):
             with self.assertRaises(ValueError):
                 self.run_pass()
         self.assertTrue(all(v is False for v in json.loads(pack.trace_diverse_texts.call_args.args[-1]).values()))
+
+
+class FrozenResultsTests(TestCase):
+    def test_all_anchored_slots_and_scores(self):
+        import hashlib
+        from pathlib import Path
+
+        here = Path(__file__).resolve().parent
+        dest = here / "benchmarks/reports/2026-12-15/selective-rust"
+        for group in ("fresh", "reviewed"):
+            report = json.loads((dest / f"{group}.json").read_bytes())
+            self.assertEqual(
+                report["ranker_sha256"],
+                hashlib.sha256((here / "graphrag_core/selective_rust.py").read_bytes()).hexdigest(),
+            )
+            original = {}
+            for project, fingerprint in report["inputs"].items():
+                path = (
+                    dest / f"corpus-{project}.json"
+                    if group == "fresh"
+                    else dest.parents[1] / "2026-12-14/hybrid-context" / f"{project}.json"
+                )
+                self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), fingerprint)
+                doc = json.loads(path.read_bytes())
+                for case in doc["cases"]:
+                    original[project + "/" + case["id"]] = case
+            records = [json.loads(line) for line in (dest / f"{group}.jsonl").read_text().splitlines()]
+            self.assertEqual(len(records), len(original))
+            self.assertEqual({r["key"] for r in records}, set(original))
+            for rec in records:
+                old = original[rec["key"]]
+                current = rec["arms"]["multipart"]
+                self.assertEqual(current["ids"], [v["ref_id"] for v in old["results"]["multipart"]])
+                self.assertEqual(current["positions"], [v["positions"]["multipart"] for v in old["targets"]])
+                protected = set(current["ids"]) - set(rec["arms"]["default"]["ids"])
+                for mode in ("rules", "selective"):
+                    row = rec["arms"][mode]
+                    self.assertEqual(len(set(row["ids"])), 5)
+                    self.assertEqual(len(row["ids"]), 5)
+                    self.assertEqual(row["ids"][:2], current["ids"][:2])
+                    self.assertTrue(protected.issubset(row["ids"]))
+                    if row["receipt"]["status"] == "changed":
+                        drop = row["receipt"]["removed"]
+                        self.assertEqual(row["ids"][:-1], [k for k in current["ids"] if k != drop])
+                        self.assertEqual(row["ids"][-1], row["added_citation"]["ref_id"])
+                    else:
+                        self.assertEqual(row["ids"], current["ids"])
+                    if not rec["active"] or len(rec["labels"]) == 1:
+                        self.assertEqual(row["ids"], current["ids"])
+                    for prev, now in zip(current["positions"], row["positions"], strict=True):
+                        if prev:
+                            self.assertTrue(now)
+                            self.assertEqual(current["ids"][prev - 1], row["ids"][now - 1])
+            for mode, summary in report["summary"].items():
+                multi = [r["arms"][mode]["positions"] for r in records if len(r["labels"]) > 1]
+                self.assertEqual(sum(sum(map(bool, x)) for x in multi), summary["hits"])
+                self.assertEqual(sum(map(all, multi)), summary["complete"])

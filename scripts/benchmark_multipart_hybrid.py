@@ -43,7 +43,8 @@ PRESERVATION = tuple(LANGUAGES)
 LANGUAGES.update(uv_client="rust", pydantic_graph="python")
 RECOVERY_PROJECTS = tuple(LANGUAGES)
 LANGUAGES.update(persistence="python", uv_filename="rust")
-LANGUAGES.update(fresh="rust", fresh_python="python")
+# Keep the previous archive's project manifest fixed.
+BENCHMARK_LANGUAGES = dict(LANGUAGES, fresh="rust", fresh_python="python")
 LEGACY_MODES = ("text", "vector", "baseline", "wide_head", "multipart", "anchored", "pool")
 PRESERVATION_MODES = (*LEGACY_MODES, "wide_ranked")
 MODES = (*PRESERVATION_MODES, "previous")
@@ -113,7 +114,7 @@ def corpus(name: str, repo: Path, source: Path, revision: str) -> dict[str, str]
 
 
 def anchor_line(name: str, source: Path, target: dict) -> str:
-    if LANGUAGES[name] == "python":
+    if BENCHMARK_LANGUAGES[name] == "python":
         return verified_anchor(source, target)
     import tree_sitter_language_pack as ts
 
@@ -121,7 +122,7 @@ def anchor_line(name: str, source: Path, target: dict) -> str:
     if not path.is_relative_to(source.resolve()):
         raise ValueError("Anchor outside corpus")
     blob = path.read_bytes()
-    tree = ts.get_parser(LANGUAGES[name]).parse(blob)
+    tree = ts.get_parser(BENCHMARK_LANGUAGES[name]).parse(blob)
     line = target["line"] - 1
     lines = blob.split(b"\n")
     if line < 0 or line >= len(lines) or not lines[line].strip():
@@ -337,7 +338,7 @@ async def benchmark(name: str, repo: Path, fingerprint: str, directory: Path, ti
     return {
         "project": name,
         "revision": revision,
-        "language": LANGUAGES[name],
+        "language": BENCHMARK_LANGUAGES[name],
         "fixture_sha256": fixture_hashes,
         "corpus_sha256": digest(json.dumps(hashes, sort_keys=True).encode()),
         "files": len(hashes),
@@ -360,7 +361,7 @@ async def benchmark(name: str, repo: Path, fingerprint: str, directory: Path, ti
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--artifact", required=True, type=Path)
-    parser.add_argument("--project", choices=LANGUAGES, required=True)
+    parser.add_argument("--project", choices=BENCHMARK_LANGUAGES, required=True)
     parser.add_argument("--repo", type=Path, help="Local checkout of the named Git repository")
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--timings", type=Path, help="Optional paired timing log, separate from deterministic results")
