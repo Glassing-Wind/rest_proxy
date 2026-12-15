@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from collections.abc import Mapping
-
+import json
 import re
 
 from graphrag_core.multipart import Evidence, rank_clause, select_evidence, split_question
@@ -59,7 +59,14 @@ def candidate_limit(query: str, k: int) -> int:
 
 def _symbol_terms(row: dict, content: str) -> tuple[set[str], bool]:
     """Use only chunk-local identifiers. File-wide symbol lists can leak across sibling definitions."""
-    meta = row.get("metadata") or row.get("_meta")
+    meta = row.get("_meta")
+    if not isinstance(meta, Mapping):
+        meta = row.get("metadata")
+        if isinstance(meta, str) and len(meta) <= 32768:
+            try:
+                meta = json.loads(meta)
+            except (ValueError, RecursionError):
+                meta = None
     context = meta.get("context_path", ()) if isinstance(meta, Mapping) else ()
     parent = context[-1] if isinstance(context, (list, tuple)) and context else None
     enclosing = _terms(parent[:256]) if isinstance(parent, str) else set()

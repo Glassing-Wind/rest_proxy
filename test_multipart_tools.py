@@ -9,7 +9,6 @@ from unittest import mock
 
 from mcp.server.fastmcp import FastMCP
 
-import memory
 from memory.embedded_runtime import EmbeddedRuntime
 from test_search_codebase_tool import FakeMemoryStore, load_module
 from tools.brain import embedded
@@ -63,7 +62,6 @@ class MultipartToolTests(unittest.IsolatedAsyncioTestCase):
             "graph_bootstrap": SimpleNamespace(require_driver=mock.AsyncMock(return_value=None), _NEO4J_DB="fake"),
         }
         self.enterContext(mock.patch.dict(sys.modules, modules))
-        self.enterContext(mock.patch.object(memory, "store", store._store_module, create=True))
         self.enterContext(
             mock.patch.object(semantic._core_module.retrieval_loaders, "load_cargo_crate_rows", return_value={})
         )

@@ -1,5 +1,6 @@
 """Offline checks for the anchor and accounting semantics of the code benchmark."""
 
+import hashlib
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -61,6 +62,38 @@ class TestCodeAnchors(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(score["pool"], {"hits": 2, "complete": 1})
         self.assertEqual([r["line"] for r in score["gained"]], [3])
         self.assertEqual([r["line"] for r in score["lost"]], [2])
+
+
+class RecordedCodeRetrieval(unittest.TestCase):
+    def test_heldout_sources_and_paired_coverage(self):
+        folder = Path(__file__).resolve().parent / "benchmarks"
+        reports = folder / "reports/2026-12-14"
+        source_sets = []
+        for variant, fixture, hits in (
+            ("pilot", "cases", (21, 20)),
+            ("code", "cases", (21, 24)),
+            ("holdout", "holdout", (20, 22)),
+        ):
+            raw = (folder / f"multipart_code_{fixture}.json").read_bytes()
+            report = json.loads((reports / f"multipart-{variant}.json").read_bytes())
+            self.assertEqual(report["fixture_sha256"], hashlib.sha256(raw).hexdigest())
+            cases = report["cases"]
+            self.assertEqual([c["id"] for c in cases], [c["id"] for c in json.loads(raw)["cases"]])
+            for c in cases:
+                self.assertEqual(c["baseline"][0], c["multipart"][0])
+                self.assertEqual(len(c["multipart"]), 5)
+                self.assertEqual(len({row["ref_id"] for row in c["multipart"]}), 5)
+                if len(c["targets"]) == 1:
+                    self.assertEqual(c["baseline"], c["multipart"])
+            full = summarize(cases)
+            self.assertEqual(full, report["summary"]["all"])
+            self.assertEqual(full["baseline_changed_at_50"], [])
+            multi = summarize([c for c in cases if len(c["targets"]) > 1])
+            self.assertEqual((multi["baseline"]["hits"], multi["multipart"]["hits"]), hits)
+            if variant != "pilot":
+                self.assertFalse(full["lost"])
+                source_sets.append({t["path"] for c in cases for t in c["targets"]})
+        self.assertTrue(source_sets[0].isdisjoint(source_sets[1]))
 
 
 if __name__ == "__main__":

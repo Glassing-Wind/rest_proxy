@@ -80,7 +80,14 @@ class FakeMemoryStore:
     async def search_codebase_core(self, *args, **kwargs):
         assert self._core_module is not None
         assert self._store_module is not None
-        with mock.patch.dict(sys.modules, {"memory.store": self._store_module}):
+        # A preceding embedded-runtime test may have imported the real store.
+        # "import memory.store as ..." can then follow the parent's cached attribute.
+        import memory
+
+        with (
+            mock.patch.dict(sys.modules, {"memory.store": self._store_module}),
+            mock.patch.object(memory, "store", self._store_module, create=True),
+        ):
             return await self._core_module.search_codebase_core(*args, **kwargs)
 
 

@@ -1,0 +1,1389 @@
+{
+  "cases": [
+    {
+      "baseline": [
+        {
+          "end": 187,
+          "path": "tools/brain/search/graph_query.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/graph_query.py:7806178f18e7e0",
+          "sha256": "e9e6230ba69afc684548d32259a6ab0083e06a507bea58ba52387fc6ab0e140b",
+          "start": 160
+        },
+        {
+          "end": 300,
+          "path": "graphrag_core/indexing/embedded_repository.py",
+          "ref_id": "multipart-code:v6:graphrag_core/indexing/embedded_repository.py:876d4782ffcfb8",
+          "sha256": "bab4d09a4c30ea5085210f194b4ec198b9cd0f21bd2c06271f70959642433442",
+          "start": 264
+        },
+        {
+          "end": 3186,
+          "path": "tools/brain/code_intel/core.py",
+          "ref_id": "multipart-code:v6:tools/brain/code_intel/core.py:36449a91ecafa8",
+          "sha256": "c4d2477bf455f1173f11d94e2ad3d1970ace8ef7f075e4bce6e10593fda91b5f",
+          "start": 3165
+        },
+        {
+          "end": 191,
+          "path": "tools/brain/graph/tools.py",
+          "ref_id": "multipart-code:v6:tools/brain/graph/tools.py:20f0fc546d5213",
+          "sha256": "6a6f674e6a53f72d27a95e6f86fa6cc528b5e4397691c29dc77c68e7c8a1929f",
+          "start": 153
+        },
+        {
+          "end": 1304,
+          "path": "tools/brain/code_intel/core.py",
+          "ref_id": "multipart-code:v6:tools/brain/code_intel/core.py:1b6d0e789f2212",
+          "sha256": "2c522abc47ac0f085c72c8d6bfd5d858660db58ee8753602e9958f8f58038fe4",
+          "start": 1275
+        }
+      ],
+      "id": "holdout-01",
+      "multipart": [
+        {
+          "end": 187,
+          "path": "tools/brain/search/graph_query.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/graph_query.py:7806178f18e7e0",
+          "sha256": "e9e6230ba69afc684548d32259a6ab0083e06a507bea58ba52387fc6ab0e140b",
+          "start": 160
+        },
+        {
+          "end": 300,
+          "path": "graphrag_core/indexing/embedded_repository.py",
+          "ref_id": "multipart-code:v6:graphrag_core/indexing/embedded_repository.py:876d4782ffcfb8",
+          "sha256": "bab4d09a4c30ea5085210f194b4ec198b9cd0f21bd2c06271f70959642433442",
+          "start": 264
+        },
+        {
+          "end": 3186,
+          "path": "tools/brain/code_intel/core.py",
+          "ref_id": "multipart-code:v6:tools/brain/code_intel/core.py:36449a91ecafa8",
+          "sha256": "c4d2477bf455f1173f11d94e2ad3d1970ace8ef7f075e4bce6e10593fda91b5f",
+          "start": 3165
+        },
+        {
+          "end": 191,
+          "path": "tools/brain/graph/tools.py",
+          "ref_id": "multipart-code:v6:tools/brain/graph/tools.py:20f0fc546d5213",
+          "sha256": "6a6f674e6a53f72d27a95e6f86fa6cc528b5e4397691c29dc77c68e7c8a1929f",
+          "start": 153
+        },
+        {
+          "end": 377,
+          "path": "memory/embedded_runtime.py",
+          "ref_id": "multipart-code:v6:memory/embedded_runtime.py:82f2a5f7d50e7d",
+          "sha256": "c0c4ee4ad6fea8ab508de3b0a795a74b73d19bf8e59c7380a93fa0eec22e88d8",
+          "start": 353
+        }
+      ],
+      "pool_head": [
+        "multipart-code:v6:tools/brain/search/graph_query.py:7806178f18e7e0",
+        "multipart-code:v6:graphrag_core/indexing/embedded_repository.py:876d4782ffcfb8",
+        "multipart-code:v6:tools/brain/code_intel/core.py:36449a91ecafa8",
+        "multipart-code:v6:tools/brain/graph/tools.py:20f0fc546d5213",
+        "multipart-code:v6:tools/brain/code_intel/core.py:1b6d0e789f2212"
+      ],
+      "pool_sha256": "44a23d7ab6545c6761a567b35549e5ec6f8f1299bdcf27815df781ad27a31ebf",
+      "pool_size": 50,
+      "targets": [
+        {
+          "anchor_sha256": "cc16ee909cdd8eace566c5a8217bf9d0bf5476bde11b0c6d4fc71ae2c1450040",
+          "baseline": null,
+          "line": 13,
+          "multipart": null,
+          "path": "memory/storage_config.py",
+          "pool": 11,
+          "symbol": "embedded_graph_selected"
+        },
+        {
+          "anchor_sha256": "1a1e380897e6c1f05388cdd84dc0dc8d36190bf2319429bdefe497c1ad895f96",
+          "baseline": 1,
+          "line": 173,
+          "multipart": 1,
+          "path": "tools/brain/search/graph_query.py",
+          "pool": 1,
+          "symbol": "resolve_graph_project"
+        }
+      ]
+    },
+    {
+      "baseline": [
+        {
+          "end": 57,
+          "path": "graphrag_core/indexing/shadow_admin.py",
+          "ref_id": "multipart-code:v6:graphrag_core/indexing/shadow_admin.py:5a2fa2c7862d93",
+          "sha256": "d125a3c7c3cf678f857a58fc599ce8ddcfde23010dbe20de4b077da62a1df790",
+          "start": 28
+        },
+        {
+          "end": 228,
+          "path": "graphrag_core/indexing/watcher.py",
+          "ref_id": "multipart-code:v6:graphrag_core/indexing/watcher.py:9d4d86bc16df88",
+          "sha256": "7fbdf6da0c8e85cad526444e0df309371804ab2eab0cf1360365db52945998ca",
+          "start": 200
+        },
+        {
+          "end": 314,
+          "path": "memory/embedded_runtime.py",
+          "ref_id": "multipart-code:v6:memory/embedded_runtime.py:30f285b3e8e7f4",
+          "sha256": "cfe2c1bc7fc6e1bcdd72c972abdcff48ae46eb21a06eb9b11cfe63257fcd5f4d",
+          "start": 287
+        },
+        {
+          "end": 101,
+          "path": "tools/brain/embedded.py",
+          "ref_id": "multipart-code:v6:tools/brain/embedded.py:2eff2ca91c0bb1",
+          "sha256": "a5b4164d045b0b45d414e1b8f059e94e8c9cc1d2856322cbadfb68aebc5b7348",
+          "start": 70
+        },
+        {
+          "end": 264,
+          "path": "graphrag_core/indexing/watcher.py",
+          "ref_id": "multipart-code:v6:graphrag_core/indexing/watcher.py:383552f0eafdfe",
+          "sha256": "956e7a8ab99676d94217bdae8aada1e235ae33f6cd9db5985a92b228f8222b2b",
+          "start": 229
+        }
+      ],
+      "id": "holdout-02",
+      "multipart": [
+        {
+          "end": 57,
+          "path": "graphrag_core/indexing/shadow_admin.py",
+          "ref_id": "multipart-code:v6:graphrag_core/indexing/shadow_admin.py:5a2fa2c7862d93",
+          "sha256": "d125a3c7c3cf678f857a58fc599ce8ddcfde23010dbe20de4b077da62a1df790",
+          "start": 28
+        },
+        {
+          "end": 228,
+          "path": "graphrag_core/indexing/watcher.py",
+          "ref_id": "multipart-code:v6:graphrag_core/indexing/watcher.py:9d4d86bc16df88",
+          "sha256": "7fbdf6da0c8e85cad526444e0df309371804ab2eab0cf1360365db52945998ca",
+          "start": 200
+        },
+        {
+          "end": 314,
+          "path": "memory/embedded_runtime.py",
+          "ref_id": "multipart-code:v6:memory/embedded_runtime.py:30f285b3e8e7f4",
+          "sha256": "cfe2c1bc7fc6e1bcdd72c972abdcff48ae46eb21a06eb9b11cfe63257fcd5f4d",
+          "start": 287
+        },
+        {
+          "end": 101,
+          "path": "tools/brain/embedded.py",
+          "ref_id": "multipart-code:v6:tools/brain/embedded.py:2eff2ca91c0bb1",
+          "sha256": "a5b4164d045b0b45d414e1b8f059e94e8c9cc1d2856322cbadfb68aebc5b7348",
+          "start": 70
+        },
+        {
+          "end": 264,
+          "path": "graphrag_core/indexing/watcher.py",
+          "ref_id": "multipart-code:v6:graphrag_core/indexing/watcher.py:383552f0eafdfe",
+          "sha256": "956e7a8ab99676d94217bdae8aada1e235ae33f6cd9db5985a92b228f8222b2b",
+          "start": 229
+        }
+      ],
+      "pool_head": [
+        "multipart-code:v6:graphrag_core/indexing/shadow_admin.py:5a2fa2c7862d93",
+        "multipart-code:v6:graphrag_core/indexing/watcher.py:9d4d86bc16df88",
+        "multipart-code:v6:memory/embedded_runtime.py:30f285b3e8e7f4",
+        "multipart-code:v6:tools/brain/embedded.py:2eff2ca91c0bb1",
+        "multipart-code:v6:graphrag_core/indexing/watcher.py:383552f0eafdfe"
+      ],
+      "pool_sha256": "73213c9a5e156aeccd35638b66d0dabdb31e5f9d3cc7b4b1d0f103948df282df",
+      "pool_size": 50,
+      "targets": [
+        {
+          "anchor_sha256": "198b4942996dfaf5e271588e652fa66a0ed851642fef46a76365ad6591f964ef",
+          "baseline": null,
+          "line": 33,
+          "multipart": null,
+          "path": "memory/embedded_watch.py",
+          "pool": 14,
+          "symbol": "changed_paths"
+        },
+        {
+          "anchor_sha256": "c2e185628748334c5966bf9f272cfaa14a6e91326b15c59efd0d9e139a25145f",
+          "baseline": 3,
+          "line": 305,
+          "multipart": 3,
+          "path": "memory/embedded_runtime.py",
+          "pool": 3,
+          "symbol": "watch_tick"
+        }
+      ]
+    },
+    {
+      "baseline": [
+        {
+          "end": 58,
+          "path": "memory/embedded_jobs.py",
+          "ref_id": "multipart-code:v6:memory/embedded_jobs.py:aa320aefbb42a5",
+          "sha256": "79de457c4f1575f5f9cfd03e68903cbc2fade787c44342448b91793e29f35695",
+          "start": 28
+        },
+        {
+          "end": 183,
+          "path": "memory/task_registry.py",
+          "ref_id": "multipart-code:v6:memory/task_registry.py:faf6614aca50cc",
+          "sha256": "f35aca046ff8fe40e9e9b939db8b5624aae49791161ad2e4b6f6eaacc07f3757",
+          "start": 171
+        },
+        {
+          "end": 86,
+          "path": "memory/embedded_jobs.py",
+          "ref_id": "multipart-code:v6:memory/embedded_jobs.py:6946253b470f7f",
+          "sha256": "637e2cf6b22f704d302fa3467bb2f6dab1e787669486bc80315ab6a04aaabb57",
+          "start": 59
+        },
+        {
+          "end": 33,
+          "path": "memory/embedded_owner.py",
+          "ref_id": "multipart-code:v6:memory/embedded_owner.py:3d4a1c1a9adef4",
+          "sha256": "427fb581e9604909d556acb2d9f655c73f29b9fe2d44c78cb44400c21dcdafdd",
+          "start": 1
+        },
+        {
+          "end": 91,
+          "path": "graphrag_core/indexing/embedded_repository.py",
+          "ref_id": "multipart-code:v6:graphrag_core/indexing/embedded_repository.py:b01b3faa86e1f3",
+          "sha256": "e457bcbc283dddae66e02694a001a231ff20c19c68a4764baa8051c984016675",
+          "start": 62
+        }
+      ],
+      "id": "holdout-03",
+      "multipart": [
+        {
+          "end": 58,
+          "path": "memory/embedded_jobs.py",
+          "ref_id": "multipart-code:v6:memory/embedded_jobs.py:aa320aefbb42a5",
+          "sha256": "79de457c4f1575f5f9cfd03e68903cbc2fade787c44342448b91793e29f35695",
+          "start": 28
+        },
+        {
+          "end": 183,
+          "path": "memory/task_registry.py",
+          "ref_id": "multipart-code:v6:memory/task_registry.py:faf6614aca50cc",
+          "sha256": "f35aca046ff8fe40e9e9b939db8b5624aae49791161ad2e4b6f6eaacc07f3757",
+          "start": 171
+        },
+        {
+          "end": 86,
+          "path": "memory/embedded_jobs.py",
+          "ref_id": "multipart-code:v6:memory/embedded_jobs.py:6946253b470f7f",
+          "sha256": "637e2cf6b22f704d302fa3467bb2f6dab1e787669486bc80315ab6a04aaabb57",
+          "start": 59
+        },
+        {
+          "end": 33,
+          "path": "memory/embedded_owner.py",
+          "ref_id": "multipart-code:v6:memory/embedded_owner.py:3d4a1c1a9adef4",
+          "sha256": "427fb581e9604909d556acb2d9f655c73f29b9fe2d44c78cb44400c21dcdafdd",
+          "start": 1
+        },
+        {
+          "end": 101,
+          "path": "tools/brain/embedded.py",
+          "ref_id": "multipart-code:v6:tools/brain/embedded.py:2eff2ca91c0bb1",
+          "sha256": "a5b4164d045b0b45d414e1b8f059e94e8c9cc1d2856322cbadfb68aebc5b7348",
+          "start": 70
+        }
+      ],
+      "pool_head": [
+        "multipart-code:v6:memory/embedded_jobs.py:aa320aefbb42a5",
+        "multipart-code:v6:memory/task_registry.py:faf6614aca50cc",
+        "multipart-code:v6:memory/embedded_jobs.py:6946253b470f7f",
+        "multipart-code:v6:memory/embedded_owner.py:3d4a1c1a9adef4",
+        "multipart-code:v6:graphrag_core/indexing/embedded_repository.py:b01b3faa86e1f3"
+      ],
+      "pool_sha256": "da34949a330e34c71885714f7016841c193bf4956c98bc3f436a3af5798d3d5d",
+      "pool_size": 50,
+      "targets": [
+        {
+          "anchor_sha256": "cd4635e2352e40aa26e09c442071bf7cd188935f38c6f008051cbfddccc3dc41",
+          "baseline": 4,
+          "line": 21,
+          "multipart": 4,
+          "path": "memory/embedded_owner.py",
+          "pool": 4,
+          "symbol": "__init__"
+        },
+        {
+          "anchor_sha256": "687a3aed9b5443e979b9ee1b9e04ba171fc7cd6da8fd4ba91533f23d4a1417be",
+          "baseline": 3,
+          "line": 83,
+          "multipart": 3,
+          "path": "memory/embedded_jobs.py",
+          "pool": 3,
+          "symbol": "drain"
+        }
+      ]
+    },
+    {
+      "baseline": [
+        {
+          "end": 45,
+          "path": "memory/task_worker.py",
+          "ref_id": "multipart-code:v6:memory/task_worker.py:1204e613f5213b",
+          "sha256": "07abd17a474dc76bbab48f3e562786d3392e5bf217d1ae565da268481ef6d076",
+          "start": 16
+        },
+        {
+          "end": 71,
+          "path": "memory/task_worker.py",
+          "ref_id": "multipart-code:v6:memory/task_worker.py:f0e872d8b2c645",
+          "sha256": "d51795fc9af07c91e11f08dfed7620015a92fa55bec48d21429c7dc08e66457b",
+          "start": 45
+        },
+        {
+          "end": 16,
+          "path": "memory/task_worker.py",
+          "ref_id": "multipart-code:v6:memory/task_worker.py:08016c5b6af6fb",
+          "sha256": "515ec09319d55062bb8de366e73453bb46944abe2302cb591cc72f87271caed0",
+          "start": 11
+        },
+        {
+          "end": 374,
+          "path": "graphrag_core/indexing/embedded_relationships.py",
+          "ref_id": "multipart-code:v6:graphrag_core/indexing/embedded_relationships.py:c4f59705fc5450",
+          "sha256": "c80514782017d5ff8c71b17b6b8326e01ed580f22a54dde6c5b20c9d47acb6e3",
+          "start": 349
+        },
+        {
+          "end": 38,
+          "path": "tools/brain/embedded.py",
+          "ref_id": "multipart-code:v6:tools/brain/embedded.py:43835ce68c99ce",
+          "sha256": "df541c6899fbca7e3f6c72ffb0c15e7c31a590db8090552d82ef6072f00a2677",
+          "start": 1
+        }
+      ],
+      "id": "holdout-04",
+      "multipart": [
+        {
+          "end": 45,
+          "path": "memory/task_worker.py",
+          "ref_id": "multipart-code:v6:memory/task_worker.py:1204e613f5213b",
+          "sha256": "07abd17a474dc76bbab48f3e562786d3392e5bf217d1ae565da268481ef6d076",
+          "start": 16
+        },
+        {
+          "end": 71,
+          "path": "memory/task_worker.py",
+          "ref_id": "multipart-code:v6:memory/task_worker.py:f0e872d8b2c645",
+          "sha256": "d51795fc9af07c91e11f08dfed7620015a92fa55bec48d21429c7dc08e66457b",
+          "start": 45
+        },
+        {
+          "end": 16,
+          "path": "memory/task_worker.py",
+          "ref_id": "multipart-code:v6:memory/task_worker.py:08016c5b6af6fb",
+          "sha256": "515ec09319d55062bb8de366e73453bb46944abe2302cb591cc72f87271caed0",
+          "start": 11
+        },
+        {
+          "end": 374,
+          "path": "graphrag_core/indexing/embedded_relationships.py",
+          "ref_id": "multipart-code:v6:graphrag_core/indexing/embedded_relationships.py:c4f59705fc5450",
+          "sha256": "c80514782017d5ff8c71b17b6b8326e01ed580f22a54dde6c5b20c9d47acb6e3",
+          "start": 349
+        },
+        {
+          "end": 70,
+          "path": "memory/task_dispatch.py",
+          "ref_id": "multipart-code:v6:memory/task_dispatch.py:c369d4cd692aa6",
+          "sha256": "c24af27903dfc3e876aa3e2f5ab04177a4c378c164de7756141674616bffa9fa",
+          "start": 33
+        }
+      ],
+      "pool_head": [
+        "multipart-code:v6:memory/task_worker.py:1204e613f5213b",
+        "multipart-code:v6:memory/task_worker.py:f0e872d8b2c645",
+        "multipart-code:v6:memory/task_worker.py:08016c5b6af6fb",
+        "multipart-code:v6:graphrag_core/indexing/embedded_relationships.py:c4f59705fc5450",
+        "multipart-code:v6:tools/brain/embedded.py:43835ce68c99ce"
+      ],
+      "pool_sha256": "38e9baac9a8ecdbe94c14fd49f55a979cc6d1ab1398fb4bf1fc7106e26cb9aa1",
+      "pool_size": 50,
+      "targets": [
+        {
+          "anchor_sha256": "cf0109e86eff91e2fcf812fdeac9f2d05e8e7e492fc909531f8f496d6a3dd9f0",
+          "baseline": 1,
+          "line": 30,
+          "multipart": 1,
+          "path": "memory/task_worker.py",
+          "pool": 1,
+          "symbol": "run_worker"
+        },
+        {
+          "anchor_sha256": "6accf4913d5e0c72e850fb0fd149360a509345f1b30ff92df175f914ff2da3bf",
+          "baseline": null,
+          "line": 54,
+          "multipart": 5,
+          "path": "memory/task_dispatch.py",
+          "pool": 14,
+          "symbol": "read_source"
+        }
+      ]
+    },
+    {
+      "baseline": [
+        {
+          "end": 71,
+          "path": "memory/task_worker.py",
+          "ref_id": "multipart-code:v6:memory/task_worker.py:f0e872d8b2c645",
+          "sha256": "d51795fc9af07c91e11f08dfed7620015a92fa55bec48d21429c7dc08e66457b",
+          "start": 45
+        },
+        {
+          "end": 114,
+          "path": "memory/task_worker.py",
+          "ref_id": "multipart-code:v6:memory/task_worker.py:fa5c3cf4e77739",
+          "sha256": "6351b5815de591411b6178c2eddd0e9a0e5616b1158e36483e9eb41e379526d6",
+          "start": 83
+        },
+        {
+          "end": 229,
+          "path": "memory/task_registry.py",
+          "ref_id": "multipart-code:v6:memory/task_registry.py:1c305db421c807",
+          "sha256": "b3fab266b4b45d46e96cb39efa6432b945d3e61433a3c57b2d00c2f23c65a2b5",
+          "start": 209
+        },
+        {
+          "end": 101,
+          "path": "memory/task_provider.py",
+          "ref_id": "multipart-code:v6:memory/task_provider.py:8767303ba16c06",
+          "sha256": "464c42c6d32a69fc13115d24d1c2eccad2f03ffc2bcf4709a605b2eab6d01688",
+          "start": 69
+        },
+        {
+          "end": 271,
+          "path": "memory/task_registry.py",
+          "ref_id": "multipart-code:v6:memory/task_registry.py:00623456b1af31",
+          "sha256": "80108d1b6055a28baa72abbfda7a64fe7a1eff65ccc25024bf31c9806cdb04b2",
+          "start": 250
+        }
+      ],
+      "id": "holdout-05",
+      "multipart": [
+        {
+          "end": 71,
+          "path": "memory/task_worker.py",
+          "ref_id": "multipart-code:v6:memory/task_worker.py:f0e872d8b2c645",
+          "sha256": "d51795fc9af07c91e11f08dfed7620015a92fa55bec48d21429c7dc08e66457b",
+          "start": 45
+        },
+        {
+          "end": 114,
+          "path": "memory/task_worker.py",
+          "ref_id": "multipart-code:v6:memory/task_worker.py:fa5c3cf4e77739",
+          "sha256": "6351b5815de591411b6178c2eddd0e9a0e5616b1158e36483e9eb41e379526d6",
+          "start": 83
+        },
+        {
+          "end": 229,
+          "path": "memory/task_registry.py",
+          "ref_id": "multipart-code:v6:memory/task_registry.py:1c305db421c807",
+          "sha256": "b3fab266b4b45d46e96cb39efa6432b945d3e61433a3c57b2d00c2f23c65a2b5",
+          "start": 209
+        },
+        {
+          "end": 101,
+          "path": "memory/task_provider.py",
+          "ref_id": "multipart-code:v6:memory/task_provider.py:8767303ba16c06",
+          "sha256": "464c42c6d32a69fc13115d24d1c2eccad2f03ffc2bcf4709a605b2eab6d01688",
+          "start": 69
+        },
+        {
+          "end": 68,
+          "path": "memory/task_provider.py",
+          "ref_id": "multipart-code:v6:memory/task_provider.py:c6cad8a5766221",
+          "sha256": "3d97e5a8dbf964f84c1aa41094eb34a9e8007a1300b153fb0a3a8178aeaf39e3",
+          "start": 47
+        }
+      ],
+      "pool_head": [
+        "multipart-code:v6:memory/task_worker.py:f0e872d8b2c645",
+        "multipart-code:v6:memory/task_worker.py:fa5c3cf4e77739",
+        "multipart-code:v6:memory/task_registry.py:1c305db421c807",
+        "multipart-code:v6:memory/task_provider.py:8767303ba16c06",
+        "multipart-code:v6:memory/task_registry.py:00623456b1af31"
+      ],
+      "pool_sha256": "c054dba44ba3b45b74effecb6ad7961342fdd2f0ba2cb86d4dd1728e0130de39",
+      "pool_size": 50,
+      "targets": [
+        {
+          "anchor_sha256": "0dae652ce92e9530522d268d9cc48e728c1731e3c11e8235c83e9ba80d64837a",
+          "baseline": 1,
+          "line": 59,
+          "multipart": 1,
+          "path": "memory/task_worker.py",
+          "pool": 1,
+          "symbol": "run_worker"
+        },
+        {
+          "anchor_sha256": "970d3a219a948929dfcf5bd0d75cc6f2917797165948bbb8cf9ee25c51d88ff6",
+          "baseline": 4,
+          "line": 76,
+          "multipart": 4,
+          "path": "memory/task_provider.py",
+          "pool": 4,
+          "symbol": "__call__"
+        }
+      ]
+    },
+    {
+      "baseline": [
+        {
+          "end": 206,
+          "path": "memory/summary.py",
+          "ref_id": "multipart-code:v6:memory/summary.py:9a31759fec3f2f",
+          "sha256": "a47ec3382484afd67c70ed87fbc56fde13a79d2857ddb6090a4e695c11ec202d",
+          "start": 155
+        },
+        {
+          "end": 551,
+          "path": "memory/summary.py",
+          "ref_id": "multipart-code:v6:memory/summary.py:4829de7fa532d2",
+          "sha256": "74001847d4cb964c4e03081d538b9f986f255a7a3e77078187d9221c4f12f267",
+          "start": 505
+        },
+        {
+          "end": 417,
+          "path": "memory/summary.py",
+          "ref_id": "multipart-code:v6:memory/summary.py:5048fe75eecbd0",
+          "sha256": "17d29e01952d24bb4ca3432ba0daea504df5e051d7f6eef4957be599a7340ebc",
+          "start": 380
+        },
+        {
+          "end": 333,
+          "path": "memory/summary.py",
+          "ref_id": "multipart-code:v6:memory/summary.py:89a2126a4dc563",
+          "sha256": "bac87fdbd1b8dfefce46da367a915ecdff10959ee11bd65ec45a6e67c20b68f4",
+          "start": 281
+        },
+        {
+          "end": 204,
+          "path": "memory/store_graph_ops.py",
+          "ref_id": "multipart-code:v6:memory/store_graph_ops.py:955afc44deaee7",
+          "sha256": "c55b52896427be0ddb0e50a779f8b35e2edfeae6dc973596d6b2614287d90000",
+          "start": 139
+        }
+      ],
+      "id": "holdout-06",
+      "multipart": [
+        {
+          "end": 206,
+          "path": "memory/summary.py",
+          "ref_id": "multipart-code:v6:memory/summary.py:9a31759fec3f2f",
+          "sha256": "a47ec3382484afd67c70ed87fbc56fde13a79d2857ddb6090a4e695c11ec202d",
+          "start": 155
+        },
+        {
+          "end": 551,
+          "path": "memory/summary.py",
+          "ref_id": "multipart-code:v6:memory/summary.py:4829de7fa532d2",
+          "sha256": "74001847d4cb964c4e03081d538b9f986f255a7a3e77078187d9221c4f12f267",
+          "start": 505
+        },
+        {
+          "end": 417,
+          "path": "memory/summary.py",
+          "ref_id": "multipart-code:v6:memory/summary.py:5048fe75eecbd0",
+          "sha256": "17d29e01952d24bb4ca3432ba0daea504df5e051d7f6eef4957be599a7340ebc",
+          "start": 380
+        },
+        {
+          "end": 333,
+          "path": "memory/summary.py",
+          "ref_id": "multipart-code:v6:memory/summary.py:89a2126a4dc563",
+          "sha256": "bac87fdbd1b8dfefce46da367a915ecdff10959ee11bd65ec45a6e67c20b68f4",
+          "start": 281
+        },
+        {
+          "end": 59,
+          "path": "memory/retrieval_contracts.py",
+          "ref_id": "multipart-code:v6:memory/retrieval_contracts.py:a2b791f19e67ce",
+          "sha256": "93c626505f1f8a6f0ca7dbe1b58ceeb53831aee5d6f145916b9ad6dfa0fe7b3f",
+          "start": 1
+        }
+      ],
+      "pool_head": [
+        "multipart-code:v6:memory/summary.py:9a31759fec3f2f",
+        "multipart-code:v6:memory/summary.py:4829de7fa532d2",
+        "multipart-code:v6:memory/summary.py:5048fe75eecbd0",
+        "multipart-code:v6:memory/summary.py:89a2126a4dc563",
+        "multipart-code:v6:memory/store_graph_ops.py:955afc44deaee7"
+      ],
+      "pool_sha256": "f9cb0e67a508a1dce18072366bc233f65d4d45e6395f698c1eb2d91a56934759",
+      "pool_size": 50,
+      "targets": [
+        {
+          "anchor_sha256": "c097250f6743379f8d90b68a46c3e4fbd1a41e1e62ce1707ef12bce0df4a6734",
+          "baseline": 1,
+          "line": 164,
+          "multipart": 1,
+          "path": "memory/summary.py",
+          "pool": 1,
+          "symbol": "compact_tool_output"
+        },
+        {
+          "anchor_sha256": "4ee3fdbbfd5a6a59b8c1143174bd5a855e5f940ddc4edf62c245df978f346cb6",
+          "baseline": 1,
+          "line": 197,
+          "multipart": 1,
+          "path": "memory/summary.py",
+          "pool": 1,
+          "symbol": "_dedupe_keep_order"
+        }
+      ]
+    },
+    {
+      "baseline": [
+        {
+          "end": 232,
+          "path": "memory/store_embeddings.py",
+          "ref_id": "multipart-code:v6:memory/store_embeddings.py:35c44a59245ad6",
+          "sha256": "c1cbcefeb48fdadb70b46bf436ff029ce50100eed49443781a91350532e0ce78",
+          "start": 177
+        },
+        {
+          "end": 292,
+          "path": "memory/store_embeddings.py",
+          "ref_id": "multipart-code:v6:memory/store_embeddings.py:f35b01f62516e7",
+          "sha256": "69f3fa78ce4793e3053458c5ed488e4e04f0d951410ff89bd276f5206fc7465d",
+          "start": 243
+        },
+        {
+          "end": 351,
+          "path": "memory/store_embeddings.py",
+          "ref_id": "multipart-code:v6:memory/store_embeddings.py:b914f6dda7e4a5",
+          "sha256": "9995d5a3dbb3e1bf5542cb0a05c6eb8a67438b5f1517957ed93910b59244ef87",
+          "start": 315
+        },
+        {
+          "end": 72,
+          "path": "memory/store_embeddings.py",
+          "ref_id": "multipart-code:v6:memory/store_embeddings.py:31f7a98ed74130",
+          "sha256": "be8840985decb1d3b2060c7e8068e5d23886ca3545664dbabf0ae236d04c6206",
+          "start": 1
+        },
+        {
+          "end": 127,
+          "path": "graphrag_core/indexing/embedded_repository.py",
+          "ref_id": "multipart-code:v6:graphrag_core/indexing/embedded_repository.py:845b3e701d913f",
+          "sha256": "d170d2241cc58132c19031c8d702f62a6c9f5cf33e586f19abeff65030d69413",
+          "start": 93
+        }
+      ],
+      "id": "holdout-07",
+      "multipart": [
+        {
+          "end": 232,
+          "path": "memory/store_embeddings.py",
+          "ref_id": "multipart-code:v6:memory/store_embeddings.py:35c44a59245ad6",
+          "sha256": "c1cbcefeb48fdadb70b46bf436ff029ce50100eed49443781a91350532e0ce78",
+          "start": 177
+        },
+        {
+          "end": 292,
+          "path": "memory/store_embeddings.py",
+          "ref_id": "multipart-code:v6:memory/store_embeddings.py:f35b01f62516e7",
+          "sha256": "69f3fa78ce4793e3053458c5ed488e4e04f0d951410ff89bd276f5206fc7465d",
+          "start": 243
+        },
+        {
+          "end": 351,
+          "path": "memory/store_embeddings.py",
+          "ref_id": "multipart-code:v6:memory/store_embeddings.py:b914f6dda7e4a5",
+          "sha256": "9995d5a3dbb3e1bf5542cb0a05c6eb8a67438b5f1517957ed93910b59244ef87",
+          "start": 315
+        },
+        {
+          "end": 72,
+          "path": "memory/store_embeddings.py",
+          "ref_id": "multipart-code:v6:memory/store_embeddings.py:31f7a98ed74130",
+          "sha256": "be8840985decb1d3b2060c7e8068e5d23886ca3545664dbabf0ae236d04c6206",
+          "start": 1
+        },
+        {
+          "end": 127,
+          "path": "graphrag_core/indexing/embedded_repository.py",
+          "ref_id": "multipart-code:v6:graphrag_core/indexing/embedded_repository.py:845b3e701d913f",
+          "sha256": "d170d2241cc58132c19031c8d702f62a6c9f5cf33e586f19abeff65030d69413",
+          "start": 93
+        }
+      ],
+      "pool_head": [
+        "multipart-code:v6:memory/store_embeddings.py:35c44a59245ad6",
+        "multipart-code:v6:memory/store_embeddings.py:f35b01f62516e7",
+        "multipart-code:v6:memory/store_embeddings.py:b914f6dda7e4a5",
+        "multipart-code:v6:memory/store_embeddings.py:31f7a98ed74130",
+        "multipart-code:v6:graphrag_core/indexing/embedded_repository.py:845b3e701d913f"
+      ],
+      "pool_sha256": "524208ed58cfa0e550c38107c35be7498cc3e9fc3a81afa4e45c9a7cc36d9e78",
+      "pool_size": 50,
+      "targets": [
+        {
+          "anchor_sha256": "49104acb8bf6fcb73d9e6db0237ca4ea6cba0feccaba15c60d407d33fd4bf89a",
+          "baseline": 1,
+          "line": 195,
+          "multipart": 1,
+          "path": "memory/store_embeddings.py",
+          "pool": 1,
+          "symbol": "_can_use_pg_copy"
+        },
+        {
+          "anchor_sha256": "c172eaa021416b4a31acb6319bc2ef5febb32f7ff8c5ea2cc79bb9ee30767a27",
+          "baseline": 1,
+          "line": 210,
+          "multipart": 1,
+          "path": "memory/store_embeddings.py",
+          "pool": 1,
+          "symbol": "_copy_codebase_embeddings_batch"
+        }
+      ]
+    },
+    {
+      "baseline": [
+        {
+          "end": 48,
+          "path": "tools/brain/search/cross_project.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/cross_project.py:f68f7a5a9db1f7",
+          "sha256": "65311267a5cc51fb4d84e9246cbb096513b5c2f684497a8299637f73433299d7",
+          "start": 1
+        },
+        {
+          "end": 171,
+          "path": "memory/cross_project_trace.py",
+          "ref_id": "multipart-code:v6:memory/cross_project_trace.py:2d2bfe15c88d7e",
+          "sha256": "3e4cf52679b2c71db2ebab6c551287d7f15b6a7e1528be6353265e3aa40453aa",
+          "start": 164
+        },
+        {
+          "end": 189,
+          "path": "memory/cross_project_trace.py",
+          "ref_id": "multipart-code:v6:memory/cross_project_trace.py:28dc42f9a224f6",
+          "sha256": "72dbb169e8f2eb88122854fe701bf3270c7433c00a1ff0d1f4d849ac1a901fe8",
+          "start": 171
+        },
+        {
+          "end": 47,
+          "path": "memory/cross_project_trace.py",
+          "ref_id": "multipart-code:v6:memory/cross_project_trace.py:e60f7d3711ceac",
+          "sha256": "f01a0f4e728291d5d0c7987ba4c8fb906f42b9916895239d17d2b8900365bed0",
+          "start": 1
+        },
+        {
+          "end": 237,
+          "path": "memory/cross_project_trace.py",
+          "ref_id": "multipart-code:v6:memory/cross_project_trace.py:982533b041080d",
+          "sha256": "8f09440e4eeeed81a74970f20eb035175e9551de82e5824dc41b0f12b26c83d9",
+          "start": 190
+        }
+      ],
+      "id": "holdout-08",
+      "multipart": [
+        {
+          "end": 48,
+          "path": "tools/brain/search/cross_project.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/cross_project.py:f68f7a5a9db1f7",
+          "sha256": "65311267a5cc51fb4d84e9246cbb096513b5c2f684497a8299637f73433299d7",
+          "start": 1
+        },
+        {
+          "end": 171,
+          "path": "memory/cross_project_trace.py",
+          "ref_id": "multipart-code:v6:memory/cross_project_trace.py:2d2bfe15c88d7e",
+          "sha256": "3e4cf52679b2c71db2ebab6c551287d7f15b6a7e1528be6353265e3aa40453aa",
+          "start": 164
+        },
+        {
+          "end": 189,
+          "path": "memory/cross_project_trace.py",
+          "ref_id": "multipart-code:v6:memory/cross_project_trace.py:28dc42f9a224f6",
+          "sha256": "72dbb169e8f2eb88122854fe701bf3270c7433c00a1ff0d1f4d849ac1a901fe8",
+          "start": 171
+        },
+        {
+          "end": 47,
+          "path": "memory/cross_project_trace.py",
+          "ref_id": "multipart-code:v6:memory/cross_project_trace.py:e60f7d3711ceac",
+          "sha256": "f01a0f4e728291d5d0c7987ba4c8fb906f42b9916895239d17d2b8900365bed0",
+          "start": 1
+        },
+        {
+          "end": 242,
+          "path": "tools/brain/graph/flow_summary_apple.py",
+          "ref_id": "multipart-code:v6:tools/brain/graph/flow_summary_apple.py:e9b7a3e45dc8de",
+          "sha256": "fca99eb0e67e901cea4e5a38045fb1f6d18c6f6de4acd4b02a365c221b540e10",
+          "start": 193
+        }
+      ],
+      "pool_head": [
+        "multipart-code:v6:tools/brain/search/cross_project.py:f68f7a5a9db1f7",
+        "multipart-code:v6:memory/cross_project_trace.py:2d2bfe15c88d7e",
+        "multipart-code:v6:memory/cross_project_trace.py:28dc42f9a224f6",
+        "multipart-code:v6:memory/cross_project_trace.py:e60f7d3711ceac",
+        "multipart-code:v6:memory/cross_project_trace.py:982533b041080d"
+      ],
+      "pool_sha256": "581d2f56803d3cf3148286f532c3765deb9c3dca728ea8dea6d7d5445fc95b8a",
+      "pool_size": 50,
+      "targets": [
+        {
+          "anchor_sha256": "3f44408e131e5876845e5c9ed3c8a5b413d063329333f42be1e5d9d681fe2458",
+          "baseline": 1,
+          "line": 41,
+          "multipart": 1,
+          "path": "tools/brain/search/cross_project.py",
+          "pool": 1,
+          "symbol": "trace_symbol_cross_project"
+        },
+        {
+          "anchor_sha256": "cb650d2522d670478d7c7e65cb30be9c38c6bb3ee95ddd38f77ae9e0217090e0",
+          "baseline": 3,
+          "line": 178,
+          "multipart": 3,
+          "path": "memory/cross_project_trace.py",
+          "pool": 3,
+          "symbol": "trace_symbol_cross_project_core"
+        }
+      ]
+    },
+    {
+      "baseline": [
+        {
+          "end": 49,
+          "path": "tools/brain/search/tools.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/tools.py:d30446535d9724",
+          "sha256": "267b1ea43ab6d9bc451b948fd90226947c761bb72b746fe90e4640a4a96ea154",
+          "start": 10
+        },
+        {
+          "end": 1304,
+          "path": "tools/brain/code_intel/core.py",
+          "ref_id": "multipart-code:v6:tools/brain/code_intel/core.py:1b6d0e789f2212",
+          "sha256": "2c522abc47ac0f085c72c8d6bfd5d858660db58ee8753602e9958f8f58038fe4",
+          "start": 1275
+        },
+        {
+          "end": 145,
+          "path": "memory/embedded_runtime.py",
+          "ref_id": "multipart-code:v6:memory/embedded_runtime.py:dd2bf4a087bda6",
+          "sha256": "045e4f096e6724028fb7d16d998e7b15ec3af69961c24d351560415f2c4c5fd3",
+          "start": 129
+        },
+        {
+          "end": 187,
+          "path": "tools/brain/search/graph_query.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/graph_query.py:7806178f18e7e0",
+          "sha256": "e9e6230ba69afc684548d32259a6ab0083e06a507bea58ba52387fc6ab0e140b",
+          "start": 160
+        },
+        {
+          "end": 1121,
+          "path": "tools/brain/code_intel/core.py",
+          "ref_id": "multipart-code:v6:tools/brain/code_intel/core.py:ef2e94ed4fb1d2",
+          "sha256": "9e13fbd4925b53d3c1e7d861c1f2c7d80b7f093c74aed7f5aea603f5ad8f67e7",
+          "start": 1093
+        }
+      ],
+      "id": "holdout-09",
+      "multipart": [
+        {
+          "end": 49,
+          "path": "tools/brain/search/tools.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/tools.py:d30446535d9724",
+          "sha256": "267b1ea43ab6d9bc451b948fd90226947c761bb72b746fe90e4640a4a96ea154",
+          "start": 10
+        },
+        {
+          "end": 1304,
+          "path": "tools/brain/code_intel/core.py",
+          "ref_id": "multipart-code:v6:tools/brain/code_intel/core.py:1b6d0e789f2212",
+          "sha256": "2c522abc47ac0f085c72c8d6bfd5d858660db58ee8753602e9958f8f58038fe4",
+          "start": 1275
+        },
+        {
+          "end": 145,
+          "path": "memory/embedded_runtime.py",
+          "ref_id": "multipart-code:v6:memory/embedded_runtime.py:dd2bf4a087bda6",
+          "sha256": "045e4f096e6724028fb7d16d998e7b15ec3af69961c24d351560415f2c4c5fd3",
+          "start": 129
+        },
+        {
+          "end": 187,
+          "path": "tools/brain/search/graph_query.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/graph_query.py:7806178f18e7e0",
+          "sha256": "e9e6230ba69afc684548d32259a6ab0083e06a507bea58ba52387fc6ab0e140b",
+          "start": 160
+        },
+        {
+          "end": 1121,
+          "path": "tools/brain/code_intel/core.py",
+          "ref_id": "multipart-code:v6:tools/brain/code_intel/core.py:ef2e94ed4fb1d2",
+          "sha256": "9e13fbd4925b53d3c1e7d861c1f2c7d80b7f093c74aed7f5aea603f5ad8f67e7",
+          "start": 1093
+        }
+      ],
+      "pool_head": [
+        "multipart-code:v6:tools/brain/search/tools.py:d30446535d9724",
+        "multipart-code:v6:tools/brain/code_intel/core.py:1b6d0e789f2212",
+        "multipart-code:v6:memory/embedded_runtime.py:dd2bf4a087bda6",
+        "multipart-code:v6:tools/brain/search/graph_query.py:7806178f18e7e0",
+        "multipart-code:v6:tools/brain/code_intel/core.py:ef2e94ed4fb1d2"
+      ],
+      "pool_sha256": "c26d1f2795567461a19306a69ab047a9f27f41724eac308cb76fc5f04f5a55d1",
+      "pool_size": 50,
+      "targets": [
+        {
+          "anchor_sha256": "beb37f063f1862cd2aa8aa94d2d1f8e60e7caf985e946c9c151abc82250ab71b",
+          "baseline": 1,
+          "line": 32,
+          "multipart": 1,
+          "path": "tools/brain/search/tools.py",
+          "pool": 1,
+          "symbol": "get_symbol_imports_overview"
+        },
+        {
+          "anchor_sha256": "0ad548d77a9771ad14f62b501e60aedaf79cf18ab9c380799e6f4f4419542015",
+          "baseline": 3,
+          "line": 134,
+          "multipart": 3,
+          "path": "memory/embedded_runtime.py",
+          "pool": 3,
+          "symbol": "workspace_import_overview"
+        }
+      ]
+    },
+    {
+      "baseline": [
+        {
+          "end": 732,
+          "path": "tools/brain/search/summaries.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/summaries.py:aadd3bca7e8494",
+          "sha256": "88d30331fe67224ba57df2d10c15c18974eb17189f11016baa2b2ba89a5d7fc9",
+          "start": 689
+        },
+        {
+          "end": 435,
+          "path": "tools/brain/search/summaries.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/summaries.py:e4112443d07b84",
+          "sha256": "b1873b1c73bd32fa6fc639d161c11992c8f916febc32d29bb694b13bcb74ee79",
+          "start": 403
+        },
+        {
+          "end": 374,
+          "path": "graphrag_core/indexing/embedded_relationships.py",
+          "ref_id": "multipart-code:v6:graphrag_core/indexing/embedded_relationships.py:c4f59705fc5450",
+          "sha256": "c80514782017d5ff8c71b17b6b8326e01ed580f22a54dde6c5b20c9d47acb6e3",
+          "start": 349
+        },
+        {
+          "end": 81,
+          "path": "tools/brain/search/tools.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/tools.py:8e80a283756480",
+          "sha256": "3e88657372083605acfe0254d6f3f95ba896f42a566da925d8fda87ea26f32fa",
+          "start": 49
+        },
+        {
+          "end": 3186,
+          "path": "tools/brain/code_intel/core.py",
+          "ref_id": "multipart-code:v6:tools/brain/code_intel/core.py:36449a91ecafa8",
+          "sha256": "c4d2477bf455f1173f11d94e2ad3d1970ace8ef7f075e4bce6e10593fda91b5f",
+          "start": 3165
+        }
+      ],
+      "id": "holdout-10",
+      "multipart": [
+        {
+          "end": 732,
+          "path": "tools/brain/search/summaries.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/summaries.py:aadd3bca7e8494",
+          "sha256": "88d30331fe67224ba57df2d10c15c18974eb17189f11016baa2b2ba89a5d7fc9",
+          "start": 689
+        },
+        {
+          "end": 435,
+          "path": "tools/brain/search/summaries.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/summaries.py:e4112443d07b84",
+          "sha256": "b1873b1c73bd32fa6fc639d161c11992c8f916febc32d29bb694b13bcb74ee79",
+          "start": 403
+        },
+        {
+          "end": 374,
+          "path": "graphrag_core/indexing/embedded_relationships.py",
+          "ref_id": "multipart-code:v6:graphrag_core/indexing/embedded_relationships.py:c4f59705fc5450",
+          "sha256": "c80514782017d5ff8c71b17b6b8326e01ed580f22a54dde6c5b20c9d47acb6e3",
+          "start": 349
+        },
+        {
+          "end": 81,
+          "path": "tools/brain/search/tools.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/tools.py:8e80a283756480",
+          "sha256": "3e88657372083605acfe0254d6f3f95ba896f42a566da925d8fda87ea26f32fa",
+          "start": 49
+        },
+        {
+          "end": 3186,
+          "path": "tools/brain/code_intel/core.py",
+          "ref_id": "multipart-code:v6:tools/brain/code_intel/core.py:36449a91ecafa8",
+          "sha256": "c4d2477bf455f1173f11d94e2ad3d1970ace8ef7f075e4bce6e10593fda91b5f",
+          "start": 3165
+        }
+      ],
+      "pool_head": [
+        "multipart-code:v6:tools/brain/search/summaries.py:aadd3bca7e8494",
+        "multipart-code:v6:tools/brain/search/summaries.py:e4112443d07b84",
+        "multipart-code:v6:graphrag_core/indexing/embedded_relationships.py:c4f59705fc5450",
+        "multipart-code:v6:tools/brain/search/tools.py:8e80a283756480",
+        "multipart-code:v6:tools/brain/code_intel/core.py:36449a91ecafa8"
+      ],
+      "pool_sha256": "b724aa78c52886b6e52559416f0ec3cea72770b893ad83fd70e0a1fcd590bbe3",
+      "pool_size": 50,
+      "targets": [
+        {
+          "anchor_sha256": "2cb2e1568b9ccd7faf53a2a75cf9f816237cdc6bf39274b9de1367c42ffa24f7",
+          "baseline": 2,
+          "line": 418,
+          "multipart": 2,
+          "path": "tools/brain/search/summaries.py",
+          "pool": 2,
+          "symbol": "_symbol_allowed"
+        },
+        {
+          "anchor_sha256": "005d74e90dc735f2028a82798c818fe7df4c4dde6a4ca19877b06a818a2b831b",
+          "baseline": 2,
+          "line": 429,
+          "multipart": 2,
+          "path": "tools/brain/search/summaries.py",
+          "pool": 2,
+          "symbol": "_heuristic_visibility_ok"
+        }
+      ]
+    },
+    {
+      "baseline": [
+        {
+          "end": 170,
+          "path": "tools/brain/search/duplication.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/duplication.py:f843aee7d6077a",
+          "sha256": "e4be04c33eb67dad5509cf34cd85adc65b79fa86865878ac2157b502740b18cb",
+          "start": 139
+        },
+        {
+          "end": 180,
+          "path": "tools/brain/search/duplication_helpers.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/duplication_helpers.py:0beeed281634cf",
+          "sha256": "b9ecb8c0330826905c84f93a3b8c9bd4049754ac8abe3f58243b5906d7e40ea6",
+          "start": 67
+        },
+        {
+          "end": 169,
+          "path": "tools/brain/search/semantic.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/semantic.py:17ee678ca8ecc9",
+          "sha256": "d86c436aa2cc993f3a230d2d0f33cf7b7f4b21dca6653f2813f5f50f3c10002f",
+          "start": 165
+        },
+        {
+          "end": 83,
+          "path": "tools/brain/search/duplication.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/duplication.py:3c19b007c156a5",
+          "sha256": "19ee48dfd5930ccad1a97f019c297362b495e436fdde25fe7dd34ecca1492b23",
+          "start": 56
+        },
+        {
+          "end": 215,
+          "path": "tools/brain/search/duplication.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/duplication.py:9aed8787c9de96",
+          "sha256": "a0339afbed1bcc50d53ca35b2c66650e019344ae03dca7d5bc0d998b840a4186",
+          "start": 170
+        }
+      ],
+      "id": "holdout-11",
+      "multipart": [
+        {
+          "end": 170,
+          "path": "tools/brain/search/duplication.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/duplication.py:f843aee7d6077a",
+          "sha256": "e4be04c33eb67dad5509cf34cd85adc65b79fa86865878ac2157b502740b18cb",
+          "start": 139
+        },
+        {
+          "end": 180,
+          "path": "tools/brain/search/duplication_helpers.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/duplication_helpers.py:0beeed281634cf",
+          "sha256": "b9ecb8c0330826905c84f93a3b8c9bd4049754ac8abe3f58243b5906d7e40ea6",
+          "start": 67
+        },
+        {
+          "end": 169,
+          "path": "tools/brain/search/semantic.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/semantic.py:17ee678ca8ecc9",
+          "sha256": "d86c436aa2cc993f3a230d2d0f33cf7b7f4b21dca6653f2813f5f50f3c10002f",
+          "start": 165
+        },
+        {
+          "end": 83,
+          "path": "tools/brain/search/duplication.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/duplication.py:3c19b007c156a5",
+          "sha256": "19ee48dfd5930ccad1a97f019c297362b495e436fdde25fe7dd34ecca1492b23",
+          "start": 56
+        },
+        {
+          "end": 215,
+          "path": "tools/brain/search/duplication.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/duplication.py:9aed8787c9de96",
+          "sha256": "a0339afbed1bcc50d53ca35b2c66650e019344ae03dca7d5bc0d998b840a4186",
+          "start": 170
+        }
+      ],
+      "pool_head": [
+        "multipart-code:v6:tools/brain/search/duplication.py:f843aee7d6077a",
+        "multipart-code:v6:tools/brain/search/duplication_helpers.py:0beeed281634cf",
+        "multipart-code:v6:tools/brain/search/semantic.py:17ee678ca8ecc9",
+        "multipart-code:v6:tools/brain/search/duplication.py:3c19b007c156a5",
+        "multipart-code:v6:tools/brain/search/duplication.py:9aed8787c9de96"
+      ],
+      "pool_sha256": "6d7828c9d3cf65ca76cbad6c710c35cca37962303718f02eda779a3891477a07",
+      "pool_size": 50,
+      "targets": [
+        {
+          "anchor_sha256": "1f0cbf8d63d5c02d0398df79370767af31cf193dba0e7e063a312c7eb78e3005",
+          "baseline": 2,
+          "line": 178,
+          "multipart": 2,
+          "path": "tools/brain/search/duplication_helpers.py",
+          "pool": 2,
+          "symbol": "directory_include_pattern"
+        },
+        {
+          "anchor_sha256": "4a89618a914fc0c365a116136ef36ce8c6732e6b81acf5f18e7369847b7da5bd",
+          "baseline": 1,
+          "line": 155,
+          "multipart": 1,
+          "path": "tools/brain/search/duplication.py",
+          "pool": 1,
+          "symbol": "find_code_duplication"
+        }
+      ]
+    },
+    {
+      "baseline": [
+        {
+          "end": 123,
+          "path": "tools/brain/search/duplication_report.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/duplication_report.py:45d9e7fe006cff",
+          "sha256": "baa8b60c386166ee5e3c597615397dcdbf1710b9ef16aaa3c4243d40dfd7d15d",
+          "start": 80
+        },
+        {
+          "end": 83,
+          "path": "tools/brain/search/duplication.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/duplication.py:3c19b007c156a5",
+          "sha256": "19ee48dfd5930ccad1a97f019c297362b495e436fdde25fe7dd34ecca1492b23",
+          "start": 56
+        },
+        {
+          "end": 49,
+          "path": "tools/brain/search/duplication_report.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/duplication_report.py:857f571ddc449a",
+          "sha256": "72b1451e89e85e8027d0205c4402ddc152ac1d0e61ac874215544c2e5943e826",
+          "start": 1
+        },
+        {
+          "end": 557,
+          "path": "tools/brain/search/duplication.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/duplication.py:dc6ae7917699ad",
+          "sha256": "ba61c707d763977fc2174a6c4f0c746220d38e98380d1715540ee20b19da1184",
+          "start": 538
+        },
+        {
+          "end": 232,
+          "path": "tools/brain/search/duplication_helpers.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/duplication_helpers.py:7d37e1e393c4b6",
+          "sha256": "7a18e5472781c2db6ac5d051ce7b337d8538fed8928c613c98418f1833b001a6",
+          "start": 181
+        }
+      ],
+      "id": "holdout-12",
+      "multipart": [
+        {
+          "end": 123,
+          "path": "tools/brain/search/duplication_report.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/duplication_report.py:45d9e7fe006cff",
+          "sha256": "baa8b60c386166ee5e3c597615397dcdbf1710b9ef16aaa3c4243d40dfd7d15d",
+          "start": 80
+        },
+        {
+          "end": 83,
+          "path": "tools/brain/search/duplication.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/duplication.py:3c19b007c156a5",
+          "sha256": "19ee48dfd5930ccad1a97f019c297362b495e436fdde25fe7dd34ecca1492b23",
+          "start": 56
+        },
+        {
+          "end": 49,
+          "path": "tools/brain/search/duplication_report.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/duplication_report.py:857f571ddc449a",
+          "sha256": "72b1451e89e85e8027d0205c4402ddc152ac1d0e61ac874215544c2e5943e826",
+          "start": 1
+        },
+        {
+          "end": 557,
+          "path": "tools/brain/search/duplication.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/duplication.py:dc6ae7917699ad",
+          "sha256": "ba61c707d763977fc2174a6c4f0c746220d38e98380d1715540ee20b19da1184",
+          "start": 538
+        },
+        {
+          "end": 298,
+          "path": "tools/brain/search/duplication_helpers.py",
+          "ref_id": "multipart-code:v6:tools/brain/search/duplication_helpers.py:49b2ac79c6cb14",
+          "sha256": "c54821a1e95d548267bb230b74b74b060868303e9840f0f5b6aceefc2af1b565",
+          "start": 233
+        }
+      ],
+      "pool_head": [
+        "multipart-code:v6:tools/brain/search/duplication_report.py:45d9e7fe006cff",
+        "multipart-code:v6:tools/brain/search/duplication.py:3c19b007c156a5",
+        "multipart-code:v6:tools/brain/search/duplication_report.py:857f571ddc449a",
+        "multipart-code:v6:tools/brain/search/duplication.py:dc6ae7917699ad",
+        "multipart-code:v6:tools/brain/search/duplication_helpers.py:7d37e1e393c4b6"
+      ],
+      "pool_sha256": "aae5965d9a9641d091efd5e824bdcf1916082e8879855d228ca49f3253bf517a",
+      "pool_size": 50,
+      "targets": [
+        {
+          "anchor_sha256": "ccbae5c2f1edea9cfc1d224f38bb1cd188df2aca874ef018d92e954ff42e46aa",
+          "baseline": null,
+          "line": 283,
+          "multipart": 5,
+          "path": "tools/brain/search/duplication_helpers.py",
+          "pool": 26,
+          "symbol": "same_file_allowed"
+        },
+        {
+          "anchor_sha256": "500b7634d417aeac7110b5290b52ee5f0ec86b8e9d35dd660a5e34d5dcac3d6c",
+          "baseline": 1,
+          "line": 101,
+          "multipart": 1,
+          "path": "tools/brain/search/duplication_report.py",
+          "pool": 1,
+          "symbol": "append_winnow_pairs"
+        }
+      ]
+    }
+  ],
+  "chunks": 1488,
+  "corpus_sha256": "27c52ced60823d0a6415346f9b38b91860ac7e13ab5890a4133a505663951955",
+  "files": 133,
+  "fixture_sha256": "86a89757838348ecff78acaf106934d3b40fb193817088d1d451a269a745f3b5",
+  "limit": 5,
+  "mode": "text",
+  "pool_limit": 50,
+  "revision": "e0f0a25476e55a3f7dfcef323bd8e9703b3a1c71",
+  "summary": {
+    "all": {
+      "baseline": {
+        "complete": 8,
+        "hits": 20
+      },
+      "baseline_changed_at_50": [],
+      "gained": [
+        {
+          "id": "holdout-04",
+          "line": 54,
+          "path": "memory/task_dispatch.py"
+        },
+        {
+          "id": "holdout-12",
+          "line": 283,
+          "path": "tools/brain/search/duplication_helpers.py"
+        }
+      ],
+      "lost": [],
+      "multipart": {
+        "complete": 10,
+        "hits": 22
+      },
+      "order_changed": [
+        "holdout-01",
+        "holdout-03",
+        "holdout-04",
+        "holdout-05",
+        "holdout-06",
+        "holdout-08",
+        "holdout-12"
+      ],
+      "pool": {
+        "complete": 12,
+        "hits": 24
+      },
+      "questions": 12,
+      "targets": 24
+    },
+    "controls": {
+      "baseline": {
+        "complete": 0,
+        "hits": 0
+      },
+      "baseline_changed_at_50": [],
+      "gained": [],
+      "lost": [],
+      "multipart": {
+        "complete": 0,
+        "hits": 0
+      },
+      "order_changed": [],
+      "pool": {
+        "complete": 0,
+        "hits": 0
+      },
+      "questions": 0,
+      "targets": 0
+    },
+    "multipart": {
+      "baseline": {
+        "complete": 8,
+        "hits": 20
+      },
+      "baseline_changed_at_50": [],
+      "gained": [
+        {
+          "id": "holdout-04",
+          "line": 54,
+          "path": "memory/task_dispatch.py"
+        },
+        {
+          "id": "holdout-12",
+          "line": 283,
+          "path": "tools/brain/search/duplication_helpers.py"
+        }
+      ],
+      "lost": [],
+      "multipart": {
+        "complete": 10,
+        "hits": 22
+      },
+      "order_changed": [
+        "holdout-01",
+        "holdout-03",
+        "holdout-04",
+        "holdout-05",
+        "holdout-06",
+        "holdout-08",
+        "holdout-12"
+      ],
+      "pool": {
+        "complete": 12,
+        "hits": 24
+      },
+      "questions": 12,
+      "targets": 24
+    }
+  },
+  "versions": {
+    "ladybug": "0.21.2",
+    "lancedb": "0.39.0",
+    "tree-sitter-language-pack": "1.20.0"
+  }
+}
