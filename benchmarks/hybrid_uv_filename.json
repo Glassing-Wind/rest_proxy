@@ -1,0 +1,219 @@
+{
+  "revision": "9c0eec664d58281c532e91318a9ed5935b4b7602",
+  "cases": [
+    {
+      "id": "filename-01",
+      "query": "Where does DistFilename pass a known package name to the source distribution parser, and how does the parser check the extracted name against the expected one?",
+      "targets": [
+        {
+          "path": "crates/uv-distribution-filename/src/lib.rs",
+          "symbol": "try_from_filename",
+          "line": 39
+        },
+        {
+          "path": "crates/uv-distribution-filename/src/source_dist.rs",
+          "symbol": "parse",
+          "line": 61
+        }
+      ]
+    },
+    {
+      "id": "filename-02",
+      "query": "Where does normalized filename detection fall back to a source archive after wheel parsing fails, and how is the version separated from a package name containing hyphens?",
+      "targets": [
+        {
+          "path": "crates/uv-distribution-filename/src/lib.rs",
+          "symbol": "try_from_normalized_filename",
+          "line": 55
+        },
+        {
+          "path": "crates/uv-distribution-filename/src/source_dist.rs",
+          "symbol": "parsed_normalized_filename",
+          "line": 106
+        }
+      ]
+    },
+    {
+      "id": "filename-03",
+      "query": "How does SourceDistExtension distinguish a gzip tar archive from another gzip file, and where does the helper check the inner tar extension without regard to case?",
+      "targets": [
+        {
+          "path": "crates/uv-distribution-filename/src/extension.rs",
+          "symbol": "from_path",
+          "line": 85
+        },
+        {
+          "path": "crates/uv-distribution-filename/src/extension.rs",
+          "symbol": "is_tar",
+          "line": 76
+        }
+      ]
+    },
+    {
+      "id": "filename-04",
+      "query": "Where does EggInfoFilename strip the metadata suffix, and how does the egg parser validate the optional version component?",
+      "targets": [
+        {
+          "path": "crates/uv-distribution-filename/src/egg.rs",
+          "symbol": "from_str",
+          "line": 76
+        },
+        {
+          "path": "crates/uv-distribution-filename/src/egg.rs",
+          "symbol": "parse",
+          "line": 62
+        }
+      ]
+    },
+    {
+      "id": "filename-05",
+      "query": "How does the wheel filename parser delegate validation of an optional build tag, and where does BuildTag reject a prefix that starts with a letter?",
+      "targets": [
+        {
+          "path": "crates/uv-distribution-filename/src/wheel.rs",
+          "symbol": "parse",
+          "line": 243
+        },
+        {
+          "path": "crates/uv-distribution-filename/src/build_tag.rs",
+          "symbol": "from_str",
+          "line": 51
+        }
+      ]
+    },
+    {
+      "id": "filename-06",
+      "query": "How does WheelFilename shorten a long cache key by hashing the tags, and where does it remove trailing punctuation from the shortened version?",
+      "targets": [
+        {
+          "path": "crates/uv-distribution-filename/src/wheel.rs",
+          "symbol": "cache_key",
+          "line": 122
+        },
+        {
+          "path": "crates/uv-distribution-filename/src/wheel.rs",
+          "symbol": "cache_key",
+          "line": 130
+        }
+      ]
+    },
+    {
+      "id": "filename-07",
+      "query": "Where does wheel parsing keep the original tag text for a large wheel tag, and how does the display implementation reproduce that text even for unsupported tags?",
+      "targets": [
+        {
+          "path": "crates/uv-distribution-filename/src/wheel.rs",
+          "symbol": "parse",
+          "line": 261
+        },
+        {
+          "path": "crates/uv-distribution-filename/src/wheel_tag.rs",
+          "symbol": "fmt",
+          "line": 146
+        }
+      ]
+    },
+    {
+      "id": "filename-08",
+      "query": "How does the expanded tag parser split a list of platform tags separated by dots, and where does MemchrSplitter return the final piece after the last delimiter?",
+      "targets": [
+        {
+          "path": "crates/uv-distribution-filename/src/expanded_tags.rs",
+          "symbol": "parse_expanded_tag",
+          "line": 136
+        },
+        {
+          "path": "crates/uv-distribution-filename/src/splitter.rs",
+          "symbol": "next",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "id": "filename-09",
+      "query": "Where does ExpandedTags flatten the ABI tags across all entries, and how does WheelTag expose a single ABI tag as a slice for a small wheel?",
+      "targets": [
+        {
+          "path": "crates/uv-distribution-filename/src/expanded_tags.rs",
+          "symbol": "abi_tags",
+          "line": 50
+        },
+        {
+          "path": "crates/uv-distribution-filename/src/wheel_tag.rs",
+          "symbol": "abi_tags",
+          "line": 52
+        }
+      ]
+    },
+    {
+      "id": "filename-10",
+      "query": "Where does ExpandedTags accept a match on any individual tag, and how does WheelFilename check compatibility using all three tag groups together?",
+      "targets": [
+        {
+          "path": "crates/uv-distribution-filename/src/expanded_tags.rs",
+          "symbol": "is_compatible",
+          "line": 38
+        },
+        {
+          "path": "crates/uv-distribution-filename/src/wheel.rs",
+          "symbol": "is_compatible",
+          "line": 90
+        }
+      ]
+    },
+    {
+      "id": "filename-11",
+      "query": "How does the wheel filename deserializer convert a parsing failure to a Serde error, and where does the serializer write the filename as a string?",
+      "targets": [
+        {
+          "path": "crates/uv-distribution-filename/src/wheel.rs",
+          "symbol": "visit_str",
+          "line": 305
+        },
+        {
+          "path": "crates/uv-distribution-filename/src/wheel.rs",
+          "symbol": "serialize",
+          "line": 318
+        }
+      ]
+    },
+    {
+      "id": "filename-12",
+      "query": "Where does a complete wheel filename lose its required extension before parsing, and how does the stem parser reject input that still has that extension?",
+      "targets": [
+        {
+          "path": "crates/uv-distribution-filename/src/wheel.rs",
+          "symbol": "from_str",
+          "line": 44
+        },
+        {
+          "path": "crates/uv-distribution-filename/src/wheel.rs",
+          "symbol": "from_stem",
+          "line": 162
+        }
+      ]
+    },
+    {
+      "id": "filename-control-01",
+      "query": "Where does DistFilename report the wheel file type for an upload?",
+      "targets": [
+        {
+          "path": "crates/uv-distribution-filename/src/lib.rs",
+          "symbol": "filetype",
+          "line": 87
+        }
+      ]
+    },
+    {
+      "id": "filename-control-02",
+      "query": "How does the expanded wheel tag parser report an extra segment?",
+      "targets": [
+        {
+          "path": "crates/uv-distribution-filename/src/expanded_tags.rs",
+          "symbol": "parse_expanded_tag",
+          "line": 104
+        }
+      ]
+    }
+  ]
+}
