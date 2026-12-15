@@ -376,9 +376,17 @@ def _preserve_context(
     paths = Counter(keyed[key].get("file_path") for key in kept if keyed[key].get("file_path"))
     src, dst = keyed[drop].get("file_path"), keyed[add].get("file_path")
 
-    # A parser may put a declaration in its own chunk, separate from its body.
-    if paths[src] and len(old.lines) == 1 and old.identifiers and old.content.endswith((":", "{")):
-        return True
+    # A split declaration is useful when it actually owns a retained body.
+    # Another function in the same file can share several query terms.
+    if src and len(old.lines) == len(old.identifiers) == 1 and old.content.endswith((":", "{")):
+        for key in kept:
+            row = keyed[key]
+            if row.get("file_path") != src:
+                continue
+            metadata = row.get("metadata")
+            parents = metadata.get("context_path") if isinstance(metadata, Mapping) else None
+            if isinstance(parents, (tuple, list)) and old.identifiers[0] in parents[-4:]:
+                return True
 
     def names(text: str) -> set[str]:
         return {w for w in _IDENTIFIER.findall(text) if len(w) >= 6 and ("_" in w or _CAMEL.search(w))}

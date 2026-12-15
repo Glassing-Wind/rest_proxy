@@ -126,7 +126,13 @@ class CodeCoverageTests(unittest.TestCase):
             data = {key: _implementation(item, wanted) for key, item in keyed.items()}
             return _preserve_context(QUESTION, wanted, keyed, data, list("abcde"), "e", "f")
 
+        self.assertFalse(protect("class InvoiceCache:", "return other.clear()"))
+        keyed["a"]["metadata"] = {"context_path": ["InvoiceCache", "build_invoice"]}
         self.assertTrue(protect("class InvoiceCache:", "return other.clear()"))
+        self.assertFalse(protect("def recalc_invoice_cache():", "return other.clear()"))
+        keyed["a"]["file_path"] = "sibling.py"
+        self.assertFalse(protect("class InvoiceCache:", "return other.clear()"))
+        keyed["a"]["file_path"] = "same.py"
         for prefix in ("def", "async def"):
             example = f"{prefix} test_cache_expired():\n    assert cache.expired()"
             self.assertTrue(protect(example, "return other.clear()"))
