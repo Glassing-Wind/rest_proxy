@@ -1,0 +1,582 @@
+{
+  "reviewed_commit": "18f933965ea708abff3e11b4c283b7abc09f74fd",
+  "cases": [
+    {
+      "case": "axum/axum-01",
+      "reviews": [
+        {
+          "prefer": "keep",
+          "reason": "The body_too_large test configures DefaultBodyLimit on the route and verifies a 413 when the handler consumes multipart fields."
+        },
+        {
+          "prefer": "keep",
+          "reason": "The body_too_large test sets a route limit with DefaultBodyLimit and verifies a 413 while the handler reads multipart fields."
+        }
+      ],
+      "decision": "keep"
+    },
+    {
+      "case": "axum/axum-02",
+      "reviews": [
+        {
+          "prefer": "keep",
+          "reason": "The Form documentation explains the GET query and POST body distinction and why extraction must follow other handler arguments."
+        },
+        {
+          "prefer": "keep",
+          "reason": "The Form documentation explains GET query extraction and the content type required for POST bodies while Path handles unrelated URL parameters."
+        }
+      ],
+      "decision": "keep"
+    },
+    {
+      "case": "axum/axum-04",
+      "reviews": [
+        {
+          "prefer": "keep",
+          "reason": "The middleware example shows State<AppState> extracted alongside a request and how from_fn_with_state supplies the application state."
+        },
+        {
+          "prefer": "keep",
+          "reason": "The from_fn_with_state example shows a middleware function receiving State<AppState> alongside the request while the layer implementation only clones its stored state."
+        }
+      ],
+      "decision": "keep"
+    },
+    {
+      "case": "axum/axum-09",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "The response module traces the public Redirect and IntoResponse exports while the isolated impl declaration has no methods."
+        },
+        {
+          "prefer": "tie",
+          "reason": "The public reexport and bare implementation header add no detail about the redirect status or failed header conversion."
+        }
+      ],
+      "decision": "tie",
+      "adjudication": "The shared methods and tests already cover the status and failure path. Neither the bare declaration nor the re-export adds a behavior."
+    },
+    {
+      "case": "axum/axum-11",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "The WebSocketUpgrade definition shows that offered protocols occupy a BTreeSet and the chosen response header is a separate optional value."
+        },
+        {
+          "prefer": "replace",
+          "reason": "The WebSocketUpgrade fields distinguish the set of client offers from the optional selected value sent in the Sec-WebSocket-Protocol response header."
+        }
+      ],
+      "decision": "replace"
+    },
+    {
+      "case": "axum/axum-12",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "The FromFn call path converts both kinds of extractor rejections into responses before it wraps the ready service in Next."
+        },
+        {
+          "prefer": "replace",
+          "reason": "The FromFn call path converts both kinds of extractor rejection into immediate responses and wraps the ready inner service in Next."
+        }
+      ],
+      "decision": "replace"
+    },
+    {
+      "case": "axum_siblings/siblings-01",
+      "reviews": [
+        {
+          "prefer": "keep",
+          "reason": "The from_stream constructor connects ReaderStream to StreamBody by putting the input stream in a SyncWrapper."
+        },
+        {
+          "prefer": "keep",
+          "reason": "The from_stream implementation builds StreamBody with a SyncWrapper around the stream and connects ReaderStream to frame polling."
+        }
+      ],
+      "decision": "keep"
+    },
+    {
+      "case": "axum_siblings/siblings-07",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "The FileStream response builder shows another direct use of EscapedFilename in Content-Disposition while the quote test repeats the shared input and expected output."
+        },
+        {
+          "prefer": "replace",
+          "reason": "FileStream directly reuses EscapedFilename in Content-Disposition formatting while its test repeats the quoted filename case already covered for Attachment."
+        }
+      ],
+      "decision": "replace"
+    },
+    {
+      "case": "axum_siblings/siblings-10",
+      "reviews": [
+        {
+          "prefer": "keep",
+          "reason": "The JsonLines test shows three successful items followed by a per-line error whose source is a serde_json error."
+        },
+        {
+          "prefer": "keep",
+          "reason": "The JsonLines test reads three records in order and confirms that a malformed fourth record exposes a serde_json error."
+        }
+      ],
+      "decision": "keep"
+    },
+    {
+      "case": "axum_siblings/siblings-11",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "The signed jar reuses cookies_from_request and shows the additional verification step before add_original while the session example repeats the shared usage."
+        },
+        {
+          "prefer": "replace",
+          "reason": "The signed jar reuses cookies_from_request and calls add_original after verification while the session example repeats the shared handler pattern."
+        }
+      ],
+      "decision": "replace"
+    },
+    {
+      "case": "gin/gin-01",
+      "reviews": [
+        {
+          "prefer": "keep",
+          "reason": "The Logger constructor shows the empty LoggerConfig used by one of the two installed handlers while the debug warning repeats the shared description."
+        },
+        {
+          "prefer": "replace",
+          "reason": "The debug warning called by Default explicitly identifies both Logger and Recovery as attached while the logger constructor covers only logging configuration."
+        }
+      ],
+      "decision": "keep",
+      "adjudication": "The shared registration already identifies both handlers. The constructor adds the default logger configuration, while the startup warning repeats which handlers are installed."
+    },
+    {
+      "case": "gin/gin-02",
+      "reviews": [
+        {
+          "prefer": "keep",
+          "reason": "The catchAll branch shows how a matched wildcard occupies one parameter slot and how globalParamsCount guides allocation during lookup."
+        },
+        {
+          "prefer": "keep",
+          "reason": "The catchAll branch shows one capture occupying one parameter slot and distinguishes runtime capacity tracking from the registration maximum."
+        }
+      ],
+      "decision": "keep"
+    },
+    {
+      "case": "gin/gin-04",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "The public EnableJsonDecoderDisallowUnknownFields function sets the precise binding flag that decodeJSON checks."
+        },
+        {
+          "prefer": "replace",
+          "reason": "EnableJsonDecoderDisallowUnknownFields sets the exact binding flag that decodeJSON checks before decoding."
+        }
+      ],
+      "decision": "replace"
+    },
+    {
+      "case": "gin/gin-05",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "AbortWithStatusPureJSON directly calls PureJSON and documents that the response body stays unescaped after the handler chain stops."
+        },
+        {
+          "prefer": "replace",
+          "reason": "AbortWithStatusPureJSON calls PureJSON directly and documents the unescaped response body."
+        }
+      ],
+      "decision": "replace"
+    },
+    {
+      "case": "gin/gin-06",
+      "reviews": [
+        {
+          "prefer": "tie",
+          "reason": "Neither the engine startup wrappers nor the panic recovery handler shows context reentry or query cache handling."
+        },
+        {
+          "prefer": "tie",
+          "reason": "Neither the middleware registration wrappers nor the panic recovery handler explains rerouting or query cache reset."
+        }
+      ],
+      "decision": "tie"
+    },
+    {
+      "case": "gin/gin-08",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "The calculateAbsolutePath method passes the group base path and relative route to joinPaths and identifies the helper to inspect for slash preservation."
+        },
+        {
+          "prefer": "replace",
+          "reason": "RouterGroup.calculateAbsolutePath passes the base and relative paths to joinPaths, identifying the helper responsible for preserving the slash."
+        }
+      ],
+      "decision": "replace"
+    },
+    {
+      "case": "gin/gin-12",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "LoggerWithConfig supplies a concrete narrower filter by calling ByType with ErrorTypePrivate when building its error message."
+        },
+        {
+          "prefer": "replace",
+          "reason": "LoggerWithConfig demonstrates the narrower ByType filter by selecting ErrorTypePrivate messages after the handlers run."
+        }
+      ],
+      "decision": "replace"
+    },
+    {
+      "case": "petclinic/petclinic-06",
+      "reviews": [
+        {
+          "prefer": "tie",
+          "reason": "The controller imports and PetType formatter add no behavior for creating a visit or inserting it into the pet collection."
+        },
+        {
+          "prefer": "tie",
+          "reason": "The controller imports and the PetType formatter add no details about creating a visit or adding it to the pet collection."
+        }
+      ],
+      "decision": "tie"
+    },
+    {
+      "case": "proxy/code-02",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "The embedded watch_tick shows a separate watcher passing saved manifest files to changed_paths and reindexing if it reports a change."
+        },
+        {
+          "prefer": "replace",
+          "reason": "The embedded watch_tick delegates manifest comparison to changed_paths, distinguishing that watcher from the polling loop that checks file counts."
+        }
+      ],
+      "decision": "replace"
+    },
+    {
+      "case": "proxy/code-07",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "The crawl branch shows the actual fallback order of rendered text, extracted Markdown and plain text when XML is empty."
+        },
+        {
+          "prefer": "replace",
+          "reason": "The empty XML branch shows how rendered text, extracted Markdown and plain text are tried in order for the markdown field."
+        }
+      ],
+      "decision": "replace"
+    },
+    {
+      "case": "proxy/code-08",
+      "reviews": [
+        {
+          "prefer": "keep",
+          "reason": "The _delete_doc_chunks helper shows the exact topic and URL filter and commits the deletion before the later upsert."
+        },
+        {
+          "prefer": "keep",
+          "reason": "The called _delete_doc_chunks helper commits a deletion limited to rows matching both the topic and the URL."
+        }
+      ],
+      "decision": "keep"
+    },
+    {
+      "case": "proxy/holdout-02",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "The start_watch polling loop directly awaits watch_tick and shows the interval and error handling between embedded checks."
+        },
+        {
+          "prefer": "replace",
+          "reason": "The embedded start_watch loop directly schedules watch_tick and sleeps for the configured interval between runs."
+        }
+      ],
+      "decision": "replace"
+    },
+    {
+      "case": "proxy/holdout-09",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "The separate resolve_graph_project tool shows how to check whether the embedded runtime reports an unresolved workspace as not_published."
+        },
+        {
+          "prefer": "replace",
+          "reason": "The resolve_graph_project tool independently shows that a missing embedded project yields the not_published status."
+        }
+      ],
+      "decision": "replace"
+    },
+    {
+      "case": "proxy/holdout-10",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "The explicit export alias helper applies startswith to the exported alias before deduplicating alias and target pairs."
+        },
+        {
+          "prefer": "replace",
+          "reason": "The export alias extractor checks symbol_prefix against the alias before recording each alias and target pair."
+        }
+      ],
+      "decision": "replace"
+    },
+    {
+      "case": "proxy/holdout-11",
+      "reviews": [
+        {
+          "prefer": "tie",
+          "reason": "Neither manifest exclusions nor the semantic search parameter list explains directory normalization or filter precedence in duplicate detection."
+        },
+        {
+          "prefer": "tie",
+          "reason": "Neither manifest traversal nor the semantic search argument list explains how duplicate detection constructs or prioritizes directory globs."
+        }
+      ],
+      "decision": "tie"
+    },
+    {
+      "case": "pydantic/pydantic-03",
+      "reviews": [
+        {
+          "prefer": "tie",
+          "reason": "Neither the MCP instruction provider nor the execute hook signature explains how a callable is normalized or how a template receives dependencies."
+        },
+        {
+          "prefer": "tie",
+          "reason": "The MCP instruction getter and the execution hook signature cover neither callable normalization nor template dependency lookup."
+        }
+      ],
+      "decision": "tie"
+    },
+    {
+      "case": "pydantic/pydantic-05",
+      "reviews": [
+        {
+          "prefer": "keep",
+          "reason": "The UserPromptNode declaration identifies the enclosing graph node for _sys_parts while the shared code already shows the dynamic_ref behavior."
+        },
+        {
+          "prefer": "keep",
+          "reason": "The class declaration identifies UserPromptNode as the graph node that holds the system prompt runners used by _sys_parts."
+        }
+      ],
+      "decision": "keep"
+    },
+    {
+      "case": "pydantic/pydantic-06",
+      "reviews": [
+        {
+          "prefer": "keep",
+          "reason": "The function schema module imports both is_async_callable and run_in_executor from the shared utility module, narrowing the search for the missing call site."
+        },
+        {
+          "prefer": "keep",
+          "reason": "The function schema module imports both is_async_callable and run_in_executor, pointing to the dispatch code for synchronous functions."
+        }
+      ],
+      "decision": "keep"
+    },
+    {
+      "case": "pydantic_graph/graph-03",
+      "reviews": [
+        {
+          "prefer": "keep",
+          "reason": "The persistence interface explicitly connects load_next to iter_from_persistence and documents when it marks a node pending or returns None."
+        },
+        {
+          "prefer": "keep",
+          "reason": "The load_next contract explicitly links the created to pending transition to Graph.iter_from_persistence and documents the empty result."
+        }
+      ],
+      "decision": "keep"
+    },
+    {
+      "case": "pydantic_graph/graph-06",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "The in-memory methods show how the snapshot adapter is built and distinguish copying a retrieved snapshot from preparing state for storage."
+        },
+        {
+          "prefer": "keep",
+          "reason": "The FullStatePersistence declaration identifies the class containing _prep_state while the other deep copy occurs when loading a snapshot."
+        }
+      ],
+      "decision": "keep",
+      "adjudication": "The declaration locates the shared _prep_state method on FullStatePersistence. The other copy operation is on snapshot retrieval, a different stage from the one asked about."
+    },
+    {
+      "case": "pydantic_graph/graph-10",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "The broadcast method shows how completed destinations are flattened into one DecisionBranch while retaining its source and match predicate."
+        },
+        {
+          "prefer": "replace",
+          "reason": "The broadcast builder shows how fork destinations are collected into a DecisionBranch and how an empty set of branches fails."
+        }
+      ],
+      "decision": "replace"
+    },
+    {
+      "case": "pydantic_models/models-03",
+      "reviews": [
+        {
+          "prefer": "keep",
+          "reason": "The Anthropic budget calculation counts system and tool markers and reduces the explicit limit from four to three when automatic caching is enabled."
+        },
+        {
+          "prefer": "keep",
+          "reason": "Anthropic reserves one slot for automatic caching and counts system and tool markers before pruning message blocks."
+        }
+      ],
+      "decision": "keep"
+    },
+    {
+      "case": "pydantic_models/models-05",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "The OpenAI chat translator maps unified thinking when explicit effort is absent, clarifying the fallback that the OpenRouter override skips."
+        },
+        {
+          "prefer": "replace",
+          "reason": "The OpenAI chat translator gives explicit effort priority and shows the unified thinking fallback omitted by the OpenRouter override."
+        }
+      ],
+      "decision": "replace"
+    },
+    {
+      "case": "pydantic_models/models-06",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "The request builder adds an empty user message only when both mapped input and a reusable previous response ID are absent."
+        },
+        {
+          "prefer": "replace",
+          "reason": "The request builder adds an empty user message only when both the mapped input and the previous response ID are absent."
+        }
+      ],
+      "decision": "replace"
+    },
+    {
+      "case": "pydantic_models/models-07",
+      "reviews": [
+        {
+          "prefer": "tie",
+          "reason": "Neither a bare dataclass decorator nor the independent xAI streaming implementation adds evidence about MCP role checks or streaming errors."
+        },
+        {
+          "prefer": "tie",
+          "reason": "Neither a bare dataclass decorator nor the xAI streaming implementation explains the errors raised by MCP sampling."
+        }
+      ],
+      "decision": "tie"
+    },
+    {
+      "case": "pydantic_models/models-08",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "The TestModel request method assigns the usage estimate for the combined history and new response to model_response.usage."
+        },
+        {
+          "prefer": "replace",
+          "reason": "TestModel.request assigns the usage estimate for the messages and new response to model_response.usage."
+        }
+      ],
+      "decision": "replace"
+    },
+    {
+      "case": "pydantic_models/models-10",
+      "reviews": [
+        {
+          "prefer": "tie",
+          "reason": "Bedrock cache pruning and fallback provider cleanup both leave the global request guard and its restoration unaddressed."
+        },
+        {
+          "prefer": "tie",
+          "reason": "Neither Bedrock cache pruning nor fallback provider cleanup checks or restores ALLOW_MODEL_REQUESTS."
+        }
+      ],
+      "decision": "tie"
+    },
+    {
+      "case": "uv_client/uv-02",
+      "reviews": [
+        {
+          "prefer": "keep",
+          "reason": "RetryState initializes the cumulative count to zero and documents error_retries as the count already spent by nested layers."
+        },
+        {
+          "prefer": "keep",
+          "reason": "RetryState starts the cumulative count at zero and documents error_retries as retries already spent by nested layers."
+        }
+      ],
+      "decision": "keep"
+    },
+    {
+      "case": "uv_client/uv-03",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "The wheel location dispatch sends remote URLs to wheel_metadata_registry and handles local files separately with a seekable reader."
+        },
+        {
+          "prefer": "replace",
+          "reason": "The registry dispatches remote wheels to wheel_metadata_registry and uses a local seek reader for file URLs."
+        }
+      ],
+      "decision": "replace"
+    },
+    {
+      "case": "uv_client/uv-04",
+      "reviews": [
+        {
+          "prefer": "keep",
+          "reason": "The LineHaul initializer stores looks_like_ci directly in the ci field, linking environment detection to the serialized metadata."
+        },
+        {
+          "prefer": "keep",
+          "reason": "The constructor assigns looks_like_ci directly to the serialized ci field, preserving the optional result of the environment check."
+        }
+      ],
+      "decision": "keep"
+    },
+    {
+      "case": "uv_client/uv-06",
+      "reviews": [
+        {
+          "prefer": "replace",
+          "reason": "The parse_base helper returns None for a missing href and propagates malformed URL errors, explaining when the response URL remains the fallback."
+        },
+        {
+          "prefer": "replace",
+          "reason": "The parse_base helper returns None for a missing href and raises a URL parsing error for an invalid address."
+        }
+      ],
+      "decision": "replace"
+    }
+  ]
+}
