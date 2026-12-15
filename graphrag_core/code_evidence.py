@@ -13,6 +13,7 @@ _MAX_ROWS = 100
 _MAX_CHARS = 4096
 # A qualified Rust path (including turbofish) is ordinary code, not a field filter.
 _SPECIAL = re.compile(r'["“”`]|\b(?:AND|OR|NOT)\b|(?:^|\s)-\S|(?:^|\s)\w+:(?!:(?:[^\W\d]|<))\S')
+_TURBOFISH = re.compile(r"::<[^<>?\n]{1,128}>(?=::\w)")
 _QUALIFIED = re.compile(r"\b([A-Za-z_]\w*::[A-Za-z_]\w*)\b(?!::\w)")
 _WORDS = re.compile(r"[a-zA-Z][a-zA-Z0-9_]*")
 _CAMEL = re.compile(r"(?<=[a-z0-9])(?=[A-Z])|(?<=[A-Z])(?=[A-Z][a-z])")
@@ -49,7 +50,7 @@ def _clauses(query: str) -> list[set[str]]:
     parts = split_question(query)
     if not 2 <= len(parts) <= 4:
         return []
-    wanted = [_terms(part) | set(_QUALIFIED.findall(part)) for part in parts]
+    wanted = [_terms(part) | set(_QUALIFIED.findall(_TURBOFISH.sub("", part))) for part in parts]
     if any(not item for item in wanted) or not set.union(*wanted[1:]) - wanted[0]:
         return []
     return wanted
@@ -119,7 +120,11 @@ def _local_rust_parser():
 def _rust_methods(parser, content: str) -> set[str]:
     """Only credit a Type::method pair witnessed in one local impl block."""
     methods = set()
-    root = parser.parse(content.encode()).root_node
+    try:
+        root = parser.parse(content.encode()).root_node
+    except (TypeError, ValueError, RuntimeError):
+        # Partial snippets must remain retrievable without structural credit.
+        return methods
     for impl in root.named_children:
         if impl.type != "impl_item":
             continue

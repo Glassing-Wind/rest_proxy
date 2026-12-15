@@ -2,7 +2,7 @@
 
 from copy import deepcopy
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from graphrag_core.code_evidence import HybridHead, candidate_limit, rerank_code
 from graphrag_core.multipart import Evidence, Match, rank_clause, select_evidence, split_question
@@ -69,13 +69,18 @@ class CodeCoverageTests(unittest.TestCase):
             self.assertEqual(candidate_limit(QUESTION.replace("invoice", syntax), 5), 5, syntax)
 
     def test_rust_impl_scope_and_optional_parser(self):
-        from graphrag_core.code_evidence import _local_rust_parser, _rust_methods
+        from graphrag_core.code_evidence import _clauses, _local_rust_parser, _rust_methods
 
         query = "Where is invoice built and what calls crate::Next::run?"
         rows = self.rows[:5] + [row("z", "impl<T> Next<T> { pub async fn run(&self) {} }")]
         rows[-1]["file_path"] = "router.rs"
         with patch("graphrag_core.code_evidence._local_rust_parser", return_value=None):
             self.assertEqual(len(rerank_code(rows, query, 5)), len(rows))
+        broken = Mock()
+        broken.parse.side_effect = ValueError("parser unavailable")
+        self.assertEqual(_rust_methods(broken, rows[-1]["content"]), set())
+        turbofish = query.replace("Next::run", "Next::<String>::run")
+        self.assertIn("Next::run", _clauses(turbofish)[1])
         parser = _local_rust_parser()
         if parser is None:
             self.skipTest("No locally installed Rust grammar")
@@ -83,6 +88,7 @@ class CodeCoverageTests(unittest.TestCase):
         other = "// impl Next { fn run() {} }\nimpl Next { fn stop() {} } impl Other { fn run() {} }"
         self.assertEqual(_rust_methods(parser, other), {"Next::stop", "Other::run"})
         self.assertIs(rerank_code(rows, query, 5)[4], rows[-1])
+        self.assertIs(rerank_code(rows, turbofish, 5)[4], rows[-1])
 
     def test_leading_single_channel_evidence_is_kept_with_the_native_leader(self):
         head = HybridHead(5)
