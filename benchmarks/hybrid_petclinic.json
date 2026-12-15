@@ -1,0 +1,230 @@
+{
+  "revision": "edf4db28affcc4741c79850a3d95bc3f177b5ff9",
+  "cases": [
+    {
+      "id": "petclinic-01",
+      "query": "When does PetValidator require a pet type, and how does the base entity decide whether a pet is new?",
+      "targets": [
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/owner/PetValidator.java",
+          "symbol": "validate",
+          "line": 46
+        },
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+          "symbol": "isNew",
+          "line": 48
+        }
+      ]
+    },
+    {
+      "id": "petclinic-02",
+      "query": "How does the new pet form check whether the owner already has a pet with that name, and where is case ignored in the name comparison?",
+      "targets": [
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "symbol": "processCreationForm",
+          "line": 109
+        },
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+          "symbol": "getPet",
+          "line": 138
+        }
+      ]
+    },
+    {
+      "id": "petclinic-03",
+      "query": "Where does updatePetDetails copy a changed type onto an existing pet, and what condition limits which pets Owner.addPet accepts?",
+      "targets": [
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "symbol": "updatePetDetails",
+          "line": 174
+        },
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+          "symbol": "addPet",
+          "line": 98
+        }
+      ]
+    },
+    {
+      "id": "petclinic-04",
+      "query": "Which field does the validator reject for a missing birth date, and what error code does the edit handler use for a date in the future?",
+      "targets": [
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/owner/PetValidator.java",
+          "symbol": "validate",
+          "line": 52
+        },
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "symbol": "processUpdateForm",
+          "line": 149
+        }
+      ]
+    },
+    {
+      "id": "petclinic-05",
+      "query": "What does PetTypeFormatter print for a type with no name, and how does NamedEntity.toString handle the same case?",
+      "targets": [
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java",
+          "symbol": "print",
+          "line": 48
+        },
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+          "symbol": "toString",
+          "line": 48
+        }
+      ]
+    },
+    {
+      "id": "petclinic-06",
+      "query": "Where does the visit controller attach a fresh visit before the form opens, and how does the pet store it in its collection?",
+      "targets": [
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+          "symbol": "loadPetWithVisit",
+          "line": 78
+        },
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+          "symbol": "addVisit",
+          "line": 82
+        }
+      ]
+    },
+    {
+      "id": "petclinic-07",
+      "query": "Which assertion in Owner.addVisit catches an unknown pet identifier, and where does processNewVisitForm persist a successful booking?",
+      "targets": [
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+          "symbol": "addVisit",
+          "line": 171
+        },
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+          "symbol": "processNewVisitForm",
+          "line": 99
+        }
+      ]
+    },
+    {
+      "id": "petclinic-08",
+      "query": "What value does the owner search use when the last name is omitted, and how does it flag a search that returns no records?",
+      "targets": [
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "symbol": "processFindForm",
+          "line": 100
+        },
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "symbol": "processFindForm",
+          "line": 107
+        }
+      ]
+    },
+    {
+      "id": "petclinic-09",
+      "query": "How does the owner list convert a requested page into a PageRequest, and where does the vet list perform the same conversion?",
+      "targets": [
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "symbol": "findPaginatedForOwnersLastName",
+          "line": 132
+        },
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+          "symbol": "findPaginated",
+          "line": 65
+        }
+      ]
+    },
+    {
+      "id": "petclinic-10",
+      "query": "Where does the vet resource endpoint populate its response with all veterinarians, and where is Vet registered for serialization in the runtime hints?",
+      "targets": [
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+          "symbol": "showResourcesVetList",
+          "line": 74
+        },
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/PetClinicRuntimeHints.java",
+          "symbol": "registerHints",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "id": "petclinic-11",
+      "query": "What collection does Vet allocate for missing specialties, and what collection does the Vets wrapper allocate on first access?",
+      "targets": [
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+          "symbol": "getSpecialtiesInternal",
+          "line": 54
+        },
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/vet/Vets.java",
+          "symbol": "getVetList",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "id": "petclinic-12",
+      "query": "Which locale is used by default for a new session, and what request parameter lets a visitor change languages?",
+      "targets": [
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/system/WebConfiguration.java",
+          "symbol": "localeResolver",
+          "line": 35
+        },
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/system/WebConfiguration.java",
+          "symbol": "localeChangeInterceptor",
+          "line": 47
+        }
+      ]
+    },
+    {
+      "id": "petclinic-control-01",
+      "query": "Where is the cache for veterinarians created?",
+      "targets": [
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java",
+          "symbol": "petclinicCacheConfigurationCustomizer",
+          "line": 37
+        }
+      ]
+    },
+    {
+      "id": "petclinic-control-02",
+      "query": "What validation error does the owner edit form report when the submitted ID differs from the URL?",
+      "targets": [
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "symbol": "processUpdateOwnerForm",
+          "line": 150
+        }
+      ]
+    },
+    {
+      "id": "petclinic-control-03",
+      "query": "Which exception does PetTypeFormatter.parse throw for an unknown type?",
+      "targets": [
+        {
+          "path": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java",
+          "symbol": "parse",
+          "line": 59
+        }
+      ]
+    }
+  ]
+}

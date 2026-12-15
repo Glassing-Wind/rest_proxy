@@ -1,0 +1,230 @@
+{
+  "revision": "309d1bd9530eec2217134cb262760af1df42ee3b",
+  "cases": [
+    {
+      "id": "axum-01",
+      "query": "What media type suffix does the JSON extractor recognize, and where does the multipart extractor apply a request body limit before streaming fields?",
+      "targets": [
+        {
+          "path": "axum/src/json.rs",
+          "symbol": "json_content_type",
+          "line": 145
+        },
+        {
+          "path": "axum/src/extract/multipart.rs",
+          "symbol": "from_request",
+          "line": 78
+        }
+      ]
+    },
+    {
+      "id": "axum-02",
+      "query": "Where does RawForm get its bytes for a GET with a query string, and which rejection does Form use when deserializing a POST body fails?",
+      "targets": [
+        {
+          "path": "axum/src/extract/raw_form.rs",
+          "symbol": "from_request",
+          "line": 41
+        },
+        {
+          "path": "axum/src/form.rs",
+          "symbol": "from_request",
+          "line": 93
+        }
+      ]
+    },
+    {
+      "id": "axum-03",
+      "query": "How does Query::try_from_uri handle a missing query string, and how does RawQuery preserve the distinction between absent and empty?",
+      "targets": [
+        {
+          "path": "axum/src/extract/query.rs",
+          "symbol": "try_from_uri",
+          "line": 79
+        },
+        {
+          "path": "axum/src/extract/raw_query.rs",
+          "symbol": "from_request_parts",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "id": "axum-04",
+      "query": "How does the state extractor derive the inner state from a larger application state, and where does the extension extractor clone its value from the request?",
+      "targets": [
+        {
+          "path": "axum/src/extract/state.rs",
+          "symbol": "from_request_parts",
+          "line": 314
+        },
+        {
+          "path": "axum/src/extension.rs",
+          "symbol": "from_extensions",
+          "line": 79
+        }
+      ]
+    },
+    {
+      "id": "axum-05",
+      "query": "Where does path routing save the original URI on the request, and how does a nested service rewrite that URI after stripping the prefix?",
+      "targets": [
+        {
+          "path": "axum/src/routing/path_router.rs",
+          "symbol": "call_with_state",
+          "line": 336
+        },
+        {
+          "path": "axum/src/routing/strip_prefix.rs",
+          "symbol": "call",
+          "line": 41
+        }
+      ]
+    },
+    {
+      "id": "axum-06",
+      "query": "Where is a path parameter with invalid UTF-8 recorded in the extensions, and how does RawPathParams turn that marker into a rejection?",
+      "targets": [
+        {
+          "path": "axum/src/routing/url_params.rs",
+          "symbol": "insert_url_params",
+          "line": 38
+        },
+        {
+          "path": "axum/src/extract/path/mod.rs",
+          "symbol": "from_request_parts",
+          "line": 513
+        }
+      ]
+    },
+    {
+      "id": "axum-07",
+      "query": "When does MethodRouter fall back to a GET handler for HEAD requests, and where does RouteFuture remove the response body?",
+      "targets": [
+        {
+          "path": "axum/src/routing/method_routing.rs",
+          "symbol": "call_with_state",
+          "line": 1205
+        },
+        {
+          "path": "axum/src/routing/route.rs",
+          "symbol": "poll",
+          "line": 174
+        }
+      ]
+    },
+    {
+      "id": "axum-08",
+      "query": "How does the listener acquire a permit before accepting a connection, and where does an active connection start graceful shutdown after receiving the signal?",
+      "targets": [
+        {
+          "path": "axum/src/serve/listener.rs",
+          "symbol": "accept",
+          "line": 143
+        },
+        {
+          "path": "axum/src/serve/mod.rs",
+          "symbol": "handle_connection",
+          "line": 432
+        }
+      ]
+    },
+    {
+      "id": "axum-09",
+      "query": "What status does Redirect::to use by default, and what response does the redirect produce if the location cannot be converted to a header value?",
+      "targets": [
+        {
+          "path": "axum/src/response/redirect.rs",
+          "symbol": "to",
+          "line": 38
+        },
+        {
+          "path": "axum/src/response/redirect.rs",
+          "symbol": "into_response",
+          "line": 91
+        }
+      ]
+    },
+    {
+      "id": "axum-10",
+      "query": "What is the default interval for server-sent event keep-alives, and where is the timer reset when the stream delivers a normal event?",
+      "targets": [
+        {
+          "path": "axum/src/response/sse.rs",
+          "symbol": "new",
+          "line": 528
+        },
+        {
+          "path": "axum/src/response/sse.rs",
+          "symbol": "poll_next",
+          "line": 619
+        }
+      ]
+    },
+    {
+      "id": "axum-11",
+      "query": "How does WebSocketUpgrade check that the client offered a subprotocol, and where does it include the selected protocol in the upgrade response?",
+      "targets": [
+        {
+          "path": "axum/src/extract/ws.rs",
+          "symbol": "protocols",
+          "line": 257
+        },
+        {
+          "path": "axum/src/extract/ws.rs",
+          "symbol": "on_upgrade",
+          "line": 406
+        }
+      ]
+    },
+    {
+      "id": "axum-12",
+      "query": "Where does extractor middleware turn a rejection into a response, and how does Next::run forward a request to the inner service?",
+      "targets": [
+        {
+          "path": "axum/src/middleware/from_extractor.rs",
+          "symbol": "poll",
+          "line": 285
+        },
+        {
+          "path": "axum/src/middleware/from_fn.rs",
+          "symbol": "run",
+          "line": 345
+        }
+      ]
+    },
+    {
+      "id": "axum-control-01",
+      "query": "Which fallback does ConnectInfo try when the request lacks the normal connection extension?",
+      "targets": [
+        {
+          "path": "axum/src/extract/connect_info.rs",
+          "symbol": "from_request_parts",
+          "line": 148
+        }
+      ]
+    },
+    {
+      "id": "axum-control-02",
+      "query": "What happens when MethodFilter is asked to convert an unsupported HTTP method?",
+      "targets": [
+        {
+          "path": "axum/src/routing/method_filter.rs",
+          "symbol": "try_from",
+          "line": 102
+        }
+      ]
+    },
+    {
+      "id": "axum-control-03",
+      "query": "Where does HandlerService pass a cloned state to the handler?",
+      "targets": [
+        {
+          "path": "axum/src/handler/service.rs",
+          "symbol": "call",
+          "line": 171
+        }
+      ]
+    }
+  ]
+}

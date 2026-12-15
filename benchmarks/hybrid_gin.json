@@ -1,0 +1,230 @@
+{
+  "revision": "d3ffc9985281dcf4d3bef604cce4e662b1a327a6",
+  "cases": [
+    {
+      "id": "gin-01",
+      "query": "Where does Gin install its default middleware, and what status does the default recovery handler send after a panic?",
+      "targets": [
+        {
+          "path": "gin.go",
+          "symbol": "Default",
+          "line": 239
+        },
+        {
+          "path": "recovery.go",
+          "symbol": "defaultHandleRecovery",
+          "line": 110
+        }
+      ]
+    },
+    {
+      "id": "gin-02",
+      "query": "How does countParams combine named and catch-all route parameters, and where is the maximum parameter count updated during route registration?",
+      "targets": [
+        {
+          "path": "tree.go",
+          "symbol": "countParams",
+          "line": 83
+        },
+        {
+          "path": "gin.go",
+          "symbol": "addRoute",
+          "line": 380
+        }
+      ]
+    },
+    {
+      "id": "gin-03",
+      "query": "How does a router group place route handlers after its middleware, and where does Next invoke the current handler?",
+      "targets": [
+        {
+          "path": "routergroup.go",
+          "symbol": "combineHandlers",
+          "line": 246
+        },
+        {
+          "path": "context.go",
+          "symbol": "Next",
+          "line": 192
+        }
+      ]
+    },
+    {
+      "id": "gin-04",
+      "query": "Where does ShouldBindBodyWith cache the request bytes for a second binding, and how does the JSON decoder reject unknown fields when configured?",
+      "targets": [
+        {
+          "path": "context.go",
+          "symbol": "ShouldBindBodyWith",
+          "line": 940
+        },
+        {
+          "path": "binding/json.go",
+          "symbol": "decodeJSON",
+          "line": 50
+        }
+      ]
+    },
+    {
+      "id": "gin-05",
+      "query": "How does the PureJSON renderer preserve literal HTML characters, and what keeps the renderer from overwriting a Content-Type that is already set?",
+      "targets": [
+        {
+          "path": "render/json.go",
+          "symbol": "Render",
+          "line": 187
+        },
+        {
+          "path": "render/render.go",
+          "symbol": "writeContentType",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "id": "gin-06",
+      "query": "Where does HandleContext restore the original handler chain after rerouting, and what happens to the query cache during a context reset?",
+      "targets": [
+        {
+          "path": "gin.go",
+          "symbol": "HandleContext",
+          "line": 687
+        },
+        {
+          "path": "context.go",
+          "symbol": "reset",
+          "line": 113
+        }
+      ]
+    },
+    {
+      "id": "gin-07",
+      "query": "Which renderer does LoadHTMLGlob select in debug mode, and where does that renderer parse the glob again when loading templates?",
+      "targets": [
+        {
+          "path": "gin.go",
+          "symbol": "LoadHTMLGlob",
+          "line": 279
+        },
+        {
+          "path": "render/html.go",
+          "symbol": "loadTemplate",
+          "line": 79
+        }
+      ]
+    },
+    {
+      "id": "gin-08",
+      "query": "How does Gin preserve a trailing slash when joining a relative route to its base path, and what redirect code does it choose for a non-GET request?",
+      "targets": [
+        {
+          "path": "utils.go",
+          "symbol": "joinPaths",
+          "line": 142
+        },
+        {
+          "path": "gin.go",
+          "symbol": "redirectRequest",
+          "line": 827
+        }
+      ]
+    },
+    {
+      "id": "gin-09",
+      "query": "Where does header binding normalize the case of a field name before mapping it, and how does trySplit reject an unsupported collection format?",
+      "targets": [
+        {
+          "path": "binding/header.go",
+          "symbol": "TrySet",
+          "line": 36
+        },
+        {
+          "path": "binding/form_mapping.go",
+          "symbol": "trySplit",
+          "line": 230
+        }
+      ]
+    },
+    {
+      "id": "gin-10",
+      "query": "Where is validation disabled globally, and how does the default validator collect individual errors when validating a slice of structs?",
+      "targets": [
+        {
+          "path": "mode.go",
+          "symbol": "DisableBindValidation",
+          "line": 82
+        },
+        {
+          "path": "binding/default_validator.go",
+          "symbol": "ValidateStruct",
+          "line": 63
+        }
+      ]
+    },
+    {
+      "id": "gin-11",
+      "query": "How does Context.Render commit headers for a bodyless response, and where does the response writer pass the stored status to the underlying HTTP writer?",
+      "targets": [
+        {
+          "path": "context.go",
+          "symbol": "Render",
+          "line": 1157
+        },
+        {
+          "path": "response_writer.go",
+          "symbol": "WriteHeaderNow",
+          "line": 80
+        }
+      ]
+    },
+    {
+      "id": "gin-12",
+      "query": "Which error type does ErrorLogger request by default, and how does ByType decide whether to include each message for a narrower filter?",
+      "targets": [
+        {
+          "path": "logger.go",
+          "symbol": "ErrorLogger",
+          "line": 208
+        },
+        {
+          "path": "errors.go",
+          "symbol": "ByType",
+          "line": 107
+        }
+      ]
+    },
+    {
+      "id": "gin-control-01",
+      "query": "What address does Gin use when no address is supplied and the PORT environment variable is unset?",
+      "targets": [
+        {
+          "path": "utils.go",
+          "symbol": "resolveAddress",
+          "line": 155
+        }
+      ]
+    },
+    {
+      "id": "gin-control-02",
+      "query": "Where does SaveUploadedFile create missing destination directories?",
+      "targets": [
+        {
+          "path": "context.go",
+          "symbol": "SaveUploadedFile",
+          "line": 731
+        }
+      ]
+    },
+    {
+      "id": "gin-control-03",
+      "query": "How does the reader renderer copy streamed data to the response writer?",
+      "targets": [
+        {
+          "path": "render/reader.go",
+          "symbol": "Render",
+          "line": 31
+        }
+      ]
+    }
+  ]
+}
