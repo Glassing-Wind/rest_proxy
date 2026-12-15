@@ -1,0 +1,230 @@
+{
+  "revision": "ec355a26da0053ac171a20ce407502171739fd7c",
+  "cases": [
+    {
+      "id": "graph-01",
+      "query": "How does Graph.run_sync drive the asynchronous graph run, and where is a new event loop created if the current thread has none?",
+      "targets": [
+        {
+          "path": "pydantic_graph/pydantic_graph/graph.py",
+          "symbol": "run_sync",
+          "line": 188
+        },
+        {
+          "path": "pydantic_graph/pydantic_graph/_utils.py",
+          "symbol": "get_event_loop",
+          "line": 57
+        }
+      ]
+    },
+    {
+      "id": "graph-02",
+      "query": "Where does the graph register a concrete successor from a node's return annotation, and how does it collect references to successors missing from the graph?",
+      "targets": [
+        {
+          "path": "pydantic_graph/pydantic_graph/nodes.py",
+          "symbol": "get_node_def",
+          "line": 125
+        },
+        {
+          "path": "pydantic_graph/pydantic_graph/graph.py",
+          "symbol": "_validate_edges",
+          "line": 515
+        }
+      ]
+    },
+    {
+      "id": "graph-03",
+      "query": "Where does file persistence mark a saved node as pending, and how does iter_from_persistence restore the snapshot ID on that node?",
+      "targets": [
+        {
+          "path": "pydantic_graph/pydantic_graph/persistence/file.py",
+          "symbol": "load_next",
+          "line": 100
+        },
+        {
+          "path": "pydantic_graph/pydantic_graph/graph.py",
+          "symbol": "iter_from_persistence",
+          "line": 292
+        }
+      ]
+    },
+    {
+      "id": "graph-04",
+      "query": "Where does GraphRun.next save a terminal result, and how does a deep copy of the end data retain the original snapshot identity?",
+      "targets": [
+        {
+          "path": "pydantic_graph/pydantic_graph/graph.py",
+          "symbol": "next",
+          "line": 743
+        },
+        {
+          "path": "pydantic_graph/pydantic_graph/nodes.py",
+          "symbol": "deep_copy_data",
+          "line": 156
+        }
+      ]
+    },
+    {
+      "id": "graph-05",
+      "query": "How does persistence supply the graph's node classes while configuring snapshot types, and where does the serializer put the node identifier into the output dictionary?",
+      "targets": [
+        {
+          "path": "pydantic_graph/pydantic_graph/persistence/__init__.py",
+          "symbol": "set_graph_types",
+          "line": 205
+        },
+        {
+          "path": "pydantic_graph/pydantic_graph/persistence/_utils.py",
+          "symbol": "_node_serializer",
+          "line": 50
+        }
+      ]
+    },
+    {
+      "id": "graph-06",
+      "query": "Where does FullStatePersistence copy mutable state before storing it, and how does FileStatePersistence validate the JSON bytes it reads back?",
+      "targets": [
+        {
+          "path": "pydantic_graph/pydantic_graph/persistence/in_mem.py",
+          "symbol": "_prep_state",
+          "line": 172
+        },
+        {
+          "path": "pydantic_graph/pydantic_graph/persistence/file.py",
+          "symbol": "_load_sync",
+          "line": 121
+        }
+      ]
+    },
+    {
+      "id": "graph-07",
+      "query": "Where does the classic Mermaid renderer collapse extra blank lines in a node note, and how does the beta renderer draw a decision as a choice?",
+      "targets": [
+        {
+          "path": "pydantic_graph/pydantic_graph/mermaid.py",
+          "symbol": "generate_code",
+          "line": 102
+        },
+        {
+          "path": "pydantic_graph/pydantic_graph/beta/mermaid.py",
+          "symbol": "render",
+          "line": 145
+        }
+      ]
+    },
+    {
+      "id": "graph-08",
+      "query": "How does ReduceFirstValue request early cancellation, and where does the executor check that a sibling belongs to the same fork and run?",
+      "targets": [
+        {
+          "path": "pydantic_graph/pydantic_graph/beta/join.py",
+          "symbol": "__call__",
+          "line": 146
+        },
+        {
+          "path": "pydantic_graph/pydantic_graph/beta/graph.py",
+          "symbol": "_cancel_sibling_tasks",
+          "line": 1010
+        }
+      ]
+    },
+    {
+      "id": "graph-09",
+      "query": "Where does the graph builder pass a join's preference for the closest parent fork, and how does the parent finder climb the immediate dominator chain?",
+      "targets": [
+        {
+          "path": "pydantic_graph/pydantic_graph/beta/graph_builder.py",
+          "symbol": "_collect_dominating_forks",
+          "line": 933
+        },
+        {
+          "path": "pydantic_graph/pydantic_graph/beta/parent_forks.py",
+          "symbol": "find_parent_fork",
+          "line": 111
+        }
+      ]
+    },
+    {
+      "id": "graph-10",
+      "query": "How does a decision branch turn destination classes into steps, and where does the runtime test a Literal branch against the allowed values?",
+      "targets": [
+        {
+          "path": "pydantic_graph/pydantic_graph/beta/decision.py",
+          "symbol": "to",
+          "line": 188
+        },
+        {
+          "path": "pydantic_graph/pydantic_graph/beta/graph.py",
+          "symbol": "_handle_decision",
+          "line": 870
+        }
+      ]
+    },
+    {
+      "id": "graph-11",
+      "query": "Where does NodeStep forward state and dependencies to the wrapped node, and how does the graph turn a returned StepNode into a scheduled task?",
+      "targets": [
+        {
+          "path": "pydantic_graph/pydantic_graph/beta/step.py",
+          "symbol": "_call_node",
+          "line": 253
+        },
+        {
+          "path": "pydantic_graph/pydantic_graph/beta/graph.py",
+          "symbol": "_handle_node",
+          "line": 888
+        }
+      ]
+    },
+    {
+      "id": "graph-12",
+      "query": "Where does GraphBuilder reject dead ends with no outgoing edges, and how are repeated placeholder names numbered when the graph is built?",
+      "targets": [
+        {
+          "path": "pydantic_graph/pydantic_graph/beta/graph_builder.py",
+          "symbol": "_validate_graph_structure",
+          "line": 755
+        },
+        {
+          "path": "pydantic_graph/pydantic_graph/beta/graph_builder.py",
+          "symbol": "_build_placeholder_node_id_remapping",
+          "line": 1015
+        }
+      ]
+    },
+    {
+      "id": "graph-control-01",
+      "query": "Where does the graph default to SimpleStatePersistence when no backend is supplied?",
+      "targets": [
+        {
+          "path": "pydantic_graph/pydantic_graph/graph.py",
+          "symbol": "iter",
+          "line": 235
+        }
+      ]
+    },
+    {
+      "id": "graph-control-02",
+      "query": "How does the join decide how many arguments its reducer accepts?",
+      "targets": [
+        {
+          "path": "pydantic_graph/pydantic_graph/beta/join.py",
+          "symbol": "reduce",
+          "line": 195
+        }
+      ]
+    },
+    {
+      "id": "graph-control-03",
+      "query": "Where does a PDF diagram request enable landscape orientation?",
+      "targets": [
+        {
+          "path": "pydantic_graph/pydantic_graph/mermaid.py",
+          "symbol": "request_image",
+          "line": 165
+        }
+      ]
+    }
+  ]
+}

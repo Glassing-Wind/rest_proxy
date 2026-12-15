@@ -1,0 +1,230 @@
+{
+  "revision": "9c0eec664d58281c532e91318a9ed5935b4b7602",
+  "cases": [
+    {
+      "id": "uv-01",
+      "query": "Where does the base client install middleware for offline mode, and how does the resulting offline error capture the requested URL?",
+      "targets": [
+        {
+          "path": "crates/uv-client/src/base_client.rs",
+          "symbol": "apply_middleware",
+          "line": 671
+        },
+        {
+          "path": "crates/uv-client/src/middleware.rs",
+          "symbol": "handle",
+          "line": 46
+        }
+      ]
+    },
+    {
+      "id": "uv-02",
+      "query": "When can a failed download fall back to the next URL, and how does RetryState::should_retry account for retries already spent by the middleware?",
+      "targets": [
+        {
+          "path": "crates/uv-client/src/base_client.rs",
+          "symbol": "fetch_with_url_fallback",
+          "line": 1357
+        },
+        {
+          "path": "crates/uv-client/src/base_client.rs",
+          "symbol": "should_retry",
+          "line": 1276
+        }
+      ]
+    },
+    {
+      "id": "uv-03",
+      "query": "Where does the registry hand off a range reader to extract wheel metadata, and which part of the remote ZIP does it prefetch first?",
+      "targets": [
+        {
+          "path": "crates/uv-client/src/registry_client.rs",
+          "symbol": "wheel_metadata_no_pep658",
+          "line": 1167
+        },
+        {
+          "path": "crates/uv-client/src/remote_metadata.rs",
+          "symbol": "wheel_metadata_from_remote_zip",
+          "line": 60
+        }
+      ]
+    },
+    {
+      "id": "uv-04",
+      "query": "How does LineHaul::new detect a CI environment, and where does the client append the serialized metadata to its user agent?",
+      "targets": [
+        {
+          "path": "crates/uv-client/src/linehaul.rs",
+          "symbol": "new",
+          "line": 80
+        },
+        {
+          "path": "crates/uv-client/src/base_client.rs",
+          "symbol": "create_secure_and_insecure_clients",
+          "line": 484
+        }
+      ]
+    },
+    {
+      "id": "uv-05",
+      "query": "Where are certificates from SSL_CERT_DIR merged into the trust roots, and what ordering puts duplicates together before they are removed?",
+      "targets": [
+        {
+          "path": "crates/uv-client/src/tls.rs",
+          "symbol": "from_env",
+          "line": 233
+        },
+        {
+          "path": "crates/uv-client/src/tls.rs",
+          "symbol": "dedup",
+          "line": 394
+        }
+      ]
+    },
+    {
+      "id": "uv-06",
+      "query": "How does a remote flat index obtain its final URL after redirects, and where does the HTML parser limit which tags it searches for a base URL?",
+      "targets": [
+        {
+          "path": "crates/uv-client/src/flat_index.rs",
+          "symbol": "read_from_url",
+          "line": 192
+        },
+        {
+          "path": "crates/uv-client/src/html.rs",
+          "symbol": "parse",
+          "line": 55
+        }
+      ]
+    },
+    {
+      "id": "uv-07",
+      "query": "Where does FlatIndexClient::fetch_index dispatch a local path to the directory reader, and how does the reader decide whether an entry has a valid distribution filename?",
+      "targets": [
+        {
+          "path": "crates/uv-client/src/flat_index.rs",
+          "symbol": "fetch_index",
+          "line": 149
+        },
+        {
+          "path": "crates/uv-client/src/flat_index.rs",
+          "symbol": "read_from_directory",
+          "line": 315
+        }
+      ]
+    },
+    {
+      "id": "uv-08",
+      "query": "How is the cache policy length written at the end of a cache entry, and where does the reader compute the starting offset of the policy bytes?",
+      "targets": [
+        {
+          "path": "crates/uv-client/src/cached_client.rs",
+          "symbol": "serialize_to_writer",
+          "line": 937
+        },
+        {
+          "path": "crates/uv-client/src/cached_client.rs",
+          "symbol": "deserialize_cache_policy",
+          "line": 954
+        }
+      ]
+    },
+    {
+      "id": "uv-09",
+      "query": "Where does the HTTP cache attach a strong ETag to a revalidation request, and how does it compare the old and new tags after a 304 response?",
+      "targets": [
+        {
+          "path": "crates/uv-client/src/httpcache/mod.rs",
+          "symbol": "set_revalidation_headers",
+          "line": 517
+        },
+        {
+          "path": "crates/uv-client/src/httpcache/mod.rs",
+          "symbol": "is_modified",
+          "line": 432
+        }
+      ]
+    },
+    {
+      "id": "uv-10",
+      "query": "How does the Cache-Control parser record the no-store directive, and where does the storage decision check for it on the response?",
+      "targets": [
+        {
+          "path": "crates/uv-client/src/httpcache/control.rs",
+          "symbol": "from_iter",
+          "line": 102
+        },
+        {
+          "path": "crates/uv-client/src/httpcache/mod.rs",
+          "symbol": "is_storable",
+          "line": 615
+        }
+      ]
+    },
+    {
+      "id": "uv-11",
+      "query": "How does the cached client construct an OwnedArchive from aligned bytes, and where does OwnedArchive::new validate the archive contents?",
+      "targets": [
+        {
+          "path": "crates/uv-client/src/cached_client.rs",
+          "symbol": "from_aligned_bytes",
+          "line": 90
+        },
+        {
+          "path": "crates/uv-client/src/rkyvutil.rs",
+          "symbol": "new",
+          "line": 84
+        }
+      ]
+    },
+    {
+      "id": "uv-12",
+      "query": "Where does a fresh request extract problem details after an HTTP status error, and how does ProblemDetails::try_from_response check the media type before reading the body?",
+      "targets": [
+        {
+          "path": "crates/uv-client/src/cached_client.rs",
+          "symbol": "fresh_request",
+          "line": 639
+        },
+        {
+          "path": "crates/uv-client/src/error.rs",
+          "symbol": "try_from_response",
+          "line": 78
+        }
+      ]
+    },
+    {
+      "id": "uv-control-01",
+      "query": "Where does the HTML link parser decode escaped characters in a Python version requirement?",
+      "targets": [
+        {
+          "path": "crates/uv-client/src/html.rs",
+          "symbol": "parse_anchor",
+          "line": 244
+        }
+      ]
+    },
+    {
+      "id": "uv-control-02",
+      "query": "How does the registry remember that an index rejected range requests for wheel metadata?",
+      "targets": [
+        {
+          "path": "crates/uv-client/src/registry_client.rs",
+          "symbol": "wheel_metadata_no_pep658",
+          "line": 1201
+        }
+      ]
+    },
+    {
+      "id": "uv-control-03",
+      "query": "Where does the cached client return a stale response directly when CacheControl::AllowStale is set?",
+      "targets": [
+        {
+          "path": "crates/uv-client/src/cached_client.rs",
+          "symbol": "send_cached",
+          "line": 526
+        }
+      ]
+    }
+  ]
+}
