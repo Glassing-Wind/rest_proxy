@@ -83,14 +83,18 @@ class EmbeddedRuntime:
                     raise ValueError('Query encoder must match the published embedding identity')
                 vector = (await encoder.embed_texts([query]))[0]
             fetch = limit
+            head = None
             if multipart:
-                from graphrag_core.code_evidence import candidate_limit, rerank_code
+                from graphrag_core.code_evidence import HybridHead, candidate_limit, rerank_code
 
                 fetch = candidate_limit(query, limit)
+                if mode == 'hybrid' and fetch > limit:
+                    head = HybridHead(limit)
             rows = await owner.search(project_id, encoder_id=encoder_id, text=query,
-                                      vector=vector, mode=mode, limit=fetch)
+                                      vector=vector, mode=mode, limit=fetch, hybrid_head=head)
         if fetch > limit:
-            return rerank_code(rows, query, limit)[:limit]
+            protected = head.protected_refs if head else frozenset()
+            return rerank_code(rows, query, limit, protected_refs=protected)[:limit]
         return rows
 
     async def describe_file(self, project_id: str, file_path: str, **bounds):

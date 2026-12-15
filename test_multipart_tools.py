@@ -125,8 +125,35 @@ class MultipartToolTests(unittest.IsolatedAsyncioTestCase):
                 params = args | extra
                 self.assertEqual(await tool.run(params), expected)
                 owner.search.assert_awaited_once_with(
-                    "p", encoder_id="published", text=params["query"], vector=None, mode="text", limit=fetch
+                    "p",
+                    encoder_id="published",
+                    text=params["query"],
+                    vector=None,
+                    mode="text",
+                    limit=fetch,
+                    hybrid_head=None,
                 )
+
+    async def test_no_second_depth_for_disabled_search_single_part_filters_and_vector(self):
+        tool, runtime, owner, rows = self.embedded_tool()
+        encoder = runtime._encoder = mock.AsyncMock()
+        encoder.encoder_id = "published"
+        encoder.embed_texts.return_value = [[0.25, 0.75]]
+        args = dict(project_id="p", query=QUESTION, mode="hybrid", limit=5, multipart=True)
+        for extra, limit in [
+            ({"multipart": False}, 5),
+            ({"query": "Where is Next::run defined?"}, 5),
+            ({"query": "path:src " + QUESTION}, 5),
+            ({"limit": 2}, 2),
+            ({"mode": "vector"}, 50),
+        ]:
+            with self.subTest(extra=extra):
+                owner.search.reset_mock()
+                await tool.run(args | extra)
+                owner.search.assert_awaited_once()
+                kwargs = owner.search.await_args.kwargs
+                self.assertIsNone(kwargs["hybrid_head"])
+                self.assertEqual(kwargs["limit"], limit)
 
     async def test_embedded_hybrid_uses_one_embedding_and_checks_encoder_identity(self):
         tool, runtime, owner, rows = self.embedded_tool()
@@ -136,8 +163,15 @@ class MultipartToolTests(unittest.IsolatedAsyncioTestCase):
         encoder.embed_texts.return_value = [[0.25, 0.75]]
         self.assertEqual(await tool.run(args), rows[:4] + [rows[-1]])
         owner.search.assert_awaited_once_with(
-            "p", encoder_id="published", text=QUESTION, vector=[0.25, 0.75], mode="hybrid", limit=50
+            "p",
+            encoder_id="published",
+            text=QUESTION,
+            vector=[0.25, 0.75],
+            mode="hybrid",
+            limit=50,
+            hybrid_head=mock.ANY,
         )
+        self.assertEqual(owner.search.await_args.kwargs["hybrid_head"].limit, 5)
         encoder.encoder_id = "different"
         with self.assertRaisesRegex(ValueError, "encoder must match"):
             await runtime.search("p", QUESTION, "vector", 5, multipart=True)

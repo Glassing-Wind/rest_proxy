@@ -1,5 +1,6 @@
 """Native Ladybug/LanceDB/ts-pack tests; synthetic vectors, no quality claims."""
 import asyncio
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -7,6 +8,7 @@ import tempfile
 import unittest
 from unittest import mock
 
+from graphrag_core.code_evidence import HybridHead
 from graphrag_core.indexing.embedded_outlines import read_outline_publication
 from graphrag_core.indexing.embedded_repository import EmbeddedRepositoryOwner
 from memory.embedded_lance_runs import LanceRunStore
@@ -17,6 +19,41 @@ async def fixture_embed(texts):
 
 
 class PublishedRepository(unittest.IsolatedAsyncioTestCase):
+    async def test_hybrid_head_uses_one_publication_and_validates_both_depths(self):
+        with tempfile.TemporaryDirectory() as directory:
+            owner = EmbeddedRepositoryOwner(directory, 3)
+            owner.graph, owner.vectors = object(), mock.AsyncMock()
+            manifest = {'retrieval': {'encoder_id': 'model'}, 'files': [{'path': 'a', 'sha256': 'file'}]}
+            publication = {'run_id': 'r', 'manifest': manifest}
+            read = self.enterContext(mock.patch(
+                'graphrag_core.indexing.embedded_repository.read_outline_publication', return_value=publication,
+            ))
+            def row(ref):
+                return {'ref_id': ref, 'file_path': 'a', 'source_sha256': 'file', 'content': ref,
+                        'metadata': {'content_sha256': hashlib.sha256(ref.encode()).hexdigest()}}
+
+            native = [row(k) for k in 'abc']
+            wide = [row(k) for k in 'dbeaf']
+            head = HybridHead(3)
+            params = dict(encoder_id='model', text='method', vector=[1., 0., 0.], limit=5, hybrid_head=head)
+            owner.vectors.search.side_effect = [native, wide]
+            result = await owner.search('p', **params)
+            self.assertEqual([item['ref_id'] for item in result], list('abcde'))
+            read.assert_awaited_once_with(owner.graph, 'p')
+            self.assertEqual(owner.vectors.search.await_args_list, [
+                mock.call('p', 'r', text='method', vector=params['vector'], mode='hybrid',
+                          limit=3, observe_ranks=head.observe),
+                mock.call('p', 'r', text='method', vector=params['vector'], mode='hybrid', limit=5),
+            ])
+            bad = dict(native[0], content='forged')
+            for pair in (([bad], wide), (native, [bad])):
+                owner.vectors.search.side_effect = list(pair)
+                with self.assertRaisesRegex(RuntimeError, 'hash mismatch'):
+                    await owner.search('p', **params)
+            for options in ({'mode': 'text'}, {'limit': 3}, {'limit': 101}):
+                with self.assertRaisesRegex(ValueError, 'depths'):
+                    await owner.search('p', **(params | options))
+
     async def test_symbol_import_bindings_publication_paging_reopen_and_reindex(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory) / 'source'

@@ -2,8 +2,9 @@
 
 from copy import deepcopy
 import unittest
+from unittest.mock import patch
 
-from graphrag_core.code_evidence import candidate_limit, rerank_code
+from graphrag_core.code_evidence import HybridHead, candidate_limit, rerank_code
 from graphrag_core.multipart import Evidence, Match, rank_clause, select_evidence, split_question
 
 QUESTION = "Which method builds the invoice and what clears expired cache entries?"
@@ -60,6 +61,38 @@ class CodeCoverageTests(unittest.TestCase):
             row("f", "def clear_expired_cache_entries():\n    "),
             row("g", "cache.pop(key)", metadata={"context_path": ["clear_expired_cache_entries"]}),
         ]
+
+    def test_rust_paths_keep_filter_and_operator_bypass(self):
+        for symbol in ("Next::run", "crate::router::Handler", "Vec::<u8>::new", "::std::io", "Self::_init"):
+            self.assertEqual(candidate_limit(QUESTION.replace("invoice", symbol), 5), 50, symbol)
+        for syntax in ("src:foo", "path:src::lib", "x:::y", "x::", "lang:rust", "-Next::run", "OR", '"Next::run"'):
+            self.assertEqual(candidate_limit(QUESTION.replace("invoice", syntax), 5), 5, syntax)
+
+    def test_rust_impl_scope_and_optional_parser(self):
+        from graphrag_core.code_evidence import _local_rust_parser, _rust_methods
+
+        query = "Where is invoice built and what calls crate::Next::run?"
+        rows = self.rows[:5] + [row("z", "impl<T> Next<T> { pub async fn run(&self) {} }")]
+        rows[-1]["file_path"] = "router.rs"
+        with patch("graphrag_core.code_evidence._local_rust_parser", return_value=None):
+            self.assertEqual(len(rerank_code(rows, query, 5)), len(rows))
+        parser = _local_rust_parser()
+        if parser is None:
+            self.skipTest("No locally installed Rust grammar")
+        self.assertEqual(_rust_methods(parser, rows[-1]["content"]), {"Next::run"})
+        other = "// impl Next { fn run() {} }\nimpl Next { fn stop() {} } impl Other { fn run() {} }"
+        self.assertEqual(_rust_methods(parser, other), {"Next::stop", "Other::run"})
+        self.assertIs(rerank_code(rows, query, 5)[4], rows[-1])
+
+    def test_leading_single_channel_evidence_is_kept_with_the_native_leader(self):
+        head = HybridHead(5)
+        head.observe(["c", "d", "a", "b", "h"], ["a", "e", "b", "c", "i"])
+        self.assertEqual(head.protected_refs, {"d", "e"})
+        result = rerank_code(self.rows, QUESTION, 5, protected_refs=head.protected_refs)
+        self.assertEqual([r["ref_id"] for r in result[:5]], list("abdeg"))
+        head.observe([], ["e", "d", "c"])
+        self.assertEqual(head.protected_refs, {"e"})
+        self.assertIs(rerank_code(self.rows, QUESTION, 5, protected_refs=frozenset("cde")), self.rows)
 
     def test_body_can_outrank_split_header_without_mutating_or_losing_rows(self):
         before = deepcopy(self.rows)

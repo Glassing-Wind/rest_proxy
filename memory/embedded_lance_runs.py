@@ -5,6 +5,7 @@ import asyncio
 import hashlib
 import json
 import math
+from collections.abc import Callable
 from pathlib import Path
 
 from memory.embedded_ladybug import _finish_thread
@@ -99,7 +100,8 @@ class LanceRunStore:
         return await self._call(write)
 
     async def search(self, project_id: str, run_id: str, *, text: str = '', vector=None,
-                     mode: str = 'hybrid', limit: int = 10) -> list[dict]:
+                     mode: str = 'hybrid', limit: int = 10,
+                     observe_ranks: Callable[[list[str], list[str]], None] | None = None) -> list[dict]:
         predicate = _scope(project_id, run_id)
         if mode not in {'text', 'vector', 'hybrid'} or not 1 <= limit <= 100:
             raise ValueError('Invalid search mode or limit')
@@ -119,7 +121,20 @@ class LanceRunStore:
                 query = self._table.search(vector, query_type='vector').metric('cosine')
             else:
                 query = self._table.search(query_type='hybrid').vector(vector).text(text).metric('cosine')
-                query = query.rerank(RRFReranker())
+                if observe_ranks is None:
+                    query = query.rerank(RRFReranker())
+                else:
+                    # Observe the actual inputs to this fusion. Reissuing vector
+                    # or text queries can resolve ties differently at the cut.
+                    class ObservedRRF(RRFReranker):
+                        def rerank_hybrid(self, query, vector_results, fts_results):
+                            def refs(table):
+                                return table['ref_id'].to_pylist() if table.num_rows else []
+
+                            observe_ranks(refs(vector_results), refs(fts_results))
+                            return super().rerank_hybrid(query, vector_results, fts_results)
+
+                    query = query.rerank(ObservedRRF())
             rows = query.where(predicate, prefilter=True).limit(limit).to_list()
             for row in rows:
                 row.pop('vector', None)

@@ -11,6 +11,10 @@ import hashlib
 import json
 import uuid
 from pathlib import Path
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from graphrag_core.code_evidence import HybridHead
 
 from graphrag_core.indexing.embedded_outlines import (
     build_outline_snapshot, publish_outline_snapshot, read_outline_file,
@@ -138,7 +142,7 @@ class EmbeddedRepositoryOwner:
         return dict(result, attempt_id=attempt_id)
 
     async def search(self, project_id: str, *, encoder_id: str, text: str = '', vector=None,
-                     mode: str = 'hybrid', limit: int = 10) -> list[dict]:
+                     mode: str = 'hybrid', limit: int = 10, hybrid_head: HybridHead | None = None) -> list[dict]:
         async with self._lock:
             self._require_open()
             publication = await read_outline_publication(self.graph, project_id)
@@ -147,14 +151,28 @@ class EmbeddedRepositoryOwner:
             retrieval = publication['manifest'].get('retrieval')
             if not retrieval or retrieval['encoder_id'] != encoder_id:
                 raise ValueError('Query encoder must match the published embedding identity')
+            # Never assemble evidence from two publications. Both reads share
+            # this lock, encoder, query vector, filter and immutable run ID.
+            head = []
+            if hybrid_head is not None:
+                if mode != 'hybrid' or not 1 <= hybrid_head.limit < limit <= 100:
+                    raise ValueError('Invalid hybrid search depths')
+                head = await self.vectors.search(
+                    project_id, publication['run_id'], text=text, vector=vector, mode=mode,
+                    limit=hybrid_head.limit, observe_ranks=hybrid_head.observe,
+                )
             rows = await self.vectors.search(project_id, publication['run_id'], text=text,
                                               vector=vector, mode=mode, limit=limit)
             hashes = {file['path']: file['sha256'] for file in publication['manifest']['files']}
-            for row in rows:
+            for row in head + rows:
                 if hashes.get(row['file_path']) != row['source_sha256']:
                     raise RuntimeError('Retrieved source citation does not match the publication')
                 if hashlib.sha256(row['content'].encode()).hexdigest() != row['metadata']['content_sha256']:
                     raise RuntimeError('Retrieved chunk content hash mismatch')
+            if head:
+                # Check even duplicate citations above before combining the two depths.
+                seen = {row['ref_id'] for row in head}
+                return (head + [row for row in rows if row['ref_id'] not in seen])[:limit]
             return rows
 
     async def describe_file(self, project_id: str, file_path: str, **bounds):
