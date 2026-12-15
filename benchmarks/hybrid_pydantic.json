@@ -1,0 +1,230 @@
+{
+  "revision": "ec355a26da0053ac171a20ce407502171739fd7c",
+  "cases": [
+    {
+      "id": "pydantic-01",
+      "query": "Where does a streaming response check token limits before yielding events, and how is the total token count calculated?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/result.py",
+          "symbol": "_usage_checking_iterator",
+          "line": 823
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/usage.py",
+          "symbol": "total_tokens",
+          "line": 74
+        }
+      ]
+    },
+    {
+      "id": "pydantic-02",
+      "query": "How does RunContext tell a tool it is on its last attempt, and what exception does the tool manager raise if the retry budget is exhausted?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/_run_context.py",
+          "symbol": "last_attempt",
+          "line": 110
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+          "symbol": "_check_max_retries",
+          "line": 172
+        }
+      ]
+    },
+    {
+      "id": "pydantic-03",
+      "query": "How does normalize_instructions handle a single callable, and where does a template get its dependencies when invoked with a run context?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/_instructions.py",
+          "symbol": "normalize_instructions",
+          "line": 24
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/_template.py",
+          "symbol": "__call__",
+          "line": 87
+        }
+      ]
+    },
+    {
+      "id": "pydantic-04",
+      "query": "Where are plain strings from a toolset marked as dynamic instructions, and how does InstructionPart sort dynamic instructions relative to static ones?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+          "symbol": "_get_instructions",
+          "line": 424
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+          "symbol": "sorted",
+          "line": 1437
+        }
+      ]
+    },
+    {
+      "id": "pydantic-05",
+      "query": "How does the system prompt runner decide whether to pass a context argument, and where does the agent graph invoke the runner while constructing the initial prompts?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/_system_prompt.py",
+          "symbol": "__post_init__",
+          "line": 21
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+          "symbol": "_sys_parts",
+          "line": 383
+        }
+      ]
+    },
+    {
+      "id": "pydantic-06",
+      "query": "Where does a synchronous tool function get handed to the executor, and what happens in run_in_executor when threads are disabled?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/_function_schema.py",
+          "symbol": "call",
+          "line": 68
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/_utils.py",
+          "symbol": "run_in_executor",
+          "line": 116
+        }
+      ]
+    },
+    {
+      "id": "pydantic-07",
+      "query": "How does the concurrency limiter detect a full waiting queue, and where is an acquired slot released if the managed block raises?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+          "symbol": "acquire",
+          "line": 190
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/concurrency.py",
+          "symbol": "_limiter_context",
+          "line": 253
+        }
+      ]
+    },
+    {
+      "id": "pydantic-08",
+      "query": "Where are incomplete tool call deltas filtered out of the returned parts, and what missing field prevents a delta from becoming a ToolCallPart?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/_parts_manager.py",
+          "symbol": "get_parts",
+          "line": 71
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/messages.py",
+          "symbol": "as_part",
+          "line": 2238
+        }
+      ]
+    },
+    {
+      "id": "pydantic-09",
+      "query": "How does AgentRunResult exclude older history from new_messages, and where does the graph decide whether to include a resumed request found by object identity?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/run.py",
+          "symbol": "new_messages",
+          "line": 494
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/_agent_graph.py",
+          "symbol": "_first_new_message_index",
+          "line": 1888
+        }
+      ]
+    },
+    {
+      "id": "pydantic-10",
+      "query": "How does the function signature builder detect a null alternative in anyOf, and where does the schema transformer mark the remaining schema as nullable?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/function_signature.py",
+          "symbol": "_schema_allows_null",
+          "line": 532
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/_json_schema.py",
+          "symbol": "_simplify_nullable_union",
+          "line": 190
+        }
+      ]
+    },
+    {
+      "id": "pydantic-11",
+      "query": "Which tool kinds does ToolDefinition consider deferred, and how does a single sequential tool affect the execution mode of a batch?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/tools.py",
+          "symbol": "defer",
+          "line": 722
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/tool_manager.py",
+          "symbol": "get_parallel_execution_mode",
+          "line": 151
+        }
+      ]
+    },
+    {
+      "id": "pydantic-12",
+      "query": "What happens if an output instruction template omits its schema placeholder, and how is partial validation configured to handle unfinished strings?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+          "symbol": "build_instructions",
+          "line": 501
+        },
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/_output.py",
+          "symbol": "validate",
+          "line": 677
+        }
+      ]
+    },
+    {
+      "id": "pydantic-control-01",
+      "query": "Where are run-specific model settings merged over the base settings?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/settings.py",
+          "symbol": "merge_model_settings",
+          "line": 235
+        }
+      ]
+    },
+    {
+      "id": "pydantic-control-02",
+      "query": "How does the XML prompt formatter serialize a date value?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/format_prompt.py",
+          "symbol": "_set_scalar_text",
+          "line": 146
+        }
+      ]
+    },
+    {
+      "id": "pydantic-control-03",
+      "query": "How does the retry delay helper cap a Retry-After header expressed as integer seconds?",
+      "targets": [
+        {
+          "path": "pydantic_ai_slim/pydantic_ai/retries.py",
+          "symbol": "wait_func",
+          "line": 364
+        }
+      ]
+    }
+  ]
+}
